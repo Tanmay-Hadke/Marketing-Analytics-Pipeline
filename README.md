@@ -70,19 +70,17 @@ sql/05_kpi_views.sql # Layer 3: BI views
 
 ## 📁 Repository Structure
 
-├── assets/ # Diagrams & screenshots
+├── assets/                     # Architecture diagrams and dashboard screenshots
 ├── data/
-│ └── generate_data.py # Synthetic data generator
+│   └── generate_data.py        # Python script to synthesize campaigns, leads, and touchpoints
 ├── setup/
-│ └── 00_snowflake_setup.sql # Base DDL
-├── sql/ # Pipeline scripts
-│ ├── 01_staging.sql
-│ ├── 02_core.sql
-│ ├── 03_mart.sql
-│ ├── 04_attribution.sql
-│ └── 05_kpi_views.sql
-├── requirements.txt
-└── README.md
+│   └── 00_snowflake_setup.sql  # Base DDL for Snowflake environment creation
+└── sql/
+    ├── 01_staging.sql          # Layer 1: Staging views
+    ├── 02_core.sql             # Layer 2: Fact and Dimension tables
+    ├── 03_mart.sql             # Layer 3: Aggregated business metrics
+    ├── 04_attribution.sql      # Layer 3: Multi-touch attribution models
+    └── 05_kpi_views.sql        # Layer 3: BI-optimized reporting views
 
 
 ## 🚀 Next Steps
