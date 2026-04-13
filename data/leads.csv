@@ -1,0 +1,2001 @@
+lead_id,campaign_id,company_name,industry,company_size,created_at,mql_date,sql_date,won_date,deal_value_usd
+1,14,"Carpenter, Friedman and Miller",Healthcare,Mid-Market,2024-09-01,2024-09-03,2024-10-01,,
+2,1,Schmidt-Baker,Finance,Enterprise,2024-06-13,2024-06-30,,,
+3,22,Greer and Sons,Healthcare,SMB,2024-01-03,2024-01-11,,,
+4,29,Kennedy-Cannon,Finance,Mid-Market,2024-06-25,2024-06-29,,,
+5,19,Green-Jones,Technology,SMB,2024-06-05,,,,
+6,27,Ramirez and Sons,Retail,SMB,2024-01-24,,,,
+7,10,Kim LLC,Manufacturing,Enterprise,2024-08-21,2024-09-10,2024-09-28,2024-10-16,54696.26
+8,29,Jones Group,Finance,Mid-Market,2024-09-07,2024-09-14,,,
+9,30,"Smith, Villanueva and Lewis",Retail,Enterprise,2024-07-25,,,,
+10,8,Edwards Group,Retail,Mid-Market,2024-03-08,,,,
+11,1,"Johnson, Jordan and Palmer",Finance,Enterprise,2024-10-28,2024-11-01,,,
+12,21,Johnson-Hayes,Retail,SMB,2024-01-20,2024-02-10,,,
+13,18,Kidd-Monroe,Finance,SMB,2024-11-15,,,,
+14,2,Freeman-Jones,Manufacturing,SMB,2024-12-04,,,,
+15,27,"Perez, Perry and Anderson",Retail,SMB,2024-01-11,,,,
+16,4,"Dunn, Lopez and Mcdonald",Manufacturing,Enterprise,2024-08-01,2024-08-05,2024-08-25,2024-09-17,105802.84
+17,21,Phillips Group,Retail,SMB,2024-01-05,2024-01-27,,,
+18,17,Carter-Barnes,Retail,Mid-Market,2024-05-18,2024-06-10,,,
+19,27,"Washington, Diaz and Brooks",Retail,SMB,2024-02-23,2024-03-14,,,
+20,4,Bridges and Sons,Manufacturing,Enterprise,2024-02-24,2024-03-15,,,
+21,9,Gardner-Frederick,Finance,Mid-Market,2024-09-24,2024-10-06,2024-10-20,,
+22,18,"Williams, Brown and Haynes",Finance,SMB,2024-09-11,2024-10-04,2024-10-19,,
+23,1,Lee-Bennett,Finance,Enterprise,2024-12-09,,,,
+24,4,Conner-Robbins,Manufacturing,Enterprise,2024-10-20,2024-10-25,2024-11-23,2025-01-18,109918.56
+25,29,"Yang, Williams and Mills",Finance,Mid-Market,2024-05-11,2024-05-26,2024-06-09,,
+26,2,Griffith-Harris,Manufacturing,SMB,2024-02-21,2024-03-20,,,
+27,10,Solis-Burke,Manufacturing,Enterprise,2024-07-03,2024-07-14,2024-07-22,,
+28,25,Parker Inc,Finance,Enterprise,2024-01-24,,,,
+29,5,"Lopez, Charles and Suarez",Healthcare,Mid-Market,2024-12-05,2024-12-16,,,
+30,15,Martinez-Jones,Retail,Enterprise,2024-11-14,,,,
+31,24,Norman-Williams,Healthcare,Enterprise,2024-02-17,2024-02-28,,,
+32,13,Newman Group,Retail,SMB,2024-07-23,2024-08-01,2024-08-28,2024-10-03,99082.74
+33,26,Fuentes-Montoya,Technology,SMB,2024-03-26,,,,
+34,23,"Whitaker, Herrera and Moreno",Healthcare,Enterprise,2024-01-31,2024-02-28,,,
+35,14,Torres-Rosales,Healthcare,Mid-Market,2024-10-29,2024-11-17,2024-11-27,2025-01-25,56996.84
+36,1,"Stanley, Stevens and Bender",Finance,Enterprise,2024-12-16,2025-01-09,2025-01-18,,
+37,16,Glover Group,Manufacturing,SMB,2024-02-27,2024-03-13,,,
+38,9,"Young, Patel and Middleton",Finance,Mid-Market,2024-12-01,2024-12-24,2025-01-14,2025-03-01,109947.16
+39,8,"Roberts, Norman and Bradshaw",Retail,Mid-Market,2024-12-08,2024-12-25,2025-01-21,2025-02-27,100948.42
+40,8,"Chen, Bullock and Simmons",Retail,Mid-Market,2024-09-03,2024-09-25,2024-10-04,2024-11-18,134348.97
+41,20,Morse-Martinez,Manufacturing,Mid-Market,2024-01-28,,,,
+42,30,Mcbride PLC,Retail,Enterprise,2024-03-21,2024-04-06,2024-04-16,,
+43,16,"Perkins, Page and Cowan",Manufacturing,SMB,2024-06-13,,,,
+44,9,"Williams, Salinas and Turner",Finance,Mid-Market,2024-01-26,2024-02-13,2024-03-01,2024-03-16,71568.72
+45,26,Pennington-Obrien,Technology,SMB,2024-10-20,2024-11-17,2024-12-02,,
+46,16,Morales-Martinez,Manufacturing,SMB,2024-11-30,,,,
+47,13,"Montgomery, James and Edwards",Retail,SMB,2024-07-30,,,,
+48,18,Wilson-Wiggins,Finance,SMB,2024-01-01,2024-01-27,2024-02-20,2024-04-02,86538.22
+49,21,"Phillips, Wu and Williams",Retail,SMB,2024-12-09,2024-12-20,,,
+50,2,"Chavez, Stanley and Harrison",Manufacturing,SMB,2024-04-24,2024-05-05,2024-05-29,2024-07-23,100289.24
+51,23,Ross-Brock,Healthcare,Enterprise,2024-08-19,,,,
+52,25,Page Group,Finance,Enterprise,2024-12-03,,,,
+53,11,Howard and Sons,Healthcare,Enterprise,2024-06-30,2024-07-26,,,
+54,17,Osborne PLC,Retail,Mid-Market,2024-07-10,2024-07-12,2024-08-01,,
+55,23,Lane PLC,Healthcare,Enterprise,2024-07-28,,,,
+56,20,Smith PLC,Manufacturing,Mid-Market,2024-04-10,,,,
+57,30,Hernandez Inc,Retail,Enterprise,2024-07-20,,,,
+58,27,Bradley-Phillips,Retail,SMB,2024-04-07,2024-04-11,2024-04-17,2024-06-09,90377.61
+59,25,Moore PLC,Finance,Enterprise,2024-08-18,2024-09-06,2024-09-15,2024-09-25,81902.83
+60,2,"Stout, Johnson and Myers",Manufacturing,SMB,2024-10-10,2024-11-06,2024-11-27,2024-12-18,105313.57
+61,6,"Solomon, Schultz and Miles",Manufacturing,SMB,2024-03-06,,,,
+62,22,"Cooper, Kemp and Collier",Healthcare,SMB,2024-11-03,2024-11-14,2024-12-01,,
+63,20,Holt and Sons,Manufacturing,Mid-Market,2024-12-20,2024-12-29,,,
+64,11,"Wilson, Hull and Pollard",Healthcare,Enterprise,2024-05-30,2024-06-04,,,
+65,20,"Wall, Soto and Chung",Manufacturing,Mid-Market,2024-12-24,2025-01-10,,,
+66,23,Johnson Group,Healthcare,Enterprise,2024-10-07,2024-10-30,2024-11-21,2024-12-13,35408.34
+67,23,Murphy-Bryant,Healthcare,Enterprise,2024-05-28,2024-06-27,2024-07-24,2024-08-14,78064.55
+68,23,Williams LLC,Healthcare,Enterprise,2024-11-22,2024-11-26,2024-12-18,,
+69,19,Wilson-Gentry,Technology,SMB,2024-12-07,2024-12-29,2025-01-20,,
+70,28,"Knight, Contreras and Lee",Retail,SMB,2024-08-04,2024-08-21,,,
+71,13,Figueroa-Robinson,Retail,SMB,2024-03-15,,,,
+72,2,Smith-Lopez,Manufacturing,SMB,2024-04-12,,,,
+73,26,Stevens-Weaver,Technology,SMB,2024-03-23,2024-04-14,,,
+74,27,Hart and Sons,Retail,SMB,2024-02-01,2024-02-11,,,
+75,18,"Stephens, Hernandez and Johnson",Finance,SMB,2024-01-17,2024-02-01,,,
+76,28,Smith-Martinez,Retail,SMB,2024-12-11,2025-01-08,,,
+77,21,"Garcia, Bennett and Jones",Retail,SMB,2024-10-14,2024-10-31,2024-11-30,2025-01-23,101351.57
+78,30,"Taylor, Huang and Davis",Retail,Enterprise,2024-07-14,2024-08-09,2024-08-24,2024-09-06,6879.96
+79,9,"Rodriguez, Johnson and Miller",Finance,Mid-Market,2024-04-13,2024-05-08,2024-05-27,2024-07-16,107171.21
+80,21,Fisher and Sons,Retail,SMB,2024-07-07,2024-07-25,2024-08-05,2024-08-27,47655.77
+81,6,Morrison-Thomas,Manufacturing,SMB,2024-12-15,,,,
+82,6,Sims and Sons,Manufacturing,SMB,2024-09-20,,,,
+83,2,Hernandez-Gordon,Manufacturing,SMB,2024-08-07,,,,
+84,9,Hawkins-Navarro,Finance,Mid-Market,2024-03-07,,,,
+85,28,"Mcconnell, Gutierrez and Estrada",Retail,SMB,2024-05-10,,,,
+86,15,"Daniels, Bennett and Shaffer",Retail,Enterprise,2024-12-29,2024-12-31,,,
+87,11,"Weeks, Klein and Lynn",Healthcare,Enterprise,2024-11-01,,,,
+88,30,Gonzales-Henson,Retail,Enterprise,2024-11-16,2024-12-08,,,
+89,26,Peters Inc,Technology,SMB,2024-10-20,2024-10-23,2024-11-07,2024-11-28,80487.91
+90,26,Soto Ltd,Technology,SMB,2024-09-15,,,,
+91,18,"Thomas, Gillespie and Bautista",Finance,SMB,2024-10-01,2024-10-13,,,
+92,7,Ayala Group,Manufacturing,Enterprise,2024-12-05,2024-12-17,,,
+93,25,Gross-White,Finance,Enterprise,2024-11-12,2024-11-30,2024-12-25,,
+94,22,Lambert and Sons,Healthcare,SMB,2024-06-26,2024-07-25,2024-08-18,,
+95,2,"Vaughan, Powell and Graves",Manufacturing,SMB,2024-12-15,2024-12-28,2025-01-05,,
+96,18,Lopez LLC,Finance,SMB,2024-05-24,,,,
+97,17,Young-Coleman,Retail,Mid-Market,2024-07-10,2024-07-27,2024-08-02,,
+98,21,King LLC,Retail,SMB,2024-04-08,2024-04-11,2024-04-21,2024-06-19,83006.35
+99,1,Hansen-Sanchez,Finance,Enterprise,2024-11-16,,,,
+100,22,"Nash, Salazar and Ayala",Healthcare,SMB,2024-11-18,2024-12-16,2024-12-24,,
+101,27,"Castillo, Sullivan and Berry",Retail,SMB,2024-12-25,2025-01-18,2025-02-12,2025-02-26,113299.17
+102,5,"Espinoza, Russell and Henderson",Healthcare,Mid-Market,2024-01-13,2024-01-24,,,
+103,3,"Wood, Bryant and Simon",Retail,SMB,2024-01-28,,,,
+104,9,Knight LLC,Finance,Mid-Market,2024-10-12,,,,
+105,27,Myers Inc,Retail,SMB,2024-04-26,2024-05-10,,,
+106,21,Knight-Larson,Retail,SMB,2024-07-26,2024-07-27,,,
+107,4,"Harrington, Daniels and Klein",Manufacturing,Enterprise,2024-09-30,,,,
+108,24,Harris LLC,Healthcare,Enterprise,2024-11-12,,,,
+109,24,Johnston-Higgins,Healthcare,Enterprise,2024-10-26,,,,
+110,28,Black LLC,Retail,SMB,2024-02-07,2024-02-24,,,
+111,26,Calderon-Frazier,Technology,SMB,2024-12-17,2024-12-20,,,
+112,30,Prince PLC,Retail,Enterprise,2024-08-12,2024-09-08,2024-09-28,,
+113,8,Cunningham PLC,Retail,Mid-Market,2024-03-10,2024-04-05,2024-04-27,,
+114,21,Robinson LLC,Retail,SMB,2024-03-14,,,,
+115,29,Schroeder-Hunter,Finance,Mid-Market,2024-11-27,2024-11-28,2024-12-20,,
+116,2,Terrell-Smith,Manufacturing,SMB,2024-01-03,2024-01-16,2024-01-23,,
+117,24,Moore and Sons,Healthcare,Enterprise,2024-06-25,,,,
+118,29,"Davis, Flores and Keller",Finance,Mid-Market,2024-11-26,2024-12-01,,,
+119,8,"Davis, Holmes and Williams",Retail,Mid-Market,2024-11-11,2024-11-18,,,
+120,22,Fields Group,Healthcare,SMB,2024-10-17,2024-11-14,2024-12-06,,
+121,18,"Byrd, Reyes and Roberts",Finance,SMB,2024-02-07,,,,
+122,3,Miller-Thompson,Retail,SMB,2024-05-08,,,,
+123,24,Williams and Sons,Healthcare,Enterprise,2024-10-24,2024-11-04,,,
+124,22,Wilkerson-Wilson,Healthcare,SMB,2024-12-01,,,,
+125,10,Love and Sons,Manufacturing,Enterprise,2024-11-13,,,,
+126,7,Jensen LLC,Manufacturing,Enterprise,2024-06-11,2024-06-22,2024-07-06,2024-07-25,87005.04
+127,12,Shea Inc,Finance,SMB,2024-06-10,2024-06-16,,,
+128,8,Young-Rogers,Retail,Mid-Market,2024-04-23,2024-05-14,2024-05-30,,
+129,24,Wilkerson-Cruz,Healthcare,Enterprise,2024-06-18,2024-07-03,2024-08-01,,
+130,18,"Colon, Mercer and Simmons",Finance,SMB,2024-02-25,,,,
+131,20,"Krause, Alexander and Hill",Manufacturing,Mid-Market,2024-02-11,2024-03-10,2024-04-01,,
+132,24,Garcia-Harvey,Healthcare,Enterprise,2024-11-16,,,,
+133,3,Peterson LLC,Retail,SMB,2024-01-10,2024-01-31,,,
+134,19,Castaneda LLC,Technology,SMB,2024-10-23,2024-11-11,,,
+135,2,Gallegos Inc,Manufacturing,SMB,2024-10-09,,,,
+136,29,Miller-Armstrong,Finance,Mid-Market,2024-10-03,2024-10-28,,,
+137,13,"King, Cooley and Reed",Retail,SMB,2024-04-24,2024-05-13,2024-05-27,,
+138,17,Jones-Knox,Retail,Mid-Market,2024-09-18,,,,
+139,12,"Simmons, Smith and Robertson",Finance,SMB,2024-09-14,,,,
+140,8,Washington and Sons,Retail,Mid-Market,2024-11-10,2024-12-05,2024-12-24,,
+141,19,Lynn-Olsen,Technology,SMB,2024-10-16,2024-10-21,2024-11-10,2024-11-22,36728.77
+142,16,Townsend-Russell,Manufacturing,SMB,2024-04-28,,,,
+143,12,"Hernandez, Small and Morrow",Finance,SMB,2024-04-29,,,,
+144,7,Thomas and Sons,Manufacturing,Enterprise,2024-09-22,2024-10-04,,,
+145,30,"Baker, Romero and Hendricks",Retail,Enterprise,2024-08-20,2024-08-22,2024-09-06,,
+146,17,Jones Inc,Retail,Mid-Market,2024-11-20,2024-12-17,2025-01-09,2025-01-30,59615.64
+147,13,Villanueva-Perkins,Retail,SMB,2024-07-06,2024-08-04,2024-08-25,,
+148,30,Mathis and Sons,Retail,Enterprise,2024-04-24,2024-05-06,2024-05-22,,
+149,16,"Gonzalez, Valdez and Scott",Manufacturing,SMB,2024-11-05,,,,
+150,29,"Kelly, Salazar and Mason",Finance,Mid-Market,2024-03-12,2024-03-20,,,
+151,21,Martinez LLC,Retail,SMB,2024-05-23,,,,
+152,6,Schneider Group,Manufacturing,SMB,2024-03-21,2024-04-13,2024-05-09,,
+153,26,Scott and Sons,Technology,SMB,2024-06-18,2024-07-04,2024-07-24,,
+154,6,Clark Ltd,Manufacturing,SMB,2024-11-27,2024-11-28,,,
+155,5,Ward-Taylor,Healthcare,Mid-Market,2024-10-20,2024-10-25,2024-10-31,2024-11-19,13107.24
+156,9,Navarro Ltd,Finance,Mid-Market,2024-04-02,2024-04-15,2024-05-08,2024-07-03,110556.28
+157,27,"Gutierrez, Strickland and Parker",Retail,SMB,2024-05-25,2024-06-01,2024-06-21,2024-07-11,36807.75
+158,14,"Mccoy, Lopez and Camacho",Healthcare,Mid-Market,2024-11-03,,,,
+159,19,Lucas-Key,Technology,SMB,2024-04-03,2024-04-20,,,
+160,24,Cox LLC,Healthcare,Enterprise,2024-12-17,2025-01-01,2025-01-08,,
+161,13,Morrison-Greene,Retail,SMB,2024-03-08,,,,
+162,7,"Gray, Clements and Payne",Manufacturing,Enterprise,2024-09-24,2024-10-11,2024-10-20,2024-11-10,74001.03
+163,20,Johnson-Wright,Manufacturing,Mid-Market,2024-11-03,,,,
+164,26,"Barrett, Baker and Hill",Technology,SMB,2024-09-29,2024-10-03,,,
+165,22,Sosa Group,Healthcare,SMB,2024-03-07,2024-03-25,2024-04-23,2024-05-30,80696.41
+166,12,"Baker, Perez and Benitez",Finance,SMB,2024-01-23,2024-02-06,,,
+167,26,"Brooks, Torres and Henderson",Technology,SMB,2024-09-03,2024-09-16,,,
+168,26,Thomas and Sons,Technology,SMB,2024-12-22,2025-01-05,,,
+169,16,Hernandez LLC,Manufacturing,SMB,2024-04-29,2024-05-02,,,
+170,29,"Hunt, Acosta and Lane",Finance,Mid-Market,2024-10-05,2024-10-12,,,
+171,24,Hernandez PLC,Healthcare,Enterprise,2024-01-04,2024-01-08,2024-01-25,2024-03-19,121621.64
+172,14,"Baker, Brown and Miller",Healthcare,Mid-Market,2024-07-04,,,,
+173,14,Thornton-Parker,Healthcare,Mid-Market,2024-11-29,2024-12-08,2024-12-26,2025-02-13,44956.28
+174,22,Lloyd PLC,Healthcare,SMB,2024-07-22,2024-08-05,2024-08-27,,
+175,12,"Mason, Blake and Hobbs",Finance,SMB,2024-10-13,2024-10-22,2024-11-14,,
+176,23,Massey-Rodgers,Healthcare,Enterprise,2024-07-22,2024-08-19,2024-08-27,2024-10-04,118550.84
+177,6,Lopez PLC,Manufacturing,SMB,2024-02-21,,,,
+178,13,Cruz PLC,Retail,SMB,2024-06-22,2024-07-12,2024-08-08,,
+179,13,Beasley LLC,Retail,SMB,2024-11-21,,,,
+180,3,Carson PLC,Retail,SMB,2024-03-15,2024-04-04,2024-04-11,,
+181,12,Black LLC,Finance,SMB,2024-02-10,2024-03-05,,,
+182,13,Vang-Sexton,Retail,SMB,2024-11-10,2024-11-20,2024-12-14,,
+183,25,Holder-Allen,Finance,Enterprise,2024-03-30,2024-04-14,,,
+184,28,"Stanley, Jackson and Wood",Retail,SMB,2024-12-02,2024-12-19,,,
+185,2,Wright Ltd,Manufacturing,SMB,2024-11-02,2024-11-25,,,
+186,6,Thomas Ltd,Manufacturing,SMB,2024-12-11,,,,
+187,8,Stephens LLC,Retail,Mid-Market,2024-12-01,,,,
+188,6,"Lewis, Mcdonald and Wilson",Manufacturing,SMB,2024-02-14,2024-03-10,,,
+189,22,Baker LLC,Healthcare,SMB,2024-07-21,2024-07-28,2024-08-25,2024-09-09,84690.93
+190,24,"Thompson, Simmons and Reed",Healthcare,Enterprise,2024-10-13,2024-10-25,,,
+191,27,Vincent-Steele,Retail,SMB,2024-05-21,,,,
+192,7,Pierce Ltd,Manufacturing,Enterprise,2024-08-20,2024-09-08,,,
+193,6,"Dyer, Hurst and Thomas",Manufacturing,SMB,2024-07-27,2024-08-14,,,
+194,10,"Small, Ruiz and Williams",Manufacturing,Enterprise,2024-06-23,2024-07-19,2024-08-01,2024-09-30,88359.61
+195,23,Newman PLC,Healthcare,Enterprise,2024-08-14,2024-09-02,2024-09-14,2024-11-12,71533.02
+196,15,"Daugherty, Franklin and Norman",Retail,Enterprise,2024-10-27,2024-11-12,,,
+197,3,Jenkins-King,Retail,SMB,2024-07-14,2024-07-22,2024-08-03,2024-09-08,143539.62
+198,17,Sosa-Rogers,Retail,Mid-Market,2024-10-01,,,,
+199,27,"Moore, Young and Davidson",Retail,SMB,2024-05-14,,,,
+200,3,"Jimenez, Owen and Walker",Retail,SMB,2024-07-23,2024-08-19,,,
+201,18,"Herman, Mitchell and Moses",Finance,SMB,2024-04-01,2024-04-13,,,
+202,19,Black LLC,Technology,SMB,2024-05-17,,,,
+203,24,Horne-Mclaughlin,Healthcare,Enterprise,2024-12-15,2024-12-22,2025-01-02,,
+204,8,Young Group,Retail,Mid-Market,2024-05-15,,,,
+205,7,Ortiz and Sons,Manufacturing,Enterprise,2024-05-07,2024-05-19,,,
+206,4,Pierce Inc,Manufacturing,Enterprise,2024-03-02,2024-03-24,2024-04-13,2024-06-10,129277.95
+207,2,Cox-Jackson,Manufacturing,SMB,2024-09-03,2024-09-14,2024-10-07,2024-11-17,31516.42
+208,25,Parker-Deleon,Finance,Enterprise,2024-09-18,,,,
+209,8,Goodman-Daniels,Retail,Mid-Market,2024-10-22,,,,
+210,17,"Rodriguez, Dunn and Harris",Retail,Mid-Market,2024-08-04,2024-08-22,,,
+211,12,"Moore, Klein and Sanders",Finance,SMB,2024-07-20,2024-08-14,,,
+212,4,"Ramirez, Martin and Walker",Manufacturing,Enterprise,2024-12-23,2025-01-03,2025-01-08,2025-02-11,89246.19
+213,11,"Davidson, Hodges and Fuller",Healthcare,Enterprise,2024-07-04,2024-07-13,,,
+214,9,Crawford Group,Finance,Mid-Market,2024-05-01,,,,
+215,20,"Robinson, Ibarra and Mcclure",Manufacturing,Mid-Market,2024-06-24,2024-07-10,2024-07-28,2024-08-30,57936.31
+216,13,"Jordan, Fry and Clayton",Retail,SMB,2024-05-23,2024-06-11,,,
+217,19,Munoz PLC,Technology,SMB,2024-12-17,,,,
+218,4,Sanchez-Howe,Manufacturing,Enterprise,2024-05-18,2024-06-05,2024-06-22,,
+219,26,"Parks, Ramirez and Austin",Technology,SMB,2024-03-17,2024-03-18,,,
+220,16,Gonzalez-Castro,Manufacturing,SMB,2024-03-09,2024-04-06,2024-04-28,2024-06-27,75559.93
+221,9,Lee Inc,Finance,Mid-Market,2024-10-14,2024-10-16,,,
+222,23,Larson Inc,Healthcare,Enterprise,2024-03-24,,,,
+223,27,"Williams, Smith and Cruz",Retail,SMB,2024-05-10,2024-05-31,,,
+224,24,Glenn Inc,Healthcare,Enterprise,2024-06-20,,,,
+225,12,Huff-Dillon,Finance,SMB,2024-10-13,2024-11-08,,,
+226,1,Mckay Ltd,Finance,Enterprise,2024-07-29,,,,
+227,28,Roach Ltd,Retail,SMB,2024-12-13,2024-12-20,2025-01-14,2025-02-04,147009.1
+228,10,"Jackson, Pittman and King",Manufacturing,Enterprise,2024-06-30,2024-07-17,2024-08-14,,
+229,3,Thomas-Bullock,Retail,SMB,2024-07-14,2024-07-29,2024-08-07,2024-09-26,122118.99
+230,11,Flynn-Jones,Healthcare,Enterprise,2024-08-03,2024-08-22,2024-08-29,,
+231,11,Matthews-Nelson,Healthcare,Enterprise,2024-04-26,2024-05-17,,,
+232,9,Johnson-Forbes,Finance,Mid-Market,2024-11-05,2024-11-14,2024-12-13,2025-01-15,113444.85
+233,17,"Hudson, Fields and Decker",Retail,Mid-Market,2024-08-18,2024-08-24,2024-09-02,2024-10-24,41488.82
+234,24,Chen-Moore,Healthcare,Enterprise,2024-12-24,2024-12-31,,,
+235,4,Cannon-Barron,Manufacturing,Enterprise,2024-02-18,,,,
+236,29,"Lutz, Hernandez and Lopez",Finance,Mid-Market,2024-08-30,2024-08-31,2024-09-21,2024-10-06,20069.62
+237,20,"Terry, Ramos and Smith",Manufacturing,Mid-Market,2024-03-20,,,,
+238,30,Wood-Martinez,Retail,Enterprise,2024-07-18,2024-07-26,2024-08-14,2024-09-01,81377.64
+239,6,"Howell, Baldwin and Carpenter",Manufacturing,SMB,2024-01-15,,,,
+240,12,Farrell-Smith,Finance,SMB,2024-06-15,2024-06-30,2024-07-22,2024-09-05,69502.52
+241,23,"Massey, Lewis and Rogers",Healthcare,Enterprise,2024-10-03,,,,
+242,20,"Alexander, Hansen and Green",Manufacturing,Mid-Market,2024-08-21,2024-09-11,2024-09-29,2024-11-18,82398.7
+243,30,Medina Ltd,Retail,Enterprise,2024-06-26,2024-07-04,2024-07-23,,
+244,14,"Ryan, Johnson and Rogers",Healthcare,Mid-Market,2024-05-13,,,,
+245,1,"Harris, Stafford and Barr",Finance,Enterprise,2024-01-01,2024-01-26,2024-02-11,,
+246,18,Cruz PLC,Finance,SMB,2024-01-05,2024-01-21,2024-02-10,,
+247,25,"Burke, Davis and Barrera",Finance,Enterprise,2024-08-08,2024-08-28,,,
+248,1,Reeves-Robinson,Finance,Enterprise,2024-10-07,2024-10-21,2024-11-08,,
+249,6,Miller Ltd,Manufacturing,SMB,2024-11-26,2024-12-09,,,
+250,3,"Blevins, Peck and Meyer",Retail,SMB,2024-08-04,2024-08-21,2024-09-14,2024-11-06,44420.44
+251,21,"Ross, Flores and Khan",Retail,SMB,2024-09-29,2024-10-13,,,
+252,3,"Nguyen, Zimmerman and Parker",Retail,SMB,2024-04-03,,,,
+253,4,Murphy-Johnson,Manufacturing,Enterprise,2024-11-22,2024-12-07,,,
+254,20,Adams-Hughes,Manufacturing,Mid-Market,2024-09-08,,,,
+255,1,"Cantu, Matthews and Mckay",Finance,Enterprise,2024-03-18,,,,
+256,18,"Romero, Palmer and Frost",Finance,SMB,2024-01-12,,,,
+257,4,Diaz PLC,Manufacturing,Enterprise,2024-05-24,,,,
+258,23,Alvarez-Beck,Healthcare,Enterprise,2024-08-12,2024-08-20,,,
+259,1,Brown-Buck,Finance,Enterprise,2024-09-09,,,,
+260,14,Horton-James,Healthcare,Mid-Market,2024-06-08,2024-06-24,2024-07-13,2024-07-25,52886.05
+261,27,Gonzales-Carson,Retail,SMB,2024-03-15,,,,
+262,25,"Jennings, Turner and Fernandez",Finance,Enterprise,2024-07-19,,,,
+263,16,"Golden, Smith and Smith",Manufacturing,SMB,2024-04-02,,,,
+264,27,Hall Ltd,Retail,SMB,2024-05-08,2024-06-04,,,
+265,25,Petersen-Ayala,Finance,Enterprise,2024-12-31,,,,
+266,25,Jacobson-Johnson,Finance,Enterprise,2024-08-14,,,,
+267,2,Hughes Group,Manufacturing,SMB,2024-04-11,2024-05-06,,,
+268,22,Mitchell-Pitts,Healthcare,SMB,2024-04-16,2024-05-08,2024-05-23,,
+269,24,Herrera-Shepard,Healthcare,Enterprise,2024-01-22,2024-02-09,2024-02-22,,
+270,10,"Deleon, Meyer and Hernandez",Manufacturing,Enterprise,2024-04-11,2024-04-13,2024-04-24,2024-05-19,96771.8
+271,11,"Weaver, Johnson and Kirby",Healthcare,Enterprise,2024-01-08,,,,
+272,9,"Stephens, Webb and Stewart",Finance,Mid-Market,2024-10-26,,,,
+273,26,"Weaver, Chan and Fleming",Technology,SMB,2024-05-04,,,,
+274,2,"Delacruz, Walker and Nguyen",Manufacturing,SMB,2024-10-24,2024-11-09,2024-11-18,,
+275,3,Moss LLC,Retail,SMB,2024-05-07,,,,
+276,3,Moreno Group,Retail,SMB,2024-12-17,2025-01-16,2025-02-14,2025-02-27,56550.06
+277,5,"Smith, Oconnell and Williams",Healthcare,Mid-Market,2024-12-25,2024-12-29,,,
+278,8,"Morris, Hall and Barron",Retail,Mid-Market,2024-06-11,2024-07-07,2024-07-23,2024-08-30,111312.38
+279,1,Garrett-Hudson,Finance,Enterprise,2024-12-18,2025-01-11,,,
+280,29,Pena-Torres,Finance,Mid-Market,2024-01-21,2024-02-05,2024-02-27,2024-03-20,87171.75
+281,18,"Mccarthy, Baker and Wilson",Finance,SMB,2024-06-27,2024-07-12,,,
+282,27,Arnold-Allen,Retail,SMB,2024-11-02,2024-11-20,,,
+283,17,Price LLC,Retail,Mid-Market,2024-03-20,2024-04-16,,,
+284,12,"Little, Smith and Galvan",Finance,SMB,2024-08-20,,,,
+285,21,"Delacruz, Carr and Lopez",Retail,SMB,2024-09-16,2024-09-22,2024-10-16,2024-12-14,94928.61
+286,11,"Salinas, Reeves and Hanson",Healthcare,Enterprise,2024-02-02,2024-02-20,2024-03-02,2024-04-12,116031.44
+287,5,Brown-Brown,Healthcare,Mid-Market,2024-11-09,,,,
+288,14,"Kirby, Carter and Ward",Healthcare,Mid-Market,2024-11-24,2024-11-28,2024-12-05,,
+289,5,Thomas PLC,Healthcare,Mid-Market,2024-04-01,2024-04-08,,,
+290,7,"Miller, Brown and Esparza",Manufacturing,Enterprise,2024-02-20,,,,
+291,21,Holt PLC,Retail,SMB,2024-07-17,2024-08-03,2024-08-26,,
+292,12,"Clark, Mendoza and Thomas",Finance,SMB,2024-04-23,2024-04-26,,,
+293,30,Salazar PLC,Retail,Enterprise,2024-04-16,2024-05-16,2024-05-23,,
+294,21,Ward-Smith,Retail,SMB,2024-02-01,2024-02-25,2024-03-14,2024-05-13,107722.9
+295,27,Villanueva-Howell,Retail,SMB,2024-11-11,,,,
+296,2,"Hutchinson, Ayers and Martin",Manufacturing,SMB,2024-02-06,2024-02-09,2024-03-01,,
+297,24,Cunningham-Holder,Healthcare,Enterprise,2024-04-28,2024-05-05,,,
+298,22,Johnson Inc,Healthcare,SMB,2024-05-07,2024-05-13,2024-06-04,,
+299,4,Harmon-Jennings,Manufacturing,Enterprise,2024-11-22,2024-12-14,2025-01-09,,
+300,4,Joyce PLC,Manufacturing,Enterprise,2024-03-26,2024-04-13,2024-04-28,2024-06-11,149772.87
+301,15,Long Group,Retail,Enterprise,2024-06-29,2024-07-17,2024-08-01,2024-09-06,115806.73
+302,14,"Parker, Mooney and Joseph",Healthcare,Mid-Market,2024-06-14,2024-07-03,2024-07-20,2024-09-15,41842.92
+303,15,Bates LLC,Retail,Enterprise,2024-08-17,2024-08-18,2024-09-01,2024-10-14,24587.43
+304,29,Mcknight PLC,Finance,Mid-Market,2024-06-03,,,,
+305,8,Chase-Wells,Retail,Mid-Market,2024-04-19,2024-04-20,2024-05-17,2024-07-01,79134.37
+306,19,Yang PLC,Technology,SMB,2024-10-19,,,,
+307,2,"Pacheco, Bennett and Mclaughlin",Manufacturing,SMB,2024-08-23,2024-08-28,,,
+308,29,Bailey Ltd,Finance,Mid-Market,2024-10-25,,,,
+309,9,Barton-Miller,Finance,Mid-Market,2024-06-02,,,,
+310,13,Miller-Ellison,Retail,SMB,2024-10-18,2024-11-11,,,
+311,11,Solis-Pratt,Healthcare,Enterprise,2024-09-04,,,,
+312,27,Finley-Mccormick,Retail,SMB,2024-12-19,2025-01-15,2025-02-08,2025-02-20,110964.46
+313,19,Williams-Payne,Technology,SMB,2024-07-14,,,,
+314,2,Contreras-Campbell,Manufacturing,SMB,2024-06-20,2024-07-17,2024-07-25,2024-08-18,113413.41
+315,28,"Ward, Phillips and Wilson",Retail,SMB,2024-11-04,2024-11-25,2024-12-12,,
+316,17,King LLC,Retail,Mid-Market,2024-01-22,2024-02-10,,,
+317,17,Pittman-Lee,Retail,Mid-Market,2024-12-23,,,,
+318,2,"Evans, Gallagher and Baker",Manufacturing,SMB,2024-12-10,2024-12-23,2025-01-21,2025-03-04,18062.03
+319,14,"Williams, Gutierrez and Chambers",Healthcare,Mid-Market,2024-05-28,2024-06-02,,,
+320,3,"Patterson, Brown and Jordan",Retail,SMB,2024-08-31,2024-09-02,2024-09-15,,
+321,17,Brown-Mann,Retail,Mid-Market,2024-08-10,2024-08-15,2024-09-04,2024-10-15,62321.23
+322,19,Ramirez Inc,Technology,SMB,2024-04-10,2024-05-04,2024-05-16,,
+323,25,Travis-Tyler,Finance,Enterprise,2024-08-08,2024-09-07,2024-09-15,2024-10-22,57963.81
+324,7,Garcia-Smith,Manufacturing,Enterprise,2024-06-13,2024-07-04,,,
+325,10,"Thompson, Mills and Velez",Manufacturing,Enterprise,2024-03-27,2024-04-16,2024-05-16,,
+326,5,Bowen-Ramsey,Healthcare,Mid-Market,2024-08-13,,,,
+327,27,Perry-Morrison,Retail,SMB,2024-04-29,,,,
+328,12,"Harrison, Mcintosh and Vasquez",Finance,SMB,2024-03-20,2024-04-17,,,
+329,24,Mitchell-Mathis,Healthcare,Enterprise,2024-01-28,,,,
+330,20,"Guzman, Smith and Merritt",Manufacturing,Mid-Market,2024-03-16,2024-04-12,,,
+331,11,"Jenkins, Jones and Anderson",Healthcare,Enterprise,2024-12-21,2024-12-31,2025-01-05,,
+332,24,Smith Inc,Healthcare,Enterprise,2024-10-02,,,,
+333,18,Garza-Butler,Finance,SMB,2024-09-24,2024-10-12,2024-11-09,2025-01-02,106319.51
+334,1,Torres Inc,Finance,Enterprise,2024-07-11,2024-08-02,2024-08-15,,
+335,10,Davis PLC,Manufacturing,Enterprise,2024-04-12,2024-05-02,,,
+336,15,Wilson and Sons,Retail,Enterprise,2024-12-01,2024-12-04,,,
+337,9,Ramirez-Fields,Finance,Mid-Market,2024-12-05,2024-12-27,,,
+338,4,"Ward, Lee and Thomas",Manufacturing,Enterprise,2024-01-10,,,,
+339,29,Brown Inc,Finance,Mid-Market,2024-11-28,2024-12-11,2025-01-07,,
+340,11,"Marshall, Gibson and Thomas",Healthcare,Enterprise,2024-09-05,2024-09-23,,,
+341,7,Moore-Baxter,Manufacturing,Enterprise,2024-09-13,2024-10-01,2024-10-06,,
+342,30,Valdez Inc,Retail,Enterprise,2024-09-28,2024-10-14,,,
+343,6,Alexander Inc,Manufacturing,SMB,2024-01-10,2024-01-22,,,
+344,10,Noble-Patterson,Manufacturing,Enterprise,2024-04-30,2024-05-17,,,
+345,2,"Hernandez, Davis and Briggs",Manufacturing,SMB,2024-11-16,,,,
+346,13,Miles Group,Retail,SMB,2024-01-16,2024-01-25,,,
+347,11,Hernandez PLC,Healthcare,Enterprise,2024-07-20,2024-07-23,2024-08-13,2024-10-01,131541.71
+348,22,Ellis Inc,Healthcare,SMB,2024-04-26,2024-05-15,,,
+349,10,"Peterson, Meyers and Johnson",Manufacturing,Enterprise,2024-11-05,2024-11-23,,,
+350,21,Gutierrez LLC,Retail,SMB,2024-03-11,2024-04-02,2024-04-11,,
+351,23,"Oconnor, Johnston and Esparza",Healthcare,Enterprise,2024-09-25,2024-10-09,2024-11-07,,
+352,30,Gonzalez-Adams,Retail,Enterprise,2024-10-16,2024-10-27,,,
+353,18,Huynh and Sons,Finance,SMB,2024-03-01,,,,
+354,27,"Weaver, Fernandez and Jones",Retail,SMB,2024-03-15,2024-04-09,,,
+355,14,Bender-Russell,Healthcare,Mid-Market,2024-07-29,2024-08-22,2024-09-16,2024-10-13,27033.77
+356,7,Mendoza Group,Manufacturing,Enterprise,2024-02-24,,,,
+357,1,"Liu, Huerta and Wright",Finance,Enterprise,2024-11-09,2024-11-29,2024-12-11,2025-01-04,104669.79
+358,12,"Williams, Flores and Rangel",Finance,SMB,2024-02-10,2024-02-26,,,
+359,28,"Martin, Mendez and Garcia",Retail,SMB,2024-11-05,2024-11-26,,,
+360,28,"Howard, Cook and Fox",Retail,SMB,2024-07-17,2024-07-22,,,
+361,8,"Frank, Stewart and Nichols",Retail,Mid-Market,2024-01-17,2024-01-18,2024-02-05,,
+362,22,Faulkner-Boyle,Healthcare,SMB,2024-04-13,2024-04-16,,,
+363,15,Copeland PLC,Retail,Enterprise,2024-11-11,2024-11-22,2024-12-04,,
+364,25,Kelly Group,Finance,Enterprise,2024-01-22,2024-02-18,,,
+365,11,"Mayer, Perez and Bates",Healthcare,Enterprise,2024-07-20,2024-08-13,2024-09-04,2024-10-29,119103.38
+366,17,Rangel Ltd,Retail,Mid-Market,2024-02-25,2024-03-23,2024-04-04,2024-05-09,147655.44
+367,2,Young LLC,Manufacturing,SMB,2024-10-12,2024-11-06,2024-11-12,,
+368,15,"Moore, Parker and Holmes",Retail,Enterprise,2024-07-22,2024-08-16,2024-09-04,,
+369,10,Martinez-Hunter,Manufacturing,Enterprise,2024-11-09,2024-12-02,2024-12-11,,
+370,21,Long PLC,Retail,SMB,2024-08-19,,,,
+371,17,Martinez-Payne,Retail,Mid-Market,2024-02-27,,,,
+372,19,Smith-Smith,Technology,SMB,2024-12-22,2025-01-04,2025-01-23,,
+373,15,"Herrera, Rodriguez and Martinez",Retail,Enterprise,2024-10-29,2024-11-27,,,
+374,15,Pollard LLC,Retail,Enterprise,2024-02-16,,,,
+375,23,Bennett-Johnson,Healthcare,Enterprise,2024-11-28,2024-12-24,,,
+376,24,Kramer-Jones,Healthcare,Enterprise,2024-03-04,,,,
+377,23,"Krueger, Jensen and Wright",Healthcare,Enterprise,2024-08-18,2024-08-21,2024-09-07,2024-10-19,93750.52
+378,6,Gay-Wright,Manufacturing,SMB,2024-07-12,2024-07-14,2024-07-29,2024-09-19,130087.51
+379,6,Banks-Cooper,Manufacturing,SMB,2024-03-15,,,,
+380,23,Vincent PLC,Healthcare,Enterprise,2024-01-27,2024-02-06,2024-02-25,,
+381,6,Hoffman and Sons,Manufacturing,SMB,2024-03-01,2024-03-08,,,
+382,25,Lyons Group,Finance,Enterprise,2024-05-09,,,,
+383,16,"Marshall, Ballard and Cruz",Manufacturing,SMB,2024-09-12,2024-09-13,2024-10-03,,
+384,19,Graham PLC,Technology,SMB,2024-12-03,2024-12-17,2025-01-10,2025-02-04,132914.34
+385,9,Wilson Inc,Finance,Mid-Market,2024-11-13,2024-12-10,2024-12-16,,
+386,2,Scott-Nielsen,Manufacturing,SMB,2024-11-30,2024-12-05,2024-12-31,2025-02-17,48274.02
+387,30,Waters-Castro,Retail,Enterprise,2024-02-14,,,,
+388,14,"Williams, Carpenter and Rodriguez",Healthcare,Mid-Market,2024-04-01,,,,
+389,10,"Martinez, Rodriguez and Jenkins",Manufacturing,Enterprise,2024-11-08,2024-12-01,2024-12-31,2025-02-08,113653.55
+390,12,Olsen-Collier,Finance,SMB,2024-01-19,,,,
+391,10,"Williams, Burton and Harris",Manufacturing,Enterprise,2024-06-14,2024-06-27,2024-07-26,,
+392,18,Sullivan-Montgomery,Finance,SMB,2024-02-03,,,,
+393,5,Hicks-Rhodes,Healthcare,Mid-Market,2024-03-03,2024-03-12,,,
+394,14,Massey and Sons,Healthcare,Mid-Market,2024-09-25,,,,
+395,7,"Watson, Cox and Jackson",Manufacturing,Enterprise,2024-11-09,,,,
+396,19,Johnson-Daniels,Technology,SMB,2024-11-18,2024-11-21,2024-12-18,2025-02-16,148010.37
+397,10,Colon and Sons,Manufacturing,Enterprise,2024-08-06,2024-08-17,,,
+398,19,"Mitchell, Martin and Powell",Technology,SMB,2024-11-15,2024-11-20,2024-12-10,2025-01-29,77172.46
+399,26,Osborne Ltd,Technology,SMB,2024-04-02,2024-04-10,2024-04-21,,
+400,1,Russell-Evans,Finance,Enterprise,2024-08-26,2024-08-30,2024-09-10,2024-10-16,65035.97
+401,11,Hensley Group,Healthcare,Enterprise,2024-06-28,2024-07-19,,,
+402,21,Cox Ltd,Retail,SMB,2024-04-13,2024-04-22,2024-05-06,,
+403,18,"York, English and White",Finance,SMB,2024-06-14,2024-06-18,2024-07-03,,
+404,19,James-Lewis,Technology,SMB,2024-11-11,2024-12-08,,,
+405,11,"Flores, Harris and Vaughan",Healthcare,Enterprise,2024-06-22,2024-07-08,2024-08-07,,
+406,5,"Clark, Jensen and Melendez",Healthcare,Mid-Market,2024-09-03,,,,
+407,15,"Cline, Davidson and Oconnell",Retail,Enterprise,2024-10-01,2024-10-16,2024-11-03,2024-11-16,126090.33
+408,10,Miller Inc,Manufacturing,Enterprise,2024-10-16,2024-10-27,2024-11-01,,
+409,22,"Garcia, Wright and Ayala",Healthcare,SMB,2024-06-18,2024-07-17,2024-07-24,2024-08-20,126907.18
+410,11,"Lamb, Sullivan and Cox",Healthcare,Enterprise,2024-07-11,2024-08-07,,,
+411,20,"Jennings, Park and Carter",Manufacturing,Mid-Market,2024-07-18,,,,
+412,4,Lynch-Cox,Manufacturing,Enterprise,2024-06-06,2024-06-17,2024-06-30,,
+413,16,"Day, Simon and Cantrell",Manufacturing,SMB,2024-05-01,2024-05-28,2024-06-08,2024-06-29,21273.53
+414,26,Cherry PLC,Technology,SMB,2024-01-20,2024-02-19,,,
+415,17,Johnson-Parker,Retail,Mid-Market,2024-01-13,2024-02-11,2024-02-22,,
+416,16,Rojas-Cohen,Manufacturing,SMB,2024-09-25,2024-10-06,,,
+417,28,Davis-Perez,Retail,SMB,2024-02-20,2024-03-08,2024-03-17,,
+418,2,Rios-Martin,Manufacturing,SMB,2024-08-23,2024-09-20,2024-09-25,,
+419,2,Tran-Pope,Manufacturing,SMB,2024-12-17,2025-01-14,,,
+420,15,Thomas LLC,Retail,Enterprise,2024-01-24,,,,
+421,25,"Hurley, Jackson and Kane",Finance,Enterprise,2024-12-03,2024-12-04,2024-12-18,2025-01-10,51527.65
+422,7,Garcia-Mejia,Manufacturing,Enterprise,2024-05-26,,,,
+423,11,Galloway LLC,Healthcare,Enterprise,2024-08-13,2024-08-22,,,
+424,9,"Kelly, Beltran and Salinas",Finance,Mid-Market,2024-02-28,,,,
+425,20,"Weaver, Gibson and Hubbard",Manufacturing,Mid-Market,2024-10-13,2024-10-20,2024-11-11,,
+426,5,"Ponce, Thompson and Jenkins",Healthcare,Mid-Market,2024-12-26,2025-01-14,,,
+427,3,Campbell-Russell,Retail,SMB,2024-06-08,2024-06-19,2024-06-25,,
+428,16,Smith-Irwin,Manufacturing,SMB,2024-12-11,,,,
+429,13,"Moss, Chen and Hernandez",Retail,SMB,2024-01-28,,,,
+430,13,Castillo-Ramirez,Retail,SMB,2024-04-01,2024-04-30,2024-05-27,2024-07-15,56565.53
+431,11,Mcintyre-Campbell,Healthcare,Enterprise,2024-04-11,2024-05-03,2024-05-10,2024-07-07,115842.1
+432,19,Padilla Inc,Technology,SMB,2024-03-08,,,,
+433,26,"Allen, Taylor and Hubbard",Technology,SMB,2024-12-23,2025-01-07,,,
+434,21,Mullen Group,Retail,SMB,2024-12-29,2025-01-14,,,
+435,8,Delgado Group,Retail,Mid-Market,2024-03-14,2024-04-03,,,
+436,12,Brown Group,Finance,SMB,2024-07-19,,,,
+437,30,Patel Ltd,Retail,Enterprise,2024-12-06,2025-01-03,2025-01-22,,
+438,3,"Ryan, Smith and Bennett",Retail,SMB,2024-08-31,,,,
+439,16,"Taylor, Kelley and Wu",Manufacturing,SMB,2024-08-24,2024-09-03,2024-09-27,2024-11-08,19925.17
+440,27,Taylor Ltd,Retail,SMB,2024-12-31,2025-01-11,2025-01-18,2025-03-03,71841.35
+441,19,"Hubbard, Owens and Wilson",Technology,SMB,2024-07-30,,,,
+442,8,"Butler, Hines and Howard",Retail,Mid-Market,2024-10-07,,,,
+443,16,Bell Inc,Manufacturing,SMB,2024-07-15,,,,
+444,7,Kennedy LLC,Manufacturing,Enterprise,2024-12-21,2025-01-16,2025-02-08,2025-03-24,105649.31
+445,6,"Taylor, Farmer and Smith",Manufacturing,SMB,2024-12-05,2024-12-29,2025-01-21,2025-02-07,90863.65
+446,15,"Carey, Duncan and Christensen",Retail,Enterprise,2024-06-15,2024-07-12,2024-07-26,2024-08-09,91747.58
+447,22,"Brown, Hernandez and Serrano",Healthcare,SMB,2024-11-01,2024-11-14,,,
+448,21,"Brown, Harris and Jones",Retail,SMB,2024-12-04,,,,
+449,7,Freeman Group,Manufacturing,Enterprise,2024-03-12,2024-04-10,2024-05-10,,
+450,5,"Rodriguez, Pittman and Nolan",Healthcare,Mid-Market,2024-12-04,,,,
+451,18,Herrera Group,Finance,SMB,2024-05-29,2024-06-17,2024-06-28,2024-07-28,48461.62
+452,26,Robinson Ltd,Technology,SMB,2024-12-13,2025-01-12,2025-01-28,2025-03-16,6177.29
+453,17,Rios Inc,Retail,Mid-Market,2024-07-25,2024-08-22,,,
+454,12,Gonzalez-Kelly,Finance,SMB,2024-10-08,2024-10-09,2024-10-25,,
+455,10,"Hays, Wilson and Scott",Manufacturing,Enterprise,2024-01-16,,,,
+456,23,Guerrero-Copeland,Healthcare,Enterprise,2024-10-29,2024-11-09,2024-11-26,,
+457,18,Burke-Mcclure,Finance,SMB,2024-04-18,2024-05-04,,,
+458,18,Wise Group,Finance,SMB,2024-07-15,2024-07-27,2024-08-05,,
+459,28,Lam-Pineda,Retail,SMB,2024-12-09,,,,
+460,1,Hart-Adams,Finance,Enterprise,2024-02-06,2024-02-11,2024-03-02,2024-03-20,17276.2
+461,21,Thornton-Baxter,Retail,SMB,2024-07-31,2024-08-29,2024-09-22,2024-11-10,31070.62
+462,17,Lowery-Robbins,Retail,Mid-Market,2024-08-05,2024-08-20,,,
+463,8,Herrera-Bishop,Retail,Mid-Market,2024-04-05,2024-04-06,2024-05-04,,
+464,17,Garza-Rivera,Retail,Mid-Market,2024-05-17,2024-06-04,2024-06-10,2024-07-26,75073.88
+465,12,Weber and Sons,Finance,SMB,2024-02-27,2024-03-21,,,
+466,24,"Preston, Rivas and Roy",Healthcare,Enterprise,2024-09-26,2024-10-21,2024-11-09,2024-12-22,134037.74
+467,3,Koch-Martin,Retail,SMB,2024-05-05,2024-05-29,2024-06-24,,
+468,21,Aguirre and Sons,Retail,SMB,2024-10-03,2024-10-13,2024-10-28,2024-11-07,72985.98
+469,17,"Johnson, Cooper and Farmer",Retail,Mid-Market,2024-08-28,2024-09-08,2024-10-08,,
+470,6,"Baker, Green and Ashley",Manufacturing,SMB,2024-01-19,2024-02-08,2024-03-07,2024-04-02,13905.58
+471,16,"Mcneil, Fletcher and Ibarra",Manufacturing,SMB,2024-10-23,,,,
+472,2,Gutierrez-Stanley,Manufacturing,SMB,2024-12-02,2024-12-28,2025-01-02,,
+473,3,"Walker, Wilson and Johnson",Retail,SMB,2024-03-05,2024-04-02,2024-04-15,,
+474,9,King-Fuentes,Finance,Mid-Market,2024-05-20,2024-05-21,2024-06-14,,
+475,19,Russell and Sons,Technology,SMB,2024-03-18,2024-03-30,2024-04-12,2024-05-07,75313.18
+476,26,"Mccullough, Lee and Jones",Technology,SMB,2024-09-27,2024-10-08,2024-10-17,2024-11-05,126454.06
+477,25,Davidson LLC,Finance,Enterprise,2024-07-30,2024-08-07,2024-09-04,2024-09-27,88774.82
+478,27,Nelson LLC,Retail,SMB,2024-06-25,,,,
+479,9,Jackson LLC,Finance,Mid-Market,2024-02-29,,,,
+480,15,Evans-Galvan,Retail,Enterprise,2024-07-23,2024-08-08,2024-09-06,2024-09-30,60071.12
+481,23,Jones-Rivera,Healthcare,Enterprise,2024-07-18,2024-07-23,2024-08-10,,
+482,30,Taylor-Ball,Retail,Enterprise,2024-08-17,2024-08-28,2024-09-23,2024-10-09,138068.26
+483,21,Sanchez Inc,Retail,SMB,2024-06-30,2024-07-14,2024-08-08,2024-09-08,44197.29
+484,26,"Garcia, Haas and Silva",Technology,SMB,2024-02-20,,,,
+485,19,Anderson Inc,Technology,SMB,2024-07-19,2024-08-10,2024-09-07,2024-11-05,33264.22
+486,11,Carpenter Inc,Healthcare,Enterprise,2024-12-12,2024-12-18,,,
+487,1,Green-Rodriguez,Finance,Enterprise,2024-12-10,,,,
+488,3,Warren LLC,Retail,SMB,2024-01-07,2024-01-24,,,
+489,15,Bishop Group,Retail,Enterprise,2024-06-28,,,,
+490,10,Williams-Baxter,Manufacturing,Enterprise,2024-05-08,,,,
+491,1,Mullen-Warner,Finance,Enterprise,2024-11-13,,,,
+492,20,"Yates, Wheeler and Page",Manufacturing,Mid-Market,2024-12-02,2024-12-09,2025-01-03,,
+493,4,"Campbell, King and Olsen",Manufacturing,Enterprise,2024-02-14,2024-02-19,,,
+494,25,Arroyo LLC,Finance,Enterprise,2024-11-27,2024-12-03,2024-12-30,,
+495,10,Byrd LLC,Manufacturing,Enterprise,2024-08-27,2024-08-30,2024-09-12,2024-11-05,135991.77
+496,25,"Rocha, Wilson and Greene",Finance,Enterprise,2024-06-14,,,,
+497,25,"Ross, Ross and Jensen",Finance,Enterprise,2024-02-07,,,,
+498,2,"Nelson, Gonzales and Cooper",Manufacturing,SMB,2024-07-14,2024-07-16,,,
+499,27,"Lowe, Wu and Fisher",Retail,SMB,2024-05-15,,,,
+500,3,Potter-Martinez,Retail,SMB,2024-09-08,2024-09-15,2024-09-25,2024-10-11,25861.53
+501,25,Maxwell Inc,Finance,Enterprise,2024-08-08,,,,
+502,21,Summers-Underwood,Retail,SMB,2024-02-24,2024-03-18,,,
+503,2,Lowe Group,Manufacturing,SMB,2024-02-07,,,,
+504,24,Vargas Ltd,Healthcare,Enterprise,2024-05-08,2024-05-09,2024-05-18,2024-05-28,140269.59
+505,22,"Huang, Jenkins and Anderson",Healthcare,SMB,2024-07-18,,,,
+506,23,Bishop-Carpenter,Healthcare,Enterprise,2024-06-17,2024-07-06,,,
+507,23,"Morton, Price and Flynn",Healthcare,Enterprise,2024-09-08,2024-09-21,2024-10-20,2024-11-03,83318.66
+508,1,"Ray, Dudley and Mcguire",Finance,Enterprise,2024-07-15,2024-08-11,2024-08-19,2024-09-20,53348.76
+509,10,Nunez and Sons,Manufacturing,Enterprise,2024-07-24,,,,
+510,21,Myers Group,Retail,SMB,2024-02-16,2024-03-15,2024-03-22,2024-05-19,116143.67
+511,21,"Wallace, Garcia and Allen",Retail,SMB,2024-04-13,,,,
+512,2,Davis Ltd,Manufacturing,SMB,2024-07-15,2024-07-25,2024-08-02,2024-09-03,75543.01
+513,29,Garcia Inc,Finance,Mid-Market,2024-11-19,2024-11-26,,,
+514,7,"Solis, Harrison and Castro",Manufacturing,Enterprise,2024-01-13,2024-02-01,,,
+515,13,"Roberts, Zavala and Cameron",Retail,SMB,2024-02-02,2024-02-23,,,
+516,18,Cunningham PLC,Finance,SMB,2024-08-18,2024-08-19,,,
+517,2,Conway-Cunningham,Manufacturing,SMB,2024-06-21,2024-06-23,2024-07-04,2024-08-25,80852.35
+518,22,Martin Ltd,Healthcare,SMB,2024-10-01,,,,
+519,19,Wall-Haley,Technology,SMB,2024-04-29,2024-05-01,2024-05-21,2024-06-30,136540.94
+520,20,"Atkinson, Robinson and Palmer",Manufacturing,Mid-Market,2024-01-24,,,,
+521,21,"Williams, Gonzalez and Hernandez",Retail,SMB,2024-03-07,,,,
+522,21,Cook-Carr,Retail,SMB,2024-01-26,2024-02-22,2024-03-12,2024-04-28,14273.85
+523,27,"Rodriguez, Griffin and Smith",Retail,SMB,2024-02-24,,,,
+524,20,Thomas-Green,Manufacturing,Mid-Market,2024-11-11,,,,
+525,26,"Macias, Blake and Higgins",Technology,SMB,2024-04-13,2024-05-09,2024-06-06,2024-07-06,22516.35
+526,22,Adams LLC,Healthcare,SMB,2024-10-21,2024-11-01,2024-12-01,,
+527,2,Singh and Sons,Manufacturing,SMB,2024-10-30,,,,
+528,3,"Turner, Turner and Brown",Retail,SMB,2024-03-02,,,,
+529,25,Williams Group,Finance,Enterprise,2024-07-31,,,,
+530,12,Smith-Dalton,Finance,SMB,2024-10-10,,,,
+531,8,Williams-Lee,Retail,Mid-Market,2024-10-24,,,,
+532,4,Johnson Ltd,Manufacturing,Enterprise,2024-11-19,2024-12-14,,,
+533,29,Smith-Wiley,Finance,Mid-Market,2024-09-06,,,,
+534,1,Maddox-Bennett,Finance,Enterprise,2024-04-01,2024-04-24,2024-05-08,,
+535,26,Patterson-Webster,Technology,SMB,2024-08-31,2024-09-07,,,
+536,9,Hood-Bailey,Finance,Mid-Market,2024-09-24,2024-10-02,2024-10-26,2024-12-13,31100.07
+537,16,Ryan LLC,Manufacturing,SMB,2024-11-09,2024-11-30,2024-12-14,,
+538,1,"Fuentes, Monroe and Nicholson",Finance,Enterprise,2024-10-12,,,,
+539,4,"Navarro, Cox and Mueller",Manufacturing,Enterprise,2024-09-28,2024-10-18,,,
+540,25,Maldonado-Garcia,Finance,Enterprise,2024-10-03,2024-10-18,2024-11-13,,
+541,2,"Chambers, Clarke and Howard",Manufacturing,SMB,2024-04-09,,,,
+542,5,Buchanan-Tran,Healthcare,Mid-Market,2024-12-16,2025-01-15,2025-01-25,,
+543,30,Ibarra-Thompson,Retail,Enterprise,2024-01-23,,,,
+544,12,"Johnston, Hughes and Sullivan",Finance,SMB,2024-05-25,,,,
+545,9,Barton Ltd,Finance,Mid-Market,2024-06-20,2024-07-19,2024-07-25,,
+546,2,Anderson-Holmes,Manufacturing,SMB,2024-10-02,,,,
+547,26,Rose-Wilson,Technology,SMB,2024-01-15,2024-01-19,,,
+548,8,Porter Inc,Retail,Mid-Market,2024-08-15,2024-08-26,2024-09-23,2024-10-23,38359.17
+549,4,Goodwin-Bell,Manufacturing,Enterprise,2024-06-15,,,,
+550,8,Little-Carson,Retail,Mid-Market,2024-07-30,2024-08-12,2024-08-19,,
+551,16,Tran-Cantu,Manufacturing,SMB,2024-01-28,2024-02-02,,,
+552,20,Little Inc,Manufacturing,Mid-Market,2024-08-20,,,,
+553,12,Mitchell-Hicks,Finance,SMB,2024-03-10,2024-03-17,2024-03-30,,
+554,5,Lester-Cline,Healthcare,Mid-Market,2024-01-17,2024-01-19,,,
+555,4,Montgomery-Gomez,Manufacturing,Enterprise,2024-08-26,2024-09-01,2024-09-13,2024-10-31,27734.28
+556,26,Roach-Little,Technology,SMB,2024-11-22,2024-12-21,,,
+557,18,Newman-Bradford,Finance,SMB,2024-04-27,,,,
+558,28,Coleman-Ramirez,Retail,SMB,2024-09-24,2024-10-01,2024-10-20,,
+559,24,Brown-Hines,Healthcare,Enterprise,2024-08-07,2024-08-15,,,
+560,14,Mullen LLC,Healthcare,Mid-Market,2024-10-23,,,,
+561,30,"Gibson, Dyer and Baker",Retail,Enterprise,2024-10-29,2024-11-28,2024-12-03,,
+562,2,Graves-Nelson,Manufacturing,SMB,2024-01-21,2024-02-14,2024-02-20,,
+563,13,Waters-Gilmore,Retail,SMB,2024-09-02,2024-09-25,2024-10-14,,
+564,3,Wilson-Carter,Retail,SMB,2024-10-12,2024-11-04,2024-11-15,,
+565,10,Cook-Jones,Manufacturing,Enterprise,2024-05-02,2024-05-05,,,
+566,22,Castillo-Wilkins,Healthcare,SMB,2024-06-05,,,,
+567,15,Simon-Nixon,Retail,Enterprise,2024-10-19,2024-10-20,2024-11-08,2025-01-02,63777.25
+568,26,Berry LLC,Technology,SMB,2024-07-08,2024-07-31,2024-08-25,,
+569,29,"Rodgers, Matthews and Stone",Finance,Mid-Market,2024-12-19,2024-12-21,,,
+570,25,"Gonzalez, Walter and Reed",Finance,Enterprise,2024-05-18,2024-06-07,2024-07-07,,
+571,22,Baker Group,Healthcare,SMB,2024-02-11,2024-02-22,2024-02-28,2024-04-21,57778.63
+572,2,Ortiz-White,Manufacturing,SMB,2024-02-26,2024-03-12,2024-03-28,,
+573,21,Nixon and Sons,Retail,SMB,2024-10-13,2024-10-31,2024-11-11,,
+574,11,"Meyer, Sandoval and Turner",Healthcare,Enterprise,2024-05-02,2024-05-23,2024-06-21,2024-08-14,35420.13
+575,24,Allison Ltd,Healthcare,Enterprise,2024-04-25,2024-05-24,,,
+576,22,Carlson-Ramirez,Healthcare,SMB,2024-08-04,,,,
+577,3,Johnson-Obrien,Retail,SMB,2024-07-09,2024-07-25,2024-08-02,,
+578,18,Ibarra-Green,Finance,SMB,2024-12-13,2025-01-11,,,
+579,20,Bryant-Davis,Manufacturing,Mid-Market,2024-07-07,2024-07-30,2024-08-06,,
+580,29,Olson and Sons,Finance,Mid-Market,2024-08-22,,,,
+581,13,"Davis, Nelson and Miller",Retail,SMB,2024-04-01,,,,
+582,3,Rodriguez PLC,Retail,SMB,2024-02-25,,,,
+583,4,"Page, Howard and Mendoza",Manufacturing,Enterprise,2024-12-22,,,,
+584,5,"Preston, Holland and Phelps",Healthcare,Mid-Market,2024-04-14,2024-05-05,,,
+585,14,Richmond-Gallagher,Healthcare,Mid-Market,2024-12-15,2024-12-20,2025-01-07,,
+586,21,Simmons Inc,Retail,SMB,2024-01-11,,,,
+587,3,"Munoz, Allen and Warren",Retail,SMB,2024-01-12,2024-01-20,2024-02-10,2024-03-17,88912.17
+588,21,Tucker Inc,Retail,SMB,2024-11-26,2024-12-12,2025-01-08,2025-02-22,69562.16
+589,10,White-House,Manufacturing,Enterprise,2024-10-17,,,,
+590,26,"Mitchell, Bailey and Daniels",Technology,SMB,2024-06-05,,,,
+591,9,"Smith, Charles and Pena",Finance,Mid-Market,2024-04-26,2024-05-06,2024-05-12,,
+592,10,Rivera-Wheeler,Manufacturing,Enterprise,2024-08-21,2024-09-10,2024-10-07,2024-10-28,146114.88
+593,27,Ramos-Cook,Retail,SMB,2024-12-28,2025-01-19,2025-01-29,,
+594,2,Brown-Davis,Manufacturing,SMB,2024-06-11,2024-06-26,,,
+595,6,"Smith, Jacobs and Torres",Manufacturing,SMB,2024-04-15,2024-04-17,2024-05-03,,
+596,15,Martinez LLC,Retail,Enterprise,2024-10-03,2024-10-21,,,
+597,30,Barnes-Washington,Retail,Enterprise,2024-01-13,2024-01-29,2024-02-17,2024-03-07,5622.67
+598,24,Montgomery-Walters,Healthcare,Enterprise,2024-10-06,2024-10-17,2024-10-31,,
+599,10,Keller-Anderson,Manufacturing,Enterprise,2024-10-20,2024-11-15,2024-12-04,,
+600,4,Alvarado-Zamora,Manufacturing,Enterprise,2024-09-02,2024-09-07,2024-09-15,,
+601,13,Smith-Martinez,Retail,SMB,2024-11-12,2024-11-27,,,
+602,11,"Mason, Brown and Snyder",Healthcare,Enterprise,2024-01-29,2024-02-05,2024-02-17,2024-04-16,45299.44
+603,1,Dodson Ltd,Finance,Enterprise,2024-02-12,2024-02-27,2024-03-05,2024-04-09,33195.26
+604,11,Welch-Kerr,Healthcare,Enterprise,2024-11-04,2024-11-06,2024-11-22,,
+605,23,"Townsend, Boyer and Harvey",Healthcare,Enterprise,2024-08-06,2024-08-18,,,
+606,12,"Mclean, Lopez and Yoder",Finance,SMB,2024-06-28,2024-07-13,2024-07-20,,
+607,29,Graham-Woods,Finance,Mid-Market,2024-08-15,2024-08-29,2024-09-12,,
+608,24,"Johnson, Reed and Vargas",Healthcare,Enterprise,2024-08-05,2024-08-19,,,
+609,19,Meyers Group,Technology,SMB,2024-11-02,,,,
+610,7,Johnston-Huynh,Manufacturing,Enterprise,2024-06-04,2024-07-02,2024-07-17,,
+611,19,Adams-Sanchez,Technology,SMB,2024-07-11,,,,
+612,14,Cantrell-Wilson,Healthcare,Mid-Market,2024-11-23,2024-12-07,,,
+613,15,Williams Group,Retail,Enterprise,2024-12-29,2025-01-28,,,
+614,6,Hernandez-Brown,Manufacturing,SMB,2024-07-14,,,,
+615,16,Barnes Ltd,Manufacturing,SMB,2024-01-22,2024-02-01,2024-02-15,,
+616,24,"Chen, Esparza and Watkins",Healthcare,Enterprise,2024-08-25,,,,
+617,26,Huang Group,Technology,SMB,2024-01-02,,,,
+618,10,"Nelson, Rios and Mclaughlin",Manufacturing,Enterprise,2024-11-23,2024-12-09,,,
+619,22,Reynolds-Henry,Healthcare,SMB,2024-05-27,2024-06-12,2024-07-07,,
+620,4,"Hernandez, Dyer and Paul",Manufacturing,Enterprise,2024-05-21,2024-05-24,2024-06-09,2024-07-25,68229.93
+621,9,Roberts and Sons,Finance,Mid-Market,2024-11-17,2024-12-10,2024-12-26,2025-02-10,7544.04
+622,9,"Hardin, Taylor and Blankenship",Finance,Mid-Market,2024-03-24,2024-03-29,,,
+623,29,Porter-Little,Finance,Mid-Market,2024-12-20,,,,
+624,6,"Davis, Morrison and Rivera",Manufacturing,SMB,2024-01-28,,,,
+625,14,"Cruz, Wallace and Barber",Healthcare,Mid-Market,2024-11-21,2024-12-03,,,
+626,10,Gordon-Hood,Manufacturing,Enterprise,2024-09-28,2024-10-01,2024-10-30,2024-12-27,18703.75
+627,25,Donaldson-Spencer,Finance,Enterprise,2024-03-26,2024-04-23,,,
+628,28,"Williams, Baker and Morrison",Retail,SMB,2024-12-16,2024-12-25,2025-01-21,,
+629,18,Hart and Sons,Finance,SMB,2024-10-23,2024-10-28,,,
+630,17,Curtis and Sons,Retail,Mid-Market,2024-05-24,2024-06-09,2024-06-19,,
+631,5,Gordon-Miller,Healthcare,Mid-Market,2024-09-14,,,,
+632,7,Hood Group,Manufacturing,Enterprise,2024-10-13,2024-11-09,2024-12-01,2025-01-24,114664.48
+633,4,West-Small,Manufacturing,Enterprise,2024-08-01,2024-08-04,,,
+634,5,Nguyen-Garcia,Healthcare,Mid-Market,2024-01-09,2024-01-19,2024-01-28,2024-03-16,80852.56
+635,11,Harrison-Hartman,Healthcare,Enterprise,2024-03-29,2024-03-30,2024-04-07,,
+636,28,"Byrd, Wallace and Chambers",Retail,SMB,2024-12-21,,,,
+637,8,Richardson-Brown,Retail,Mid-Market,2024-06-06,,,,
+638,5,"Green, Reed and Thomas",Healthcare,Mid-Market,2024-02-10,2024-03-06,2024-03-13,,
+639,16,Lowe-Jones,Manufacturing,SMB,2024-08-08,,,,
+640,4,"Harrison, Lyons and Beasley",Manufacturing,Enterprise,2024-01-17,2024-02-03,2024-02-23,,
+641,9,Garcia-Williams,Finance,Mid-Market,2024-01-23,,,,
+642,22,Nelson-Harris,Healthcare,SMB,2024-01-06,2024-02-01,,,
+643,20,Moses Ltd,Manufacturing,Mid-Market,2024-04-15,2024-04-22,,,
+644,12,Rangel PLC,Finance,SMB,2024-01-15,,,,
+645,28,Perkins-Moore,Retail,SMB,2024-05-22,2024-06-03,,,
+646,28,Davis-White,Retail,SMB,2024-09-13,2024-10-03,,,
+647,19,"Simmons, Flores and Simpson",Technology,SMB,2024-02-04,,,,
+648,19,Valdez-Hebert,Technology,SMB,2024-01-08,2024-01-31,,,
+649,10,"Johnston, Henry and Aguilar",Manufacturing,Enterprise,2024-03-28,2024-04-15,,,
+650,24,"Bell, Church and Wilson",Healthcare,Enterprise,2024-02-20,2024-03-21,2024-04-17,,
+651,23,Curtis and Sons,Healthcare,Enterprise,2024-10-28,,,,
+652,22,"Castillo, Martinez and Holmes",Healthcare,SMB,2024-02-24,,,,
+653,12,Bailey-Ortiz,Finance,SMB,2024-07-13,2024-07-30,,,
+654,4,Mueller-Berry,Manufacturing,Enterprise,2024-06-09,,,,
+655,4,Schmitt Inc,Manufacturing,Enterprise,2024-09-23,,,,
+656,25,"Mcguire, Blanchard and Baird",Finance,Enterprise,2024-07-03,2024-07-21,2024-07-28,,
+657,4,Carson-Rose,Manufacturing,Enterprise,2024-07-16,,,,
+658,20,"Davis, Hansen and Taylor",Manufacturing,Mid-Market,2024-06-08,2024-07-05,2024-07-27,,
+659,28,Patrick LLC,Retail,SMB,2024-08-07,,,,
+660,3,Thompson Group,Retail,SMB,2024-08-31,2024-09-12,,,
+661,22,Dennis-Wagner,Healthcare,SMB,2024-09-08,2024-09-21,2024-10-17,2024-11-03,25788.3
+662,13,"Lane, Adams and Juarez",Retail,SMB,2024-12-21,2024-12-25,2025-01-04,,
+663,7,Holmes-Harris,Manufacturing,Enterprise,2024-06-22,,,,
+664,28,"Burke, Kelly and Knapp",Retail,SMB,2024-07-25,,,,
+665,27,Chan-Mitchell,Retail,SMB,2024-08-05,2024-08-14,2024-09-12,2024-10-09,114663.93
+666,26,Gonzalez-Patterson,Technology,SMB,2024-11-25,2024-12-07,2024-12-31,2025-02-10,79155.1
+667,5,"Webb, Frank and Gonzales",Healthcare,Mid-Market,2024-08-20,,,,
+668,9,Carr-Downs,Finance,Mid-Market,2024-09-07,2024-09-28,2024-10-03,,
+669,2,"Smith, Booth and Lucero",Manufacturing,SMB,2024-02-04,2024-02-05,2024-02-22,2024-03-23,27146.81
+670,20,Bailey PLC,Manufacturing,Mid-Market,2024-11-15,,,,
+671,3,Duffy-Ross,Retail,SMB,2024-12-04,2024-12-29,2025-01-17,,
+672,22,"Ballard, Hoover and Larson",Healthcare,SMB,2024-09-11,2024-09-20,2024-10-20,2024-12-03,7562.21
+673,25,Brown-Sanders,Finance,Enterprise,2024-01-17,2024-02-15,2024-03-03,,
+674,28,Martin and Sons,Retail,SMB,2024-07-11,2024-07-13,,,
+675,18,"Smith, Andrews and Larson",Finance,SMB,2024-12-03,2024-12-13,2024-12-23,,
+676,5,Rodriguez-Yu,Healthcare,Mid-Market,2024-06-08,2024-06-24,2024-07-17,2024-09-07,85298.67
+677,18,"Schneider, Kerr and Nelson",Finance,SMB,2024-10-19,2024-11-06,2024-11-27,,
+678,9,Wood and Sons,Finance,Mid-Market,2024-09-10,2024-09-23,2024-10-09,2024-11-06,51470.0
+679,1,Davis Ltd,Finance,Enterprise,2024-10-29,,,,
+680,27,Miller-Martin,Retail,SMB,2024-07-06,2024-07-30,2024-08-28,2024-09-28,60183.14
+681,14,Barajas-Parks,Healthcare,Mid-Market,2024-06-25,2024-07-09,,,
+682,22,Hines PLC,Healthcare,SMB,2024-05-05,,,,
+683,21,Duncan-Deleon,Retail,SMB,2024-06-08,2024-07-08,2024-07-22,,
+684,6,"Smith, Roberts and Greene",Manufacturing,SMB,2024-01-11,2024-01-13,2024-01-31,2024-03-07,43659.74
+685,23,"Richardson, Banks and Walters",Healthcare,Enterprise,2024-08-28,2024-09-08,,,
+686,13,"Mack, Thompson and Watkins",Retail,SMB,2024-06-14,2024-07-10,2024-08-06,2024-09-06,77026.05
+687,26,Thomas PLC,Technology,SMB,2024-12-07,2024-12-27,,,
+688,14,Lewis and Sons,Healthcare,Mid-Market,2024-04-13,2024-05-11,2024-05-18,2024-07-01,36041.62
+689,9,"Brown, Garcia and Robinson",Finance,Mid-Market,2024-01-25,,,,
+690,19,"Pratt, Frank and Villanueva",Technology,SMB,2024-07-24,2024-08-13,2024-08-20,2024-10-06,18736.37
+691,11,Kaiser and Sons,Healthcare,Enterprise,2024-05-19,,,,
+692,26,Gonzalez-Rose,Technology,SMB,2024-09-28,2024-10-05,,,
+693,3,"Hernandez, Delgado and Robles",Retail,SMB,2024-11-29,2024-12-16,2025-01-03,2025-02-02,34011.16
+694,13,Moore PLC,Retail,SMB,2024-05-08,2024-05-23,2024-06-14,,
+695,1,"Hubbard, Smith and Garrison",Finance,Enterprise,2024-11-17,2024-12-15,,,
+696,16,Mcpherson-Hopkins,Manufacturing,SMB,2024-04-19,2024-05-16,2024-06-04,,
+697,21,"Oliver, Bray and Cobb",Retail,SMB,2024-09-29,2024-10-27,2024-11-14,2025-01-09,95879.98
+698,17,"Garrett, Neal and Preston",Retail,Mid-Market,2024-04-12,2024-04-17,,,
+699,24,Garcia-Mason,Healthcare,Enterprise,2024-12-16,2025-01-13,2025-01-28,2025-02-11,96919.49
+700,28,"Horn, Wood and Elliott",Retail,SMB,2024-07-30,,,,
+701,10,"Johnson, Nixon and Alexander",Manufacturing,Enterprise,2024-11-26,,,,
+702,22,"Avery, Pennington and Rodriguez",Healthcare,SMB,2024-11-03,,,,
+703,8,Edwards-Long,Retail,Mid-Market,2024-02-28,,,,
+704,1,Allen-Mclean,Finance,Enterprise,2024-05-05,2024-05-15,2024-06-06,2024-07-13,98803.7
+705,2,"Aguilar, Silva and Miller",Manufacturing,SMB,2024-04-13,,,,
+706,5,Gilbert-Wiggins,Healthcare,Mid-Market,2024-01-15,,,,
+707,26,"Fox, English and Hill",Technology,SMB,2024-05-22,2024-05-28,2024-06-03,2024-07-14,118423.89
+708,2,"Hale, Oliver and Robinson",Manufacturing,SMB,2024-02-12,2024-02-22,2024-03-11,2024-05-02,100327.44
+709,3,Jackson Ltd,Retail,SMB,2024-07-22,2024-08-15,2024-08-27,,
+710,24,Alvarez LLC,Healthcare,Enterprise,2024-09-13,2024-09-30,2024-10-23,2024-12-05,41512.17
+711,29,"Carter, Dyer and Robinson",Finance,Mid-Market,2024-02-16,,,,
+712,4,Burke Ltd,Manufacturing,Enterprise,2024-06-09,2024-06-28,2024-07-28,2024-08-22,140647.51
+713,7,Carson-Collins,Manufacturing,Enterprise,2024-03-14,,,,
+714,7,Richmond-Ward,Manufacturing,Enterprise,2024-05-20,2024-05-29,2024-06-04,,
+715,12,Price PLC,Finance,SMB,2024-12-24,2025-01-04,2025-01-24,2025-02-20,132517.86
+716,30,Hunter-Fisher,Retail,Enterprise,2024-03-15,2024-04-07,,,
+717,10,"Johnson, Miller and Mcdaniel",Manufacturing,Enterprise,2024-01-11,2024-02-09,2024-03-08,2024-03-21,105148.96
+718,26,Barnes Inc,Technology,SMB,2024-12-09,,,,
+719,18,Wise-Cardenas,Finance,SMB,2024-07-15,2024-08-07,,,
+720,26,Bell LLC,Technology,SMB,2024-12-16,,,,
+721,28,Miller and Sons,Retail,SMB,2024-05-01,2024-05-14,,,
+722,13,Herman Ltd,Retail,SMB,2024-05-10,2024-06-09,2024-06-21,,
+723,28,Taylor PLC,Retail,SMB,2024-03-23,2024-04-13,,,
+724,26,Baker-Baldwin,Technology,SMB,2024-11-25,2024-11-27,,,
+725,3,Stone Group,Retail,SMB,2024-09-08,2024-09-22,2024-10-07,2024-10-23,124538.13
+726,23,"Rodriguez, Moore and Miranda",Healthcare,Enterprise,2024-05-13,2024-05-25,2024-06-22,2024-08-18,52381.41
+727,23,"Cummings, Henderson and Parker",Healthcare,Enterprise,2024-01-15,2024-02-05,2024-03-01,,
+728,21,Rojas Group,Retail,SMB,2024-03-10,,,,
+729,7,Carlson PLC,Manufacturing,Enterprise,2024-11-17,2024-12-06,,,
+730,6,Hill-Jackson,Manufacturing,SMB,2024-05-07,2024-06-01,2024-06-30,,
+731,20,Barnes Ltd,Manufacturing,Mid-Market,2024-12-17,2024-12-28,2025-01-25,,
+732,6,Patel Group,Manufacturing,SMB,2024-12-17,2024-12-28,2025-01-08,,
+733,12,Davis-Berry,Finance,SMB,2024-04-03,2024-04-16,2024-05-09,,
+734,1,Lopez-Hardin,Finance,Enterprise,2024-10-12,2024-11-02,,,
+735,3,Hooper Ltd,Retail,SMB,2024-08-24,,,,
+736,23,Campbell Ltd,Healthcare,Enterprise,2024-03-27,,,,
+737,20,Fox-Martinez,Manufacturing,Mid-Market,2024-08-07,2024-08-12,,,
+738,12,Thompson PLC,Finance,SMB,2024-03-28,2024-04-01,,,
+739,17,Hudson-Hill,Retail,Mid-Market,2024-08-10,2024-09-09,2024-10-05,,
+740,8,"Stephens, Carey and Harper",Retail,Mid-Market,2024-12-31,,,,
+741,28,"Hodges, Dunlap and Garza",Retail,SMB,2024-05-16,,,,
+742,16,Goodwin LLC,Manufacturing,SMB,2024-07-14,,,,
+743,28,Gordon-Green,Retail,SMB,2024-04-15,2024-05-12,,,
+744,22,"Taylor, Herring and Navarro",Healthcare,SMB,2024-04-06,2024-04-20,2024-04-25,,
+745,9,Archer Inc,Finance,Mid-Market,2024-04-30,2024-05-30,,,
+746,19,Hickman-Dixon,Technology,SMB,2024-12-16,2024-12-19,,,
+747,5,"Morse, Turner and Long",Healthcare,Mid-Market,2024-06-14,2024-06-27,2024-07-24,,
+748,14,Morrison PLC,Healthcare,Mid-Market,2024-11-01,,,,
+749,4,Taylor-Anderson,Manufacturing,Enterprise,2024-10-12,,,,
+750,11,"Fritz, Thomas and Ryan",Healthcare,Enterprise,2024-04-30,2024-05-12,2024-06-07,2024-07-25,107887.06
+751,26,"Campbell, Cantrell and Spears",Technology,SMB,2024-01-24,,,,
+752,17,Cortez PLC,Retail,Mid-Market,2024-11-13,2024-11-26,2024-12-05,2025-01-19,10963.12
+753,6,Garcia Inc,Manufacturing,SMB,2024-05-13,,,,
+754,16,"Morgan, Stuart and Hoffman",Manufacturing,SMB,2024-06-22,2024-06-27,,,
+755,23,Cooper and Sons,Healthcare,Enterprise,2024-09-28,2024-10-07,,,
+756,2,"Robinson, Castro and Perkins",Manufacturing,SMB,2024-03-06,2024-04-02,,,
+757,12,Jackson-Poole,Finance,SMB,2024-08-08,,,,
+758,29,"Simpson, Harris and Hale",Finance,Mid-Market,2024-05-14,2024-06-08,2024-06-29,,
+759,29,"Douglas, Fry and Lopez",Finance,Mid-Market,2024-03-25,2024-04-10,2024-04-19,2024-06-10,97314.57
+760,15,"Bray, Williams and Bennett",Retail,Enterprise,2024-01-28,,,,
+761,2,Norman PLC,Manufacturing,SMB,2024-04-27,,,,
+762,16,"Andrews, Thompson and Washington",Manufacturing,SMB,2024-05-13,,,,
+763,15,Juarez-Obrien,Retail,Enterprise,2024-08-11,,,,
+764,29,Martin-Spencer,Finance,Mid-Market,2024-09-10,,,,
+765,12,Russell Ltd,Finance,SMB,2024-12-29,2025-01-13,2025-02-10,2025-02-27,55692.62
+766,7,Bowen-Dennis,Manufacturing,Enterprise,2024-05-25,,,,
+767,6,Faulkner Inc,Manufacturing,SMB,2024-09-17,2024-10-06,2024-10-29,,
+768,1,Key-Lopez,Finance,Enterprise,2024-09-26,2024-10-02,2024-10-09,,
+769,16,"Brooks, Zimmerman and Ramirez",Manufacturing,SMB,2024-12-12,,,,
+770,11,Kennedy PLC,Healthcare,Enterprise,2024-01-14,,,,
+771,22,Lopez-Strong,Healthcare,SMB,2024-03-03,2024-03-22,2024-03-30,2024-04-18,9186.8
+772,15,"Mason, Jenkins and Saunders",Retail,Enterprise,2024-12-28,2025-01-12,2025-01-25,2025-02-04,52766.9
+773,2,Clay-Anderson,Manufacturing,SMB,2024-12-01,2024-12-16,,,
+774,24,Barrett-Morris,Healthcare,Enterprise,2024-10-18,,,,
+775,28,"James, Hicks and Perkins",Retail,SMB,2024-01-25,2024-02-04,,,
+776,2,Barron-Cuevas,Manufacturing,SMB,2024-02-06,2024-02-26,,,
+777,13,"Acosta, Mitchell and Harper",Retail,SMB,2024-05-10,,,,
+778,25,Ellis-Griffith,Finance,Enterprise,2024-07-23,,,,
+779,28,"Frey, Dean and Shelton",Retail,SMB,2024-04-16,,,,
+780,25,Foster-Hansen,Finance,Enterprise,2024-07-25,,,,
+781,25,Robinson Inc,Finance,Enterprise,2024-11-30,,,,
+782,10,Diaz-Maxwell,Manufacturing,Enterprise,2024-09-08,2024-10-02,2024-10-16,2024-12-03,24036.57
+783,22,"Tucker, Garcia and Lucas",Healthcare,SMB,2024-02-19,2024-03-07,,,
+784,15,"Yang, Ortiz and Todd",Retail,Enterprise,2024-07-17,2024-08-05,2024-08-12,2024-09-14,94010.83
+785,14,Anderson PLC,Healthcare,Mid-Market,2024-11-18,2024-11-20,2024-12-09,2025-01-29,104504.3
+786,5,Hines-Walsh,Healthcare,Mid-Market,2024-09-10,2024-10-01,2024-10-15,,
+787,3,Cox PLC,Retail,SMB,2024-09-01,2024-09-06,2024-09-20,2024-11-02,67021.11
+788,19,"Clark, Davies and Edwards",Technology,SMB,2024-01-25,2024-02-24,,,
+789,4,Willis and Sons,Manufacturing,Enterprise,2024-09-18,2024-09-22,2024-10-20,2024-11-15,56541.36
+790,19,Johnson LLC,Technology,SMB,2024-02-11,2024-02-12,,,
+791,22,Fernandez Ltd,Healthcare,SMB,2024-08-24,,,,
+792,6,Burgess-Lewis,Manufacturing,SMB,2024-07-20,,,,
+793,14,"Brown, Casey and White",Healthcare,Mid-Market,2024-12-26,,,,
+794,19,Smith and Sons,Technology,SMB,2024-08-20,2024-09-04,2024-09-17,,
+795,30,Vargas Group,Retail,Enterprise,2024-04-05,,,,
+796,3,Cooper-Gonzalez,Retail,SMB,2024-11-05,,,,
+797,22,"Walsh, Ferguson and Knight",Healthcare,SMB,2024-02-24,2024-02-25,,,
+798,4,Walker-Contreras,Manufacturing,Enterprise,2024-01-07,,,,
+799,16,Hudson-Chandler,Manufacturing,SMB,2024-08-23,2024-09-20,2024-10-18,2024-11-28,48906.0
+800,27,Mills LLC,Retail,SMB,2024-11-11,2024-12-03,2024-12-29,,
+801,10,"Thomas, Smith and Booth",Manufacturing,Enterprise,2024-02-14,,,,
+802,1,Taylor Inc,Finance,Enterprise,2024-04-07,,,,
+803,1,Wilson Group,Finance,Enterprise,2024-12-22,2025-01-19,,,
+804,16,"Butler, Hayden and Robinson",Manufacturing,SMB,2024-11-28,,,,
+805,8,"Clark, Allen and Hill",Retail,Mid-Market,2024-08-11,2024-09-08,2024-09-19,,
+806,25,Walker-Barajas,Finance,Enterprise,2024-08-25,,,,
+807,14,"Ramirez, Harris and Jones",Healthcare,Mid-Market,2024-01-12,,,,
+808,29,Ortiz PLC,Finance,Mid-Market,2024-03-19,2024-04-03,2024-04-23,,
+809,15,"Chandler, Ramirez and Vargas",Retail,Enterprise,2024-10-26,,,,
+810,10,"Jones, Perkins and Stevenson",Manufacturing,Enterprise,2024-10-18,2024-10-31,,,
+811,1,Obrien-Rush,Finance,Enterprise,2024-02-22,2024-03-16,2024-04-03,2024-05-30,88905.88
+812,24,"Lee, Fischer and Melendez",Healthcare,Enterprise,2024-10-10,2024-10-12,2024-11-01,2024-12-27,93666.82
+813,22,Lewis-Wall,Healthcare,SMB,2024-09-06,,,,
+814,2,Wright-Mclaughlin,Manufacturing,SMB,2024-09-27,,,,
+815,19,Long LLC,Technology,SMB,2024-06-10,2024-06-19,2024-07-07,2024-07-24,76744.38
+816,21,Bailey-Sanders,Retail,SMB,2024-06-26,2024-07-10,,,
+817,10,"Young, Cooper and Cook",Manufacturing,Enterprise,2024-04-08,2024-04-23,,,
+818,8,"Peterson, Ramirez and Patel",Retail,Mid-Market,2024-10-27,2024-11-07,2024-12-04,2024-12-22,133060.14
+819,24,Gilbert-Hanna,Healthcare,Enterprise,2024-12-30,2025-01-13,2025-02-08,2025-03-13,120416.04
+820,26,"Lang, Warren and Nichols",Technology,SMB,2024-03-23,2024-04-02,2024-04-09,2024-04-27,30127.21
+821,6,"Roman, Stephens and Gomez",Manufacturing,SMB,2024-11-06,2024-12-02,2024-12-22,,
+822,7,Quinn and Sons,Manufacturing,Enterprise,2024-10-12,,,,
+823,1,"Drake, Joseph and Leonard",Finance,Enterprise,2024-07-02,2024-07-14,2024-07-24,2024-09-04,9635.65
+824,3,"Giles, Jones and Pierce",Retail,SMB,2024-06-21,2024-07-11,,,
+825,18,Patel LLC,Finance,SMB,2024-04-24,2024-05-05,2024-06-03,,
+826,29,"Rice, Garrett and Phelps",Finance,Mid-Market,2024-10-12,,,,
+827,5,Hernandez-Gray,Healthcare,Mid-Market,2024-12-19,2025-01-08,2025-02-04,,
+828,15,Nelson-Wallace,Retail,Enterprise,2024-08-22,2024-09-16,,,
+829,4,Fuller Inc,Manufacturing,Enterprise,2024-11-08,2024-12-06,2024-12-28,,
+830,4,Valdez LLC,Manufacturing,Enterprise,2024-03-26,2024-04-23,,,
+831,12,"Shannon, Klein and Oconnell",Finance,SMB,2024-03-21,2024-04-13,2024-05-04,,
+832,28,Patel-Vega,Retail,SMB,2024-02-20,,,,
+833,12,Cunningham-Gibbs,Finance,SMB,2024-06-20,2024-06-24,2024-07-13,2024-09-10,116509.81
+834,8,Barr Ltd,Retail,Mid-Market,2024-08-30,2024-09-16,,,
+835,9,Swanson-Torres,Finance,Mid-Market,2024-07-09,2024-07-23,,,
+836,22,"Rubio, Armstrong and Murphy",Healthcare,SMB,2024-05-05,,,,
+837,25,White and Sons,Finance,Enterprise,2024-09-28,2024-10-06,,,
+838,14,"Friedman, Blair and Graham",Healthcare,Mid-Market,2024-07-30,2024-08-28,2024-09-18,2024-10-21,141842.34
+839,15,"Strong, Bautista and Holder",Retail,Enterprise,2024-03-15,2024-04-07,2024-04-14,,
+840,11,Beard-Maldonado,Healthcare,Enterprise,2024-07-24,2024-07-30,2024-08-16,2024-10-07,138765.23
+841,5,Burgess-Young,Healthcare,Mid-Market,2024-10-21,,,,
+842,21,Vaughn-Jones,Retail,SMB,2024-12-31,2025-01-29,2025-02-12,,
+843,29,Gill Ltd,Finance,Mid-Market,2024-12-14,2025-01-11,,,
+844,24,Campos Inc,Healthcare,Enterprise,2024-06-09,2024-06-10,2024-07-01,2024-07-20,106542.78
+845,15,"Pennington, Clay and Acosta",Retail,Enterprise,2024-11-25,,,,
+846,18,Vasquez and Sons,Finance,SMB,2024-11-15,2024-12-06,2024-12-22,2025-02-20,99069.77
+847,25,Vance Inc,Finance,Enterprise,2024-04-11,2024-04-14,,,
+848,11,"Rogers, Martin and Mitchell",Healthcare,Enterprise,2024-07-18,2024-08-11,2024-09-01,2024-09-29,35991.5
+849,17,Cruz-Dunn,Retail,Mid-Market,2024-10-09,2024-10-20,2024-10-30,,
+850,29,"Nicholson, Villa and Bowers",Finance,Mid-Market,2024-10-03,2024-10-11,2024-10-25,2024-12-06,21014.08
+851,2,"Grimes, Hickman and Farrell",Manufacturing,SMB,2024-07-09,,,,
+852,17,"Cowan, Olson and Lewis",Retail,Mid-Market,2024-06-30,,,,
+853,25,"Banks, Welch and Morrison",Finance,Enterprise,2024-11-29,2024-12-14,,,
+854,24,Castillo PLC,Healthcare,Enterprise,2024-01-03,2024-01-11,2024-02-03,2024-03-24,101500.48
+855,28,Smith-Kelly,Retail,SMB,2024-10-31,,,,
+856,10,Fox Inc,Manufacturing,Enterprise,2024-05-25,2024-06-21,2024-07-17,,
+857,13,Navarro LLC,Retail,SMB,2024-09-23,2024-09-27,,,
+858,19,Williams-Manning,Technology,SMB,2024-04-08,2024-04-20,2024-04-29,2024-06-04,16882.34
+859,2,Mathis and Sons,Manufacturing,SMB,2024-08-05,2024-08-21,,,
+860,3,Ford-Hill,Retail,SMB,2024-07-08,2024-07-21,2024-08-11,2024-09-06,89724.05
+861,21,"Randall, Martin and Gill",Retail,SMB,2024-08-04,2024-08-27,2024-09-16,2024-10-22,124452.72
+862,5,"Morgan, Good and Andrews",Healthcare,Mid-Market,2024-09-15,,,,
+863,23,Dickerson-Richardson,Healthcare,Enterprise,2024-08-22,,,,
+864,23,Kelly-Blair,Healthcare,Enterprise,2024-09-19,2024-09-23,2024-10-12,,
+865,24,"Riggs, Boyd and Miles",Healthcare,Enterprise,2024-03-21,2024-04-02,2024-04-10,2024-05-16,20998.74
+866,12,Perez PLC,Finance,SMB,2024-10-19,,,,
+867,17,Meyer PLC,Retail,Mid-Market,2024-03-19,,,,
+868,10,"Lopez, Hughes and Lawson",Manufacturing,Enterprise,2024-07-10,2024-07-26,,,
+869,5,Bates-Rice,Healthcare,Mid-Market,2024-03-13,2024-03-27,,,
+870,29,"Mclaughlin, Compton and Williams",Finance,Mid-Market,2024-06-05,2024-06-12,,,
+871,24,Jackson Inc,Healthcare,Enterprise,2024-09-07,,,,
+872,18,"Padilla, Krueger and Williams",Finance,SMB,2024-06-27,,,,
+873,2,"Wilson, Frazier and Hill",Manufacturing,SMB,2024-08-01,2024-08-11,2024-08-26,2024-10-05,125996.7
+874,27,"Gilmore, Benson and Martinez",Retail,SMB,2024-11-06,,,,
+875,5,Stewart Ltd,Healthcare,Mid-Market,2024-09-15,2024-10-10,2024-10-29,,
+876,24,Brown-Martinez,Healthcare,Enterprise,2024-06-15,,,,
+877,20,Jordan PLC,Manufacturing,Mid-Market,2024-12-06,2024-12-19,,,
+878,13,Terry-Jones,Retail,SMB,2024-06-22,2024-07-14,2024-08-11,,
+879,3,Garza Group,Retail,SMB,2024-03-25,2024-04-13,2024-05-12,2024-06-26,98548.15
+880,21,Wilkerson-Webster,Retail,SMB,2024-10-13,,,,
+881,20,"Norton, Becker and Wright",Manufacturing,Mid-Market,2024-10-04,2024-10-06,2024-10-27,,
+882,16,"Johnson, Marsh and Chavez",Manufacturing,SMB,2024-09-14,2024-09-18,2024-10-10,,
+883,1,"Beard, Adkins and Lewis",Finance,Enterprise,2024-05-20,2024-05-28,2024-06-20,,
+884,26,James-Arnold,Technology,SMB,2024-09-30,2024-10-13,2024-11-02,2024-11-13,54293.7
+885,6,Rogers-Cook,Manufacturing,SMB,2024-07-31,,,,
+886,17,"Pratt, Phillips and Warren",Retail,Mid-Market,2024-06-11,2024-06-14,,,
+887,4,Bailey PLC,Manufacturing,Enterprise,2024-10-04,,,,
+888,5,Gentry and Sons,Healthcare,Mid-Market,2024-04-03,,,,
+889,3,Wilson LLC,Retail,SMB,2024-03-19,2024-04-02,2024-04-08,2024-05-08,31311.39
+890,23,Pugh-Stewart,Healthcare,Enterprise,2024-01-30,,,,
+891,4,"Collier, Cruz and Wagner",Manufacturing,Enterprise,2024-06-12,,,,
+892,29,Johnston-Ford,Finance,Mid-Market,2024-06-14,,,,
+893,27,"Garcia, Saunders and Malone",Retail,SMB,2024-03-02,,,,
+894,8,Taylor Inc,Retail,Mid-Market,2024-11-01,2024-11-17,2024-12-08,,
+895,4,"Nguyen, Garcia and Burke",Manufacturing,Enterprise,2024-05-17,,,,
+896,15,Jennings Group,Retail,Enterprise,2024-10-10,2024-10-26,,,
+897,21,"Mercado, Parrish and Blake",Retail,SMB,2024-04-29,2024-04-30,,,
+898,19,Horn LLC,Technology,SMB,2024-12-11,,,,
+899,25,Baker-Hoffman,Finance,Enterprise,2024-10-11,2024-10-16,,,
+900,14,"Reyes, Sherman and Walton",Healthcare,Mid-Market,2024-08-16,,,,
+901,21,Whitehead and Sons,Retail,SMB,2024-09-13,,,,
+902,5,Davis Inc,Healthcare,Mid-Market,2024-07-10,2024-07-16,2024-08-07,2024-09-21,70502.59
+903,1,Carlson LLC,Finance,Enterprise,2024-08-25,2024-09-14,,,
+904,6,"Miller, Ramos and Butler",Manufacturing,SMB,2024-01-01,,,,
+905,30,Wallace Inc,Retail,Enterprise,2024-09-03,,,,
+906,9,Green-Mcdaniel,Finance,Mid-Market,2024-12-14,2024-12-26,2025-01-06,2025-02-17,45790.14
+907,6,"Adkins, Smith and Kelly",Manufacturing,SMB,2024-09-30,2024-10-10,,,
+908,23,Thomas-Reed,Healthcare,Enterprise,2024-03-03,2024-03-27,2024-04-09,2024-05-02,93514.57
+909,26,"Daniels, Scott and Cox",Technology,SMB,2024-06-11,2024-06-22,2024-07-21,2024-08-17,40659.6
+910,11,Robinson-Monroe,Healthcare,Enterprise,2024-06-23,,,,
+911,20,"Anderson, Barr and Smith",Manufacturing,Mid-Market,2024-06-17,,,,
+912,23,Valenzuela-Avila,Healthcare,Enterprise,2024-03-09,2024-03-10,2024-03-15,2024-05-07,30162.72
+913,18,Sanders Inc,Finance,SMB,2024-12-22,2025-01-16,,,
+914,3,Herrera-Rice,Retail,SMB,2024-11-28,2024-12-16,,,
+915,27,Williamson-Mercado,Retail,SMB,2024-12-09,2024-12-13,,,
+916,27,"Davis, Mckenzie and Rodriguez",Retail,SMB,2024-07-11,2024-07-23,,,
+917,27,"Daniel, Franklin and Stewart",Retail,SMB,2024-12-22,2024-12-26,2025-01-06,,
+918,8,Mitchell-Washington,Retail,Mid-Market,2024-01-11,2024-02-02,2024-02-18,,
+919,27,Wilson Ltd,Retail,SMB,2024-11-10,2024-12-06,2024-12-18,2025-01-20,10335.43
+920,16,"Newman, Mcmillan and Hart",Manufacturing,SMB,2024-12-26,2025-01-02,,,
+921,27,"Farley, Davis and White",Retail,SMB,2024-11-22,2024-12-20,,,
+922,17,"Pruitt, Jackson and Clayton",Retail,Mid-Market,2024-09-09,,,,
+923,7,Delacruz-Henry,Manufacturing,Enterprise,2024-12-03,2024-12-25,2025-01-17,,
+924,19,Becker-Larson,Technology,SMB,2024-03-06,2024-03-11,,,
+925,19,"Rodriguez, Rivers and Young",Technology,SMB,2024-04-26,2024-05-20,2024-05-31,2024-06-11,148832.95
+926,23,Ayers PLC,Healthcare,Enterprise,2024-12-13,2024-12-22,2025-01-10,,
+927,14,Willis-Moore,Healthcare,Mid-Market,2024-11-24,2024-12-15,,,
+928,11,"Bailey, Harrison and Williams",Healthcare,Enterprise,2024-08-09,2024-08-23,,,
+929,22,Fisher-Meyer,Healthcare,SMB,2024-09-22,2024-10-04,2024-10-10,2024-11-03,11809.87
+930,30,Gomez-Hines,Retail,Enterprise,2024-08-03,2024-08-14,,,
+931,7,Patton LLC,Manufacturing,Enterprise,2024-06-20,,,,
+932,19,Castro PLC,Technology,SMB,2024-01-13,2024-01-21,2024-02-08,2024-03-04,33547.14
+933,11,"Smith, James and Anderson",Healthcare,Enterprise,2024-06-08,,,,
+934,21,"Pace, Gonzales and Moore",Retail,SMB,2024-02-19,,,,
+935,14,Anderson-Clark,Healthcare,Mid-Market,2024-01-13,2024-02-03,2024-02-16,,
+936,16,Patel-Waters,Manufacturing,SMB,2024-05-02,2024-05-29,,,
+937,11,Stewart Inc,Healthcare,Enterprise,2024-09-23,2024-09-26,2024-10-20,,
+938,4,Johnson-Edwards,Manufacturing,Enterprise,2024-11-16,2024-11-20,,,
+939,2,Robles-Mccullough,Manufacturing,SMB,2024-01-18,2024-02-16,2024-02-23,2024-03-07,138271.79
+940,15,"Rivera, Murphy and Lewis",Retail,Enterprise,2024-01-29,2024-02-19,2024-02-27,2024-04-12,12569.46
+941,28,Mckenzie-Jimenez,Retail,SMB,2024-07-14,2024-08-03,2024-08-15,2024-10-14,100659.98
+942,1,Lopez-Ramos,Finance,Enterprise,2024-08-20,2024-09-15,2024-10-09,2024-11-09,99383.61
+943,22,Stephens LLC,Healthcare,SMB,2024-01-14,2024-01-25,2024-02-02,,
+944,20,Cooke-Brown,Manufacturing,Mid-Market,2024-12-31,,,,
+945,26,"Murphy, Spencer and Jones",Technology,SMB,2024-04-09,2024-04-14,2024-04-27,,
+946,16,Lopez LLC,Manufacturing,SMB,2024-11-13,2024-11-21,,,
+947,2,"Smith, Young and Clark",Manufacturing,SMB,2024-01-31,,,,
+948,19,"Day, Douglas and Cochran",Technology,SMB,2024-08-11,2024-09-01,2024-09-15,2024-10-29,117446.87
+949,5,Herrera-Stewart,Healthcare,Mid-Market,2024-08-28,2024-09-08,,,
+950,1,Ellis Ltd,Finance,Enterprise,2024-09-22,2024-10-14,,,
+951,8,Perry Inc,Retail,Mid-Market,2024-09-16,2024-10-04,2024-10-22,,
+952,7,Evans Inc,Manufacturing,Enterprise,2024-11-23,2024-12-19,,,
+953,7,"Perry, Rivera and Burch",Manufacturing,Enterprise,2024-12-07,2024-12-30,2025-01-23,2025-03-11,87084.05
+954,11,Smith LLC,Healthcare,Enterprise,2024-11-11,,,,
+955,11,Franklin PLC,Healthcare,Enterprise,2024-03-24,,,,
+956,29,Jones-Short,Finance,Mid-Market,2024-01-22,2024-02-21,,,
+957,8,Hess-Collins,Retail,Mid-Market,2024-12-20,,,,
+958,20,Pratt Group,Manufacturing,Mid-Market,2024-04-19,,,,
+959,24,"Koch, Patrick and Long",Healthcare,Enterprise,2024-06-18,2024-07-01,,,
+960,6,Atkins Ltd,Manufacturing,SMB,2024-01-04,2024-01-07,,,
+961,18,Dunlap-Miller,Finance,SMB,2024-02-28,,,,
+962,15,Torres-Choi,Retail,Enterprise,2024-04-09,2024-05-09,2024-05-15,2024-06-06,33684.62
+963,6,Ramos-Allen,Manufacturing,SMB,2024-04-22,2024-05-16,,,
+964,28,Taylor-Hamilton,Retail,SMB,2024-10-10,,,,
+965,7,Morrow-Nelson,Manufacturing,Enterprise,2024-01-12,,,,
+966,9,"Duran, Ware and Freeman",Finance,Mid-Market,2024-02-21,,,,
+967,22,"Johnson, Lynch and Carter",Healthcare,SMB,2024-03-11,2024-04-06,2024-04-21,2024-05-20,71149.53
+968,12,Fowler LLC,Finance,SMB,2024-07-09,2024-07-26,2024-08-19,2024-10-13,14479.74
+969,5,"Short, Alvarez and Christensen",Healthcare,Mid-Market,2024-03-07,2024-03-14,2024-04-10,,
+970,20,Chandler Group,Manufacturing,Mid-Market,2024-08-07,2024-08-15,2024-09-13,2024-10-05,128893.14
+971,10,Mills-Cooper,Manufacturing,Enterprise,2024-03-17,2024-03-19,2024-04-01,2024-05-13,145415.72
+972,29,"Barajas, Mccullough and Martin",Finance,Mid-Market,2024-09-07,,,,
+973,3,"Blake, Floyd and Robinson",Retail,SMB,2024-08-28,2024-09-17,,,
+974,17,"Tapia, Mora and James",Retail,Mid-Market,2024-07-17,2024-08-07,2024-08-23,,
+975,15,Patrick-Fisher,Retail,Enterprise,2024-04-01,2024-04-13,2024-05-03,2024-06-13,73694.93
+976,19,White-Blackburn,Technology,SMB,2024-07-24,2024-08-19,2024-08-25,,
+977,29,Lee Ltd,Finance,Mid-Market,2024-04-13,2024-04-21,,,
+978,10,"Morris, Mathews and Moses",Manufacturing,Enterprise,2024-08-05,2024-08-24,,,
+979,27,Castillo Ltd,Retail,SMB,2024-07-10,,,,
+980,3,Mercer Inc,Retail,SMB,2024-03-09,2024-03-19,2024-04-04,,
+981,2,Wang-Miles,Manufacturing,SMB,2024-08-26,2024-09-06,2024-09-25,,
+982,12,Gibson LLC,Finance,SMB,2024-09-11,2024-09-24,,,
+983,15,Pacheco and Sons,Retail,Enterprise,2024-04-29,,,,
+984,3,Boone Ltd,Retail,SMB,2024-07-02,2024-07-12,2024-08-02,2024-08-17,118951.63
+985,30,Green-Oneill,Retail,Enterprise,2024-04-26,,,,
+986,3,Andrews-Boyd,Retail,SMB,2024-07-03,,,,
+987,7,Olson LLC,Manufacturing,Enterprise,2024-06-19,,,,
+988,11,Barnes Group,Healthcare,Enterprise,2024-05-08,2024-06-04,2024-06-17,,
+989,20,Wise Ltd,Manufacturing,Mid-Market,2024-03-11,2024-04-05,2024-04-27,2024-05-07,116661.03
+990,10,Watkins-Young,Manufacturing,Enterprise,2024-06-26,2024-07-09,2024-08-01,2024-08-11,73440.58
+991,17,Stevens-Martin,Retail,Mid-Market,2024-03-17,2024-03-25,,,
+992,24,Brown Ltd,Healthcare,Enterprise,2024-04-17,2024-05-04,2024-05-26,2024-07-21,123087.67
+993,11,Rich and Sons,Healthcare,Enterprise,2024-02-13,2024-02-20,2024-03-18,,
+994,15,Johnson-Sherman,Retail,Enterprise,2024-08-18,2024-08-19,,,
+995,19,Wilson Group,Technology,SMB,2024-03-06,2024-03-30,,,
+996,26,Wright-Campbell,Technology,SMB,2024-12-03,2024-12-14,,,
+997,14,Thompson-Montes,Healthcare,Mid-Market,2024-12-17,2025-01-11,2025-02-02,,
+998,19,Johnson PLC,Technology,SMB,2024-01-12,2024-01-14,2024-01-23,2024-02-23,87387.68
+999,26,Freeman-Martin,Technology,SMB,2024-11-04,2024-11-23,2024-12-10,,
+1000,13,West-Huang,Retail,SMB,2024-02-02,2024-02-09,2024-02-24,2024-04-02,97655.48
+1001,10,Weaver-Lyons,Manufacturing,Enterprise,2024-02-17,,,,
+1002,22,"Jones, Thornton and Adkins",Healthcare,SMB,2024-10-10,,,,
+1003,27,Sharp-Ritter,Retail,SMB,2024-12-18,2024-12-19,,,
+1004,3,"Garcia, Hood and Thompson",Retail,SMB,2024-07-16,,,,
+1005,8,Carpenter PLC,Retail,Mid-Market,2024-05-29,2024-06-01,2024-06-17,2024-07-07,52381.95
+1006,30,"Becker, Bell and Carter",Retail,Enterprise,2024-07-29,2024-08-02,,,
+1007,14,Jacobs Ltd,Healthcare,Mid-Market,2024-09-01,2024-09-14,2024-09-25,,
+1008,7,Taylor Group,Manufacturing,Enterprise,2024-06-07,2024-06-30,2024-07-10,2024-08-08,90186.33
+1009,17,Davis-Holland,Retail,Mid-Market,2024-12-16,2024-12-23,,,
+1010,5,"Phillips, Pittman and Lopez",Healthcare,Mid-Market,2024-08-16,,,,
+1011,13,Dudley-Buck,Retail,SMB,2024-11-05,2024-11-22,,,
+1012,19,"Larson, Lowery and Williams",Technology,SMB,2024-09-08,2024-09-27,,,
+1013,3,"Butler, Allen and Love",Retail,SMB,2024-05-27,2024-06-26,2024-07-23,2024-09-21,48130.07
+1014,20,Porter-Chambers,Manufacturing,Mid-Market,2024-03-30,2024-04-05,2024-05-03,,
+1015,13,"Lopez, Young and Armstrong",Retail,SMB,2024-12-03,,,,
+1016,19,"Wright, Chambers and Walker",Technology,SMB,2024-02-18,2024-02-20,,,
+1017,28,"Waller, Watson and Miller",Retail,SMB,2024-03-21,,,,
+1018,21,King LLC,Retail,SMB,2024-10-02,,,,
+1019,30,Sanchez and Sons,Retail,Enterprise,2024-02-04,2024-02-28,2024-03-19,,
+1020,25,Smith and Sons,Finance,Enterprise,2024-10-10,,,,
+1021,12,"York, Johnson and Reed",Finance,SMB,2024-02-09,2024-02-26,2024-03-12,,
+1022,6,Smith-Valdez,Manufacturing,SMB,2024-05-09,,,,
+1023,2,Chambers LLC,Manufacturing,SMB,2024-08-24,,,,
+1024,21,George-Deleon,Retail,SMB,2024-12-21,2025-01-05,,,
+1025,24,Peck PLC,Healthcare,Enterprise,2024-07-23,2024-08-05,,,
+1026,9,Santana PLC,Finance,Mid-Market,2024-02-28,2024-03-04,,,
+1027,24,"Lynch, Tucker and Williams",Healthcare,Enterprise,2024-08-25,2024-08-28,,,
+1028,22,"Delgado, Jordan and Brown",Healthcare,SMB,2024-05-04,2024-05-19,,,
+1029,27,Williams LLC,Retail,SMB,2024-05-22,2024-05-28,2024-06-21,,
+1030,10,"Perez, Jordan and Callahan",Manufacturing,Enterprise,2024-03-04,2024-03-17,,,
+1031,22,"Frank, Gibson and Miller",Healthcare,SMB,2024-01-06,2024-01-11,2024-01-21,,
+1032,2,Johnson Group,Manufacturing,SMB,2024-12-11,2024-12-26,2025-01-20,2025-03-12,101068.29
+1033,22,"Schmidt, Morales and Chan",Healthcare,SMB,2024-02-22,2024-03-03,2024-03-27,,
+1034,25,Stein-Pearson,Finance,Enterprise,2024-07-12,2024-08-11,,,
+1035,30,"White, Garcia and Pacheco",Retail,Enterprise,2024-05-02,,,,
+1036,1,"Campbell, Armstrong and Craig",Finance,Enterprise,2024-08-03,,,,
+1037,1,Glover and Sons,Finance,Enterprise,2024-06-21,2024-07-13,2024-07-25,2024-08-10,120554.0
+1038,27,"Williams, Travis and Paul",Retail,SMB,2024-12-06,,,,
+1039,6,Ramirez and Sons,Manufacturing,SMB,2024-01-23,2024-01-27,2024-02-11,2024-03-04,95577.64
+1040,30,"Flores, Lee and Wright",Retail,Enterprise,2024-10-04,2024-10-18,,,
+1041,7,Robinson Group,Manufacturing,Enterprise,2024-02-24,2024-03-01,,,
+1042,21,Fleming-Wagner,Retail,SMB,2024-06-10,,,,
+1043,7,Rojas Ltd,Manufacturing,Enterprise,2024-08-22,,,,
+1044,22,"Watson, Hogan and Francis",Healthcare,SMB,2024-05-22,2024-06-03,,,
+1045,29,Hammond and Sons,Finance,Mid-Market,2024-04-21,2024-05-16,2024-05-24,2024-07-23,148627.04
+1046,28,Shepard-Reid,Retail,SMB,2024-10-18,,,,
+1047,4,Mills Inc,Manufacturing,Enterprise,2024-11-03,2024-11-24,2024-12-20,2025-02-17,105589.51
+1048,11,Harper-Powell,Healthcare,Enterprise,2024-03-30,2024-04-28,2024-05-24,,
+1049,11,Porter-Miller,Healthcare,Enterprise,2024-01-10,2024-01-29,2024-02-19,2024-03-14,77995.91
+1050,23,"Jennings, Orr and Bell",Healthcare,Enterprise,2024-01-07,,,,
+1051,20,Moore Ltd,Manufacturing,Mid-Market,2024-03-04,2024-03-28,2024-04-09,2024-04-22,24945.55
+1052,16,Flores-Melendez,Manufacturing,SMB,2024-05-31,,,,
+1053,13,"Valdez, Mason and Lee",Retail,SMB,2024-04-14,2024-04-22,2024-05-16,2024-06-23,112192.07
+1054,11,"Lowery, Cochran and Wagner",Healthcare,Enterprise,2024-03-09,,,,
+1055,21,Perkins-Thomas,Retail,SMB,2024-01-21,2024-02-04,2024-02-18,2024-03-13,127805.55
+1056,11,Thomas Ltd,Healthcare,Enterprise,2024-06-24,,,,
+1057,18,"Bush, Davis and Turner",Finance,SMB,2024-01-28,2024-02-19,2024-03-20,2024-05-15,37254.39
+1058,28,Frost-Berger,Retail,SMB,2024-07-14,2024-07-20,2024-07-25,,
+1059,16,Reyes Group,Manufacturing,SMB,2024-02-05,2024-02-07,2024-02-16,2024-03-05,18305.11
+1060,19,"Lee, Houston and Anderson",Technology,SMB,2024-10-08,2024-11-07,,,
+1061,17,Carter-Craig,Retail,Mid-Market,2024-02-10,2024-02-25,,,
+1062,24,Carter Inc,Healthcare,Enterprise,2024-04-11,,,,
+1063,6,Sanchez LLC,Manufacturing,SMB,2024-11-06,,,,
+1064,10,"Cole, Knight and Ewing",Manufacturing,Enterprise,2024-10-22,2024-11-12,,,
+1065,28,Bridges-Romero,Retail,SMB,2024-09-03,,,,
+1066,12,Bennett-Callahan,Finance,SMB,2024-07-22,2024-08-07,2024-08-28,2024-10-04,115247.05
+1067,27,Murphy and Sons,Retail,SMB,2024-09-03,,,,
+1068,13,Mays and Sons,Retail,SMB,2024-08-06,2024-08-31,2024-09-14,2024-10-03,85163.56
+1069,6,"Wells, Moore and Nunez",Manufacturing,SMB,2024-05-11,2024-05-21,2024-06-07,2024-07-17,15431.25
+1070,5,Vasquez and Sons,Healthcare,Mid-Market,2024-08-28,,,,
+1071,30,Clark LLC,Retail,Enterprise,2024-04-07,,,,
+1072,28,Larson Inc,Retail,SMB,2024-09-13,2024-09-25,2024-10-13,2024-12-09,59106.01
+1073,16,Baker Inc,Manufacturing,SMB,2024-06-06,2024-06-25,,,
+1074,29,Hayes LLC,Finance,Mid-Market,2024-01-20,2024-01-24,,,
+1075,19,Hancock-Cobb,Technology,SMB,2024-03-24,,,,
+1076,14,Logan-Willis,Healthcare,Mid-Market,2024-05-10,2024-06-04,2024-06-25,2024-08-14,104830.96
+1077,23,"Miller, Cortez and Campbell",Healthcare,Enterprise,2024-01-30,2024-02-29,2024-03-12,,
+1078,2,Powell-Olson,Manufacturing,SMB,2024-07-04,2024-07-26,,,
+1079,22,"Norris, Woodard and Dawson",Healthcare,SMB,2024-11-26,,,,
+1080,20,Martinez LLC,Manufacturing,Mid-Market,2024-08-21,2024-08-26,,,
+1081,20,"Ruiz, Holland and Herrera",Manufacturing,Mid-Market,2024-10-23,2024-11-19,,,
+1082,4,Chase LLC,Manufacturing,Enterprise,2024-02-17,2024-03-18,,,
+1083,23,Campos-Clark,Healthcare,Enterprise,2024-10-27,2024-10-30,2024-11-10,2024-11-30,125313.69
+1084,9,"Thompson, Moyer and Harris",Finance,Mid-Market,2024-12-20,2025-01-07,2025-01-24,2025-03-21,64683.3
+1085,29,Kelly-Tucker,Finance,Mid-Market,2024-02-15,,,,
+1086,19,Ford LLC,Technology,SMB,2024-06-25,2024-07-04,2024-08-01,,
+1087,10,Macias-Ho,Manufacturing,Enterprise,2024-01-04,2024-01-31,2024-02-08,,
+1088,23,"Harris, Wilson and Smith",Healthcare,Enterprise,2024-08-01,2024-08-22,,,
+1089,14,Clark and Sons,Healthcare,Mid-Market,2024-03-28,,,,
+1090,6,Washington-Baker,Manufacturing,SMB,2024-12-26,,,,
+1091,16,Ware LLC,Manufacturing,SMB,2024-04-03,2024-04-07,2024-04-18,,
+1092,2,Foley-Short,Manufacturing,SMB,2024-04-03,2024-04-10,,,
+1093,29,Steele-Cantu,Finance,Mid-Market,2024-07-28,2024-08-27,2024-09-21,,
+1094,10,Montgomery-Armstrong,Manufacturing,Enterprise,2024-02-13,2024-02-22,,,
+1095,1,"West, Williams and Miller",Finance,Enterprise,2024-10-26,,,,
+1096,16,"Tran, White and White",Manufacturing,SMB,2024-12-10,2024-12-11,,,
+1097,25,Brooks Ltd,Finance,Enterprise,2024-01-04,2024-01-30,2024-02-07,,
+1098,26,"Sims, Briggs and Roberts",Technology,SMB,2024-01-04,2024-01-21,2024-02-19,,
+1099,16,"Lin, Hardy and Skinner",Manufacturing,SMB,2024-08-30,2024-09-19,2024-10-05,2024-11-05,149919.54
+1100,27,English Group,Retail,SMB,2024-05-02,2024-05-24,,,
+1101,20,"Fox, Mcintosh and Roberts",Manufacturing,Mid-Market,2024-01-30,2024-02-27,,,
+1102,4,Morgan LLC,Manufacturing,Enterprise,2024-01-02,2024-01-25,2024-02-03,,
+1103,4,"Ward, Carter and Hardy",Manufacturing,Enterprise,2024-09-28,,,,
+1104,23,"Nelson, Murphy and Hester",Healthcare,Enterprise,2024-05-07,2024-05-27,2024-06-16,2024-08-07,32250.57
+1105,21,Smith PLC,Retail,SMB,2024-06-13,,,,
+1106,12,Hunter Ltd,Finance,SMB,2024-01-24,2024-02-17,,,
+1107,15,Gibbs and Sons,Retail,Enterprise,2024-04-29,2024-05-12,2024-06-11,,
+1108,14,"Black, Sullivan and Miller",Healthcare,Mid-Market,2024-08-31,2024-09-28,2024-10-06,2024-11-03,93040.2
+1109,23,Johnson and Sons,Healthcare,Enterprise,2024-03-14,2024-04-12,2024-05-09,2024-05-27,77199.13
+1110,3,Mcdaniel-Jennings,Retail,SMB,2024-06-03,2024-06-21,2024-07-10,,
+1111,15,Navarro Group,Retail,Enterprise,2024-02-29,2024-03-18,,,
+1112,7,"Coleman, Horne and Bartlett",Manufacturing,Enterprise,2024-03-28,2024-04-19,2024-04-27,,
+1113,23,Pennington and Sons,Healthcare,Enterprise,2024-01-15,,,,
+1114,30,"Dean, Moody and Richard",Retail,Enterprise,2024-06-16,2024-07-11,,,
+1115,24,"Mitchell, Caldwell and Acosta",Healthcare,Enterprise,2024-05-11,2024-06-09,2024-07-05,,
+1116,18,Lee Group,Finance,SMB,2024-11-20,2024-11-23,2024-12-08,2025-01-23,116118.92
+1117,20,Hall-Campbell,Manufacturing,Mid-Market,2024-02-03,2024-02-16,2024-03-15,2024-04-18,99818.35
+1118,26,"Becker, Becker and Zimmerman",Technology,SMB,2024-10-14,2024-10-28,2024-11-09,,
+1119,10,Castro-Ferguson,Manufacturing,Enterprise,2024-02-14,,,,
+1120,11,"Edwards, Gallegos and Robinson",Healthcare,Enterprise,2024-10-30,2024-11-23,2024-12-16,,
+1121,28,Edwards PLC,Retail,SMB,2024-06-09,2024-06-28,2024-07-12,,
+1122,18,"Schmitt, Moore and Morrison",Finance,SMB,2024-04-07,2024-04-21,,,
+1123,12,"Cline, Nielsen and Chambers",Finance,SMB,2024-12-13,2024-12-18,2025-01-11,2025-01-27,62320.3
+1124,18,Johnson LLC,Finance,SMB,2024-08-23,2024-09-19,2024-10-01,,
+1125,15,Miller Ltd,Retail,Enterprise,2024-03-16,2024-03-21,2024-04-20,2024-05-02,91837.64
+1126,10,Rose-Harris,Manufacturing,Enterprise,2024-09-14,2024-09-18,,,
+1127,28,Wise-Pollard,Retail,SMB,2024-12-27,2025-01-17,2025-02-06,,
+1128,13,Miranda and Sons,Retail,SMB,2024-01-31,2024-02-11,,,
+1129,23,"Wang, Sloan and Alexander",Healthcare,Enterprise,2024-04-17,2024-05-17,2024-06-13,2024-08-11,30957.93
+1130,16,Weber LLC,Manufacturing,SMB,2024-07-19,,,,
+1131,27,"Love, Wyatt and Stevenson",Retail,SMB,2024-12-03,2024-12-09,2024-12-31,,
+1132,14,Jarvis-Washington,Healthcare,Mid-Market,2024-12-13,2024-12-25,2025-01-11,,
+1133,24,Rivera and Sons,Healthcare,Enterprise,2024-05-24,,,,
+1134,30,Randolph-Payne,Retail,Enterprise,2024-04-09,2024-04-27,,,
+1135,5,Anderson-Williams,Healthcare,Mid-Market,2024-06-14,2024-07-03,2024-07-09,2024-09-02,49090.73
+1136,21,"Harris, Larson and Greene",Retail,SMB,2024-03-24,2024-04-08,2024-04-22,2024-05-15,36629.79
+1137,24,"Fernandez, Gonzalez and Diaz",Healthcare,Enterprise,2024-04-10,2024-04-11,,,
+1138,28,Callahan-Lloyd,Retail,SMB,2024-10-21,,,,
+1139,26,Castro and Sons,Technology,SMB,2024-03-16,2024-03-30,2024-04-09,2024-04-25,56559.66
+1140,16,"Owens, Lopez and Cabrera",Manufacturing,SMB,2024-04-01,2024-04-05,2024-04-30,,
+1141,14,Craig Ltd,Healthcare,Mid-Market,2024-03-17,2024-03-30,,,
+1142,4,"Campbell, Haley and Ortiz",Manufacturing,Enterprise,2024-05-03,2024-05-13,2024-05-23,2024-06-26,117498.22
+1143,26,Compton Ltd,Technology,SMB,2024-12-09,2025-01-03,2025-01-28,,
+1144,21,Ellis-Molina,Retail,SMB,2024-11-30,2024-12-01,,,
+1145,3,Short-Weber,Retail,SMB,2024-03-03,2024-03-25,2024-04-06,,
+1146,19,Williams Group,Technology,SMB,2024-10-20,2024-11-12,2024-12-12,2025-01-15,75207.76
+1147,21,Harding-Rogers,Retail,SMB,2024-12-25,2025-01-13,,,
+1148,11,Johnson-Perkins,Healthcare,Enterprise,2024-02-02,2024-03-01,2024-03-11,,
+1149,23,"Castaneda, Liu and Williams",Healthcare,Enterprise,2024-01-11,2024-02-07,2024-03-08,2024-03-22,80240.66
+1150,19,Robinson PLC,Technology,SMB,2024-10-02,2024-10-28,2024-11-26,2025-01-17,135152.33
+1151,6,"Stone, Greer and Green",Manufacturing,SMB,2024-11-02,2024-11-03,2024-12-03,,
+1152,2,Castaneda-Owens,Manufacturing,SMB,2024-03-06,2024-03-27,,,
+1153,18,Ferguson-Hartman,Finance,SMB,2024-05-11,2024-05-13,,,
+1154,4,Mccall-Johnson,Manufacturing,Enterprise,2024-09-16,,,,
+1155,18,"Griffin, Schmidt and Thompson",Finance,SMB,2024-03-28,2024-04-19,,,
+1156,10,Smith-Manning,Manufacturing,Enterprise,2024-01-24,2024-02-10,2024-02-24,2024-04-02,25278.98
+1157,16,Williams-Serrano,Manufacturing,SMB,2024-12-21,2025-01-20,2025-02-05,2025-03-19,35426.73
+1158,4,White-Morales,Manufacturing,Enterprise,2024-12-05,2024-12-13,,,
+1159,5,Herring LLC,Healthcare,Mid-Market,2024-06-02,2024-06-09,2024-07-03,2024-08-19,57064.45
+1160,5,Santiago Ltd,Healthcare,Mid-Market,2024-11-14,2024-12-02,,,
+1161,13,Hammond LLC,Retail,SMB,2024-11-28,2024-12-11,2024-12-24,2025-02-16,25770.37
+1162,7,Scott Inc,Manufacturing,Enterprise,2024-02-06,2024-02-15,2024-03-13,2024-05-07,58960.63
+1163,22,Nguyen-Pham,Healthcare,SMB,2024-11-27,2024-12-17,,,
+1164,27,Farrell-Hill,Retail,SMB,2024-03-19,2024-04-14,2024-04-19,2024-05-14,16241.07
+1165,4,"White, Harper and Clayton",Manufacturing,Enterprise,2024-09-29,,,,
+1166,18,"Smith, Porter and Miller",Finance,SMB,2024-07-27,,,,
+1167,21,"Gomez, Carroll and Rangel",Retail,SMB,2024-02-15,2024-02-26,2024-03-06,2024-03-30,44678.78
+1168,4,"Peters, Molina and Alexander",Manufacturing,Enterprise,2024-07-12,2024-07-20,,,
+1169,4,Moody-Hughes,Manufacturing,Enterprise,2024-03-04,,,,
+1170,24,"Ross, Espinoza and Williams",Healthcare,Enterprise,2024-06-05,2024-07-01,2024-07-22,,
+1171,19,"Garcia, Young and Hunt",Technology,SMB,2024-05-24,2024-06-13,,,
+1172,2,Bryant Inc,Manufacturing,SMB,2024-03-28,2024-04-22,,,
+1173,12,"Rivera, Cannon and Marsh",Finance,SMB,2024-12-13,2024-12-31,2025-01-17,,
+1174,5,Taylor and Sons,Healthcare,Mid-Market,2024-05-12,,,,
+1175,17,Mccullough PLC,Retail,Mid-Market,2024-12-31,,,,
+1176,5,Huynh-Cruz,Healthcare,Mid-Market,2024-03-14,2024-04-07,,,
+1177,30,Grimes Ltd,Retail,Enterprise,2024-11-23,2024-12-16,2025-01-11,2025-03-07,71379.06
+1178,15,"Reed, Avila and Prince",Retail,Enterprise,2024-06-30,2024-07-17,,,
+1179,14,"Howell, Myers and Pugh",Healthcare,Mid-Market,2024-09-23,2024-10-22,2024-11-03,,
+1180,28,Avery Ltd,Retail,SMB,2024-02-14,2024-02-28,2024-03-06,2024-03-20,110843.19
+1181,3,Elliott Inc,Retail,SMB,2024-03-25,2024-03-28,2024-04-19,2024-04-29,144514.12
+1182,14,"Thompson, Barker and Johnston",Healthcare,Mid-Market,2024-12-12,2025-01-05,,,
+1183,16,Brewer LLC,Manufacturing,SMB,2024-09-20,2024-10-12,2024-11-08,,
+1184,1,"Peters, Walker and Stone",Finance,Enterprise,2024-11-11,,,,
+1185,27,Reyes-Delgado,Retail,SMB,2024-01-04,2024-01-27,2024-02-12,,
+1186,24,Rowe and Sons,Healthcare,Enterprise,2024-12-04,2024-12-31,2025-01-21,2025-02-02,93069.16
+1187,6,Gentry-Garcia,Manufacturing,SMB,2024-12-11,2025-01-05,2025-01-17,,
+1188,12,Schultz-Keller,Finance,SMB,2024-03-09,2024-03-11,2024-03-28,,
+1189,4,Burns-Mills,Manufacturing,Enterprise,2024-06-22,2024-06-30,2024-07-29,2024-08-26,48380.81
+1190,10,Peterson-Webb,Manufacturing,Enterprise,2024-05-15,,,,
+1191,24,"Dougherty, Watson and Reyes",Healthcare,Enterprise,2024-11-19,2024-11-26,2024-12-21,2025-01-02,140635.09
+1192,29,"Hill, Estes and Moore",Finance,Mid-Market,2024-11-12,2024-11-14,,,
+1193,20,"Mack, King and Brown",Manufacturing,Mid-Market,2024-08-23,2024-09-04,,,
+1194,12,Huang-White,Finance,SMB,2024-04-05,2024-04-06,,,
+1195,16,Wiggins-Sosa,Manufacturing,SMB,2024-04-11,,,,
+1196,17,Liu-Li,Retail,Mid-Market,2024-03-19,2024-04-18,2024-04-27,2024-05-23,37783.81
+1197,13,Cuevas-Nolan,Retail,SMB,2024-07-10,,,,
+1198,14,Hoffman-Taylor,Healthcare,Mid-Market,2024-04-03,2024-04-12,,,
+1199,15,Stewart Group,Retail,Enterprise,2024-12-02,2024-12-08,,,
+1200,24,"White, Anderson and Williams",Healthcare,Enterprise,2024-08-10,,,,
+1201,29,Smith and Sons,Finance,Mid-Market,2024-12-29,,,,
+1202,7,Lawson-Curry,Manufacturing,Enterprise,2024-05-25,,,,
+1203,13,"Le, Brown and Frederick",Retail,SMB,2024-08-03,2024-09-01,,,
+1204,22,"Adams, Stout and Riley",Healthcare,SMB,2024-04-11,2024-05-03,2024-05-11,,
+1205,18,Thompson Inc,Finance,SMB,2024-09-10,2024-10-03,,,
+1206,25,"Ayala, Montgomery and Bowers",Finance,Enterprise,2024-07-23,2024-08-22,2024-09-08,,
+1207,4,"Miller, Hanson and Lane",Manufacturing,Enterprise,2024-01-11,,,,
+1208,12,Stone LLC,Finance,SMB,2024-09-13,,,,
+1209,22,Soto-Porter,Healthcare,SMB,2024-05-01,,,,
+1210,27,"Wagner, Jackson and Bowman",Retail,SMB,2024-06-24,2024-07-14,2024-08-01,,
+1211,10,"Lin, Brown and Pruitt",Manufacturing,Enterprise,2024-09-05,,,,
+1212,14,Wise-Edwards,Healthcare,Mid-Market,2024-05-06,2024-05-30,2024-06-11,,
+1213,4,"Lloyd, Bailey and Watts",Manufacturing,Enterprise,2024-05-14,2024-05-22,2024-06-09,,
+1214,23,Mccullough-Gray,Healthcare,Enterprise,2024-02-22,2024-03-10,2024-03-21,2024-05-07,96191.65
+1215,5,"Harrison, Barker and Garcia",Healthcare,Mid-Market,2024-04-27,,,,
+1216,13,Lloyd-Wiley,Retail,SMB,2024-01-20,,,,
+1217,7,"Zamora, Doyle and Molina",Manufacturing,Enterprise,2024-03-15,2024-04-04,,,
+1218,28,Grant-Vang,Retail,SMB,2024-01-27,2024-02-13,,,
+1219,21,Fox-Cole,Retail,SMB,2024-04-28,,,,
+1220,14,Osborn Group,Healthcare,Mid-Market,2024-09-02,,,,
+1221,14,Leon LLC,Healthcare,Mid-Market,2024-11-25,,,,
+1222,4,Johnson-Bishop,Manufacturing,Enterprise,2024-05-17,2024-05-29,2024-06-10,,
+1223,2,"Bennett, Baxter and Johnson",Manufacturing,SMB,2024-04-03,,,,
+1224,2,"Blevins, Galloway and Turner",Manufacturing,SMB,2024-12-04,2024-12-11,,,
+1225,9,Rivera-Johnson,Finance,Mid-Market,2024-11-06,,,,
+1226,6,Castro-Fitzgerald,Manufacturing,SMB,2024-05-09,2024-05-21,,,
+1227,4,Miller-Patton,Manufacturing,Enterprise,2024-02-19,2024-03-12,2024-03-21,,
+1228,24,Tucker LLC,Healthcare,Enterprise,2024-07-04,2024-07-23,2024-08-08,,
+1229,9,"Frank, Murray and Ellison",Finance,Mid-Market,2024-04-17,2024-04-20,2024-04-29,2024-06-16,22451.38
+1230,19,"Pham, Holland and Edwards",Technology,SMB,2024-12-01,2024-12-08,2024-12-16,,
+1231,18,Ellis and Sons,Finance,SMB,2024-11-12,2024-12-06,2025-01-04,,
+1232,24,Robinson and Sons,Healthcare,Enterprise,2024-03-19,,,,
+1233,7,Patton PLC,Manufacturing,Enterprise,2024-08-02,2024-08-11,2024-09-09,2024-10-24,146393.29
+1234,29,Taylor and Sons,Finance,Mid-Market,2024-07-06,2024-07-29,,,
+1235,14,Brooks-Flores,Healthcare,Mid-Market,2024-02-04,2024-02-21,2024-03-13,2024-04-02,91877.28
+1236,23,"Davis, Stark and Tucker",Healthcare,Enterprise,2024-03-07,,,,
+1237,19,Smith-Williams,Technology,SMB,2024-02-01,2024-02-24,,,
+1238,27,Smith-Rice,Retail,SMB,2024-07-22,2024-08-09,2024-08-16,,
+1239,25,"Landry, Stephens and Coleman",Finance,Enterprise,2024-09-17,2024-10-12,,,
+1240,20,Jones-Russell,Manufacturing,Mid-Market,2024-05-19,,,,
+1241,1,Hernandez Inc,Finance,Enterprise,2024-03-22,2024-04-10,2024-05-10,2024-06-21,107624.33
+1242,17,Page-Thomas,Retail,Mid-Market,2024-05-12,2024-05-20,,,
+1243,9,Best PLC,Finance,Mid-Market,2024-10-09,,,,
+1244,8,Washington Inc,Retail,Mid-Market,2024-01-24,2024-02-03,,,
+1245,5,Vasquez LLC,Healthcare,Mid-Market,2024-05-22,2024-05-31,2024-06-06,2024-07-01,148482.76
+1246,7,"Murphy, Adams and Rhodes",Manufacturing,Enterprise,2024-09-30,,,,
+1247,21,King Ltd,Retail,SMB,2024-06-26,2024-07-08,,,
+1248,23,Baker-Jacobs,Healthcare,Enterprise,2024-10-08,,,,
+1249,5,"Murphy, Wood and Carr",Healthcare,Mid-Market,2024-07-28,2024-08-07,,,
+1250,2,"Bond, Simpson and Bailey",Manufacturing,SMB,2024-11-16,2024-12-13,,,
+1251,24,Smith-Carroll,Healthcare,Enterprise,2024-05-23,,,,
+1252,1,Coleman and Sons,Finance,Enterprise,2024-10-02,2024-10-30,2024-11-28,2025-01-23,113136.62
+1253,13,Keller-Thompson,Retail,SMB,2024-11-30,,,,
+1254,21,Sullivan-Chapman,Retail,SMB,2024-11-20,2024-11-27,2024-12-09,,
+1255,7,Long Group,Manufacturing,Enterprise,2024-10-24,2024-11-21,2024-11-30,,
+1256,24,"Smith, Andrews and Rojas",Healthcare,Enterprise,2024-08-10,2024-09-08,2024-09-28,,
+1257,6,Carroll-Smith,Manufacturing,SMB,2024-03-31,,,,
+1258,16,Roberts Ltd,Manufacturing,SMB,2024-04-02,2024-04-03,,,
+1259,29,Jenkins Ltd,Finance,Mid-Market,2024-03-31,2024-04-22,2024-04-29,,
+1260,14,"Todd, Brandt and Garcia",Healthcare,Mid-Market,2024-05-05,2024-05-26,2024-06-03,2024-06-21,110380.87
+1261,26,"Roberts, Cruz and Stewart",Technology,SMB,2024-01-07,2024-01-20,,,
+1262,4,"Trevino, Banks and Evans",Manufacturing,Enterprise,2024-01-07,2024-01-28,2024-02-06,,
+1263,3,Price Ltd,Retail,SMB,2024-05-17,,,,
+1264,21,Mcgee Group,Retail,SMB,2024-11-03,,,,
+1265,1,Morton PLC,Finance,Enterprise,2024-02-24,2024-03-22,,,
+1266,23,"Holmes, Ruiz and Bowers",Healthcare,Enterprise,2024-02-13,,,,
+1267,16,"Allen, Vincent and Case",Manufacturing,SMB,2024-10-15,2024-11-11,,,
+1268,11,Mayer-Lindsey,Healthcare,Enterprise,2024-09-02,,,,
+1269,2,Romero-Peters,Manufacturing,SMB,2024-10-05,2024-10-26,2024-10-31,2024-11-16,83973.1
+1270,4,"Taylor, Fleming and Taylor",Manufacturing,Enterprise,2024-09-18,2024-10-02,,,
+1271,30,Hansen LLC,Retail,Enterprise,2024-04-24,,,,
+1272,14,Powell-Horne,Healthcare,Mid-Market,2024-07-16,,,,
+1273,21,Smith-Hill,Retail,SMB,2024-05-26,,,,
+1274,29,Mcdaniel-Johnson,Finance,Mid-Market,2024-12-16,2025-01-14,2025-01-22,,
+1275,4,Raymond PLC,Manufacturing,Enterprise,2024-04-24,,,,
+1276,10,Mclaughlin LLC,Manufacturing,Enterprise,2024-07-01,,,,
+1277,11,Haas Inc,Healthcare,Enterprise,2024-03-01,2024-03-31,2024-04-06,2024-04-27,67151.12
+1278,11,Ware-Ward,Healthcare,Enterprise,2024-11-03,,,,
+1279,14,Fowler-Bradford,Healthcare,Mid-Market,2024-03-17,2024-04-08,,,
+1280,27,"Vincent, Cook and Mcmahon",Retail,SMB,2024-05-26,2024-05-30,,,
+1281,16,"Maxwell, Wise and Hansen",Manufacturing,SMB,2024-12-04,2024-12-13,2025-01-09,2025-03-10,5315.92
+1282,30,Smith-Nelson,Retail,Enterprise,2024-03-17,2024-03-22,,,
+1283,13,Reyes Group,Retail,SMB,2024-08-16,2024-09-11,2024-09-18,,
+1284,14,"Walsh, Peterson and Sanchez",Healthcare,Mid-Market,2024-05-22,,,,
+1285,11,Ward PLC,Healthcare,Enterprise,2024-03-06,,,,
+1286,13,Wright-Pierce,Retail,SMB,2024-06-29,2024-07-13,2024-07-31,2024-09-19,53352.45
+1287,26,"Figueroa, Anderson and Spencer",Technology,SMB,2024-11-30,2024-12-13,2025-01-02,2025-02-12,82208.79
+1288,27,"Jackson, Smith and Walker",Retail,SMB,2024-04-27,2024-05-16,2024-06-06,2024-07-30,122637.35
+1289,8,Edwards and Sons,Retail,Mid-Market,2024-12-25,,,,
+1290,12,Harris Ltd,Finance,SMB,2024-01-02,,,,
+1291,28,Ortiz and Sons,Retail,SMB,2024-01-09,2024-01-25,2024-02-02,,
+1292,12,"Dillon, Johnson and Perez",Finance,SMB,2024-07-03,2024-07-31,2024-08-09,,
+1293,5,Collins Group,Healthcare,Mid-Market,2024-10-09,2024-11-08,2024-11-19,2024-12-02,113314.33
+1294,4,"Hogan, Green and Williams",Manufacturing,Enterprise,2024-12-22,2025-01-04,2025-01-31,2025-03-05,12842.09
+1295,4,"Ruiz, Mitchell and Davenport",Manufacturing,Enterprise,2024-12-05,2024-12-21,2024-12-31,,
+1296,12,Reed-Hicks,Finance,SMB,2024-03-13,,,,
+1297,3,Martin and Sons,Retail,SMB,2024-01-07,2024-02-03,2024-03-03,,
+1298,24,"Martin, Foster and Grant",Healthcare,Enterprise,2024-03-12,2024-04-04,2024-04-24,,
+1299,11,Robinson PLC,Healthcare,Enterprise,2024-08-15,2024-09-07,,,
+1300,4,Hall Inc,Manufacturing,Enterprise,2024-03-20,,,,
+1301,21,Silva-Brown,Retail,SMB,2024-01-17,2024-01-23,2024-01-28,,
+1302,14,Gray and Sons,Healthcare,Mid-Market,2024-12-14,2024-12-29,2025-01-11,2025-02-22,49374.92
+1303,8,Mills and Sons,Retail,Mid-Market,2024-08-04,2024-08-13,2024-09-03,,
+1304,5,"Barrett, Ramsey and Ellis",Healthcare,Mid-Market,2024-04-18,2024-04-20,,,
+1305,6,Rose-Parks,Manufacturing,SMB,2024-10-13,2024-10-16,2024-11-04,,
+1306,21,Perez Ltd,Retail,SMB,2024-11-24,2024-12-07,,,
+1307,26,"Frey, Kramer and Kirk",Technology,SMB,2024-07-09,2024-07-16,,,
+1308,4,"Burch, Stevenson and Nelson",Manufacturing,Enterprise,2024-02-09,2024-03-05,2024-03-10,,
+1309,6,"Webb, Roberts and Jacobs",Manufacturing,SMB,2024-10-04,,,,
+1310,7,Woods-Sullivan,Manufacturing,Enterprise,2024-11-01,,,,
+1311,30,Holt-Blackwell,Retail,Enterprise,2024-06-07,,,,
+1312,7,Schmidt Group,Manufacturing,Enterprise,2024-11-22,2024-11-30,,,
+1313,19,Thompson Group,Technology,SMB,2024-10-16,,,,
+1314,26,Fernandez Ltd,Technology,SMB,2024-09-04,,,,
+1315,11,Leon-Murphy,Healthcare,Enterprise,2024-02-17,2024-02-18,2024-03-18,,
+1316,13,"Rodriguez, Park and Fleming",Retail,SMB,2024-09-13,,,,
+1317,25,"Cole, Martinez and Jones",Finance,Enterprise,2024-07-19,2024-07-24,2024-08-01,,
+1318,29,Thompson-Austin,Finance,Mid-Market,2024-09-14,,,,
+1319,26,"Waters, Wilcox and Johnson",Technology,SMB,2024-03-17,,,,
+1320,26,Miller and Sons,Technology,SMB,2024-07-14,2024-08-11,2024-08-25,,
+1321,22,"Dixon, Espinoza and Harris",Healthcare,SMB,2024-08-25,,,,
+1322,21,"Barnett, Cruz and Wells",Retail,SMB,2024-02-17,2024-02-25,2024-03-26,2024-04-14,116479.73
+1323,6,"Costa, Crawford and Mcconnell",Manufacturing,SMB,2024-09-13,2024-10-07,2024-10-28,2024-11-28,69884.63
+1324,5,"Cooper, Nielsen and Harper",Healthcare,Mid-Market,2024-06-22,,,,
+1325,20,"Smith, Kelley and Lee",Manufacturing,Mid-Market,2024-08-08,,,,
+1326,23,Adams-Valenzuela,Healthcare,Enterprise,2024-12-15,2024-12-22,2025-01-15,,
+1327,5,Jones-Wilson,Healthcare,Mid-Market,2024-10-17,2024-11-02,,,
+1328,1,"Frazier, Olson and Salazar",Finance,Enterprise,2024-03-14,2024-03-24,2024-04-23,2024-05-08,77342.28
+1329,15,Ward-Singleton,Retail,Enterprise,2024-06-09,,,,
+1330,10,Williamson-Malone,Manufacturing,Enterprise,2024-03-23,,,,
+1331,19,"Klein, Harrison and Rosales",Technology,SMB,2024-07-05,2024-07-08,,,
+1332,25,"Ponce, Roberts and Byrd",Finance,Enterprise,2024-08-23,,,,
+1333,16,Pierce-Alexander,Manufacturing,SMB,2024-05-11,2024-05-26,2024-06-04,2024-07-20,75797.55
+1334,12,"Johnston, Terry and Mcdaniel",Finance,SMB,2024-05-26,2024-06-23,2024-07-19,,
+1335,12,Brady Group,Finance,SMB,2024-09-19,2024-09-30,,,
+1336,22,Williams-Armstrong,Healthcare,SMB,2024-07-30,2024-08-08,2024-09-03,,
+1337,21,"Lambert, Vang and Lynn",Retail,SMB,2024-01-30,2024-02-07,2024-02-29,,
+1338,28,Scott LLC,Retail,SMB,2024-02-23,,,,
+1339,6,Wilson-Schmitt,Manufacturing,SMB,2024-10-18,2024-10-21,,,
+1340,28,Newman LLC,Retail,SMB,2024-08-24,2024-09-05,2024-09-30,2024-11-08,20822.26
+1341,6,"Simmons, Humphrey and Rodriguez",Manufacturing,SMB,2024-02-25,2024-03-26,,,
+1342,14,Peters Inc,Healthcare,Mid-Market,2024-04-12,2024-04-15,,,
+1343,20,"Stewart, Aguilar and Howe",Manufacturing,Mid-Market,2024-09-05,,,,
+1344,24,Jennings and Sons,Healthcare,Enterprise,2024-08-31,,,,
+1345,15,Carter-Salazar,Retail,Enterprise,2024-01-20,2024-02-05,,,
+1346,7,Rodriguez-Hill,Manufacturing,Enterprise,2024-06-12,2024-07-02,2024-07-08,2024-08-10,119486.07
+1347,16,Thornton and Sons,Manufacturing,SMB,2024-04-19,,,,
+1348,28,"Chan, Roman and Espinoza",Retail,SMB,2024-01-12,2024-02-03,2024-02-16,2024-03-02,25551.99
+1349,9,Johnson and Sons,Finance,Mid-Market,2024-07-26,,,,
+1350,28,Powers Ltd,Retail,SMB,2024-12-30,2025-01-13,2025-02-08,2025-03-01,125429.62
+1351,3,Blackburn-Sanchez,Retail,SMB,2024-08-07,2024-09-01,,,
+1352,7,Collins-Schneider,Manufacturing,Enterprise,2024-06-27,2024-07-13,2024-08-09,2024-10-02,68333.68
+1353,30,Holder and Sons,Retail,Enterprise,2024-12-20,2025-01-16,,,
+1354,26,"Reid, Hogan and Marquez",Technology,SMB,2024-11-01,,,,
+1355,24,"Miranda, Oliver and Alvarez",Healthcare,Enterprise,2024-12-07,2024-12-12,,,
+1356,27,Garrett Inc,Retail,SMB,2024-06-11,,,,
+1357,29,Collins Inc,Finance,Mid-Market,2024-08-22,2024-09-07,2024-09-15,2024-11-07,63926.06
+1358,17,Stark Ltd,Retail,Mid-Market,2024-01-02,2024-01-29,2024-02-23,,
+1359,19,West-Flores,Technology,SMB,2024-02-19,,,,
+1360,24,Stafford-Dickerson,Healthcare,Enterprise,2024-04-06,2024-04-24,2024-05-18,,
+1361,12,Guzman and Sons,Finance,SMB,2024-04-17,2024-05-09,2024-05-14,,
+1362,12,Foley PLC,Finance,SMB,2024-01-09,2024-01-19,2024-01-27,2024-03-18,149861.98
+1363,14,Rodriguez-Kelly,Healthcare,Mid-Market,2024-07-29,2024-08-25,2024-09-15,2024-10-16,21440.1
+1364,6,Bradley-Allen,Manufacturing,SMB,2024-08-22,2024-08-28,2024-09-07,2024-10-11,46329.05
+1365,22,"Andrews, Brooks and Scott",Healthcare,SMB,2024-12-18,2025-01-08,,,
+1366,20,Reyes Inc,Manufacturing,Mid-Market,2024-02-20,2024-03-17,2024-03-24,2024-05-12,140212.03
+1367,4,"Taylor, Nolan and Kelly",Manufacturing,Enterprise,2024-09-11,2024-10-01,2024-10-09,2024-11-20,89278.87
+1368,2,"Savage, Lopez and Washington",Manufacturing,SMB,2024-12-07,,,,
+1369,14,Kelly LLC,Healthcare,Mid-Market,2024-04-18,,,,
+1370,15,Robertson-Blevins,Retail,Enterprise,2024-10-09,2024-10-16,2024-10-24,,
+1371,26,"White, Kelly and Harrison",Technology,SMB,2024-08-25,2024-09-21,2024-10-21,2024-10-31,141244.44
+1372,26,Hays-Dickerson,Technology,SMB,2024-04-24,2024-05-03,2024-05-16,,
+1373,29,"Jones, Oliver and Ponce",Finance,Mid-Market,2024-07-31,2024-08-01,2024-08-19,,
+1374,1,Cannon LLC,Finance,Enterprise,2024-03-19,2024-04-15,2024-05-13,2024-06-13,29709.56
+1375,19,Lewis PLC,Technology,SMB,2024-08-08,,,,
+1376,13,"Esparza, Brewer and Jordan",Retail,SMB,2024-04-08,2024-04-21,2024-05-21,2024-06-27,23686.22
+1377,21,"Morris, White and Garcia",Retail,SMB,2024-07-18,2024-07-24,2024-08-08,2024-09-14,38490.58
+1378,23,Reynolds Ltd,Healthcare,Enterprise,2024-03-05,2024-03-26,2024-04-12,2024-06-01,137916.48
+1379,27,Beck-Williams,Retail,SMB,2024-10-10,,,,
+1380,11,Mills-Flowers,Healthcare,Enterprise,2024-04-14,,,,
+1381,1,Collins Group,Finance,Enterprise,2024-08-11,,,,
+1382,25,Lambert-Nguyen,Finance,Enterprise,2024-10-30,,,,
+1383,20,Carter and Sons,Manufacturing,Mid-Market,2024-12-28,2024-12-31,2025-01-05,2025-01-23,147595.06
+1384,21,Russo and Sons,Retail,SMB,2024-11-19,2024-11-25,,,
+1385,29,"Miller, Vance and Aguilar",Finance,Mid-Market,2024-04-23,,,,
+1386,18,Marshall-Molina,Finance,SMB,2024-05-05,2024-05-31,2024-06-29,,
+1387,2,Gonzalez LLC,Manufacturing,SMB,2024-05-20,,,,
+1388,5,"Brown, Church and Allen",Healthcare,Mid-Market,2024-11-17,,,,
+1389,19,Sharp-Roberts,Technology,SMB,2024-02-22,,,,
+1390,30,Morgan Group,Retail,Enterprise,2024-11-01,,,,
+1391,5,Dennis-Osborn,Healthcare,Mid-Market,2024-05-24,,,,
+1392,6,Peters-Berry,Manufacturing,SMB,2024-02-17,,,,
+1393,28,"Graham, Washington and Sullivan",Retail,SMB,2024-07-04,2024-07-11,,,
+1394,16,Fuller LLC,Manufacturing,SMB,2024-01-12,2024-01-28,2024-02-04,,
+1395,14,Reid-Lara,Healthcare,Mid-Market,2024-07-11,2024-08-01,2024-08-31,,
+1396,10,Brown-Carter,Manufacturing,Enterprise,2024-01-06,2024-01-28,2024-02-21,2024-03-09,146507.8
+1397,12,Chan-Martin,Finance,SMB,2024-09-04,2024-09-24,2024-10-04,2024-10-30,139354.56
+1398,7,"Black, Richards and Anderson",Manufacturing,Enterprise,2024-11-06,,,,
+1399,1,Hines-Young,Finance,Enterprise,2024-09-22,2024-09-27,,,
+1400,12,Hunt-Thomas,Finance,SMB,2024-02-28,2024-02-29,,,
+1401,8,Rodriguez LLC,Retail,Mid-Market,2024-02-12,2024-02-17,,,
+1402,16,Cruz and Sons,Manufacturing,SMB,2024-04-12,2024-04-24,2024-05-19,,
+1403,24,"Leon, Willis and Jacobson",Healthcare,Enterprise,2024-09-10,2024-09-23,2024-10-06,,
+1404,22,Krueger-Garza,Healthcare,SMB,2024-05-23,2024-05-27,2024-06-25,2024-07-15,120144.43
+1405,24,Crane-Moore,Healthcare,Enterprise,2024-09-06,2024-09-21,2024-10-19,,
+1406,11,"Smith, Parker and Hamilton",Healthcare,Enterprise,2024-11-14,,,,
+1407,13,Morris Ltd,Retail,SMB,2024-08-07,,,,
+1408,12,Smith-Curry,Finance,SMB,2024-07-10,2024-08-06,,,
+1409,6,Lowe Ltd,Manufacturing,SMB,2024-01-18,2024-01-27,2024-02-10,2024-04-01,142804.82
+1410,17,"Norton, Martinez and Arnold",Retail,Mid-Market,2024-06-29,2024-07-03,,,
+1411,11,Bridges-Yu,Healthcare,Enterprise,2024-08-07,2024-08-19,,,
+1412,7,"Williams, West and Lara",Manufacturing,Enterprise,2024-12-02,2024-12-07,2024-12-15,,
+1413,23,Moore Inc,Healthcare,Enterprise,2024-01-06,2024-01-13,2024-02-12,,
+1414,8,Fletcher-Mejia,Retail,Mid-Market,2024-10-14,,,,
+1415,10,Austin-Bennett,Manufacturing,Enterprise,2024-11-04,,,,
+1416,7,Diaz-Johnston,Manufacturing,Enterprise,2024-02-22,2024-03-16,2024-04-15,2024-04-29,88222.52
+1417,21,Blackwell and Sons,Retail,SMB,2024-08-03,2024-08-17,,,
+1418,11,Bell-Navarro,Healthcare,Enterprise,2024-04-11,,,,
+1419,26,Williams-Moreno,Technology,SMB,2024-09-09,2024-09-18,2024-09-26,,
+1420,20,"Peterson, Allen and Alvarez",Manufacturing,Mid-Market,2024-06-16,2024-06-24,2024-07-08,,
+1421,26,Holland-Meyer,Technology,SMB,2024-10-21,2024-11-20,2024-11-29,2025-01-03,10366.19
+1422,18,Hayes LLC,Finance,SMB,2024-09-27,,,,
+1423,21,"Merritt, Zimmerman and Long",Retail,SMB,2024-01-09,,,,
+1424,4,"Campbell, Baldwin and Marshall",Manufacturing,Enterprise,2024-07-31,2024-08-09,,,
+1425,12,Schroeder-Jenkins,Finance,SMB,2024-07-23,,,,
+1426,25,Ortega Ltd,Finance,Enterprise,2024-06-09,2024-06-11,,,
+1427,23,Romero Ltd,Healthcare,Enterprise,2024-08-20,2024-09-10,2024-09-18,2024-11-06,19897.82
+1428,8,Brandt-Lee,Retail,Mid-Market,2024-01-25,2024-01-30,,,
+1429,11,Mckenzie-Anderson,Healthcare,Enterprise,2024-12-18,2024-12-26,,,
+1430,7,"Fisher, Bowman and Chang",Manufacturing,Enterprise,2024-07-07,2024-07-25,2024-08-21,2024-09-16,133081.31
+1431,2,Hill-Smith,Manufacturing,SMB,2024-02-26,,,,
+1432,10,Delgado Inc,Manufacturing,Enterprise,2024-02-08,,,,
+1433,23,"Garcia, Wagner and Wallace",Healthcare,Enterprise,2024-11-09,2024-11-22,,,
+1434,6,Hansen LLC,Manufacturing,SMB,2024-03-11,2024-03-15,,,
+1435,28,Marshall-Nelson,Retail,SMB,2024-03-16,2024-04-14,2024-05-02,2024-06-23,22744.13
+1436,17,"Brown, Becker and White",Retail,Mid-Market,2024-05-03,2024-05-25,2024-06-07,,
+1437,24,Rogers PLC,Healthcare,Enterprise,2024-09-04,,,,
+1438,9,"Jackson, Green and Williams",Finance,Mid-Market,2024-05-31,2024-06-12,2024-06-24,2024-08-20,129100.2
+1439,23,"Schneider, Thomas and Hart",Healthcare,Enterprise,2024-02-09,,,,
+1440,16,Hebert-Diaz,Manufacturing,SMB,2024-01-31,,,,
+1441,22,Bishop PLC,Healthcare,SMB,2024-04-20,2024-05-03,,,
+1442,4,Jones Group,Manufacturing,Enterprise,2024-06-23,,,,
+1443,19,Richardson-Johnson,Technology,SMB,2024-09-27,2024-10-08,2024-10-22,2024-12-12,27329.84
+1444,17,Bates-Mayo,Retail,Mid-Market,2024-02-24,2024-03-03,2024-03-20,2024-05-08,79452.29
+1445,25,Perry Group,Finance,Enterprise,2024-07-23,,,,
+1446,9,Burns-Miller,Finance,Mid-Market,2024-08-04,,,,
+1447,10,Scott Group,Manufacturing,Enterprise,2024-10-22,2024-10-27,2024-11-04,2024-11-29,7405.25
+1448,15,Hammond-Sanchez,Retail,Enterprise,2024-04-05,,,,
+1449,16,Gonzalez-Johnson,Manufacturing,SMB,2024-12-04,2024-12-16,,,
+1450,30,"Rowe, Hansen and Paul",Retail,Enterprise,2024-10-08,,,,
+1451,14,Brown Group,Healthcare,Mid-Market,2024-04-18,,,,
+1452,17,"Khan, Campbell and Wall",Retail,Mid-Market,2024-08-08,2024-08-10,2024-08-26,,
+1453,21,Turner Group,Retail,SMB,2024-07-14,2024-07-28,,,
+1454,7,"Baker, Decker and Fernandez",Manufacturing,Enterprise,2024-07-25,,,,
+1455,9,"Reid, Johnson and Cruz",Finance,Mid-Market,2024-09-28,2024-10-15,2024-11-10,,
+1456,8,Crawford Group,Retail,Mid-Market,2024-02-26,,,,
+1457,2,Robertson Group,Manufacturing,SMB,2024-01-19,2024-01-27,,,
+1458,4,Morris Ltd,Manufacturing,Enterprise,2024-05-21,,,,
+1459,20,Johnson Inc,Manufacturing,Mid-Market,2024-12-24,2025-01-06,,,
+1460,8,Gomez PLC,Retail,Mid-Market,2024-12-20,,,,
+1461,7,"Kelly, Bennett and Smith",Manufacturing,Enterprise,2024-03-28,2024-04-09,2024-05-06,2024-07-01,5450.5
+1462,6,"Hopkins, Vang and Cook",Manufacturing,SMB,2024-09-14,2024-10-04,2024-10-18,2024-12-11,39599.83
+1463,11,Gibson-Morse,Healthcare,Enterprise,2024-12-14,,,,
+1464,6,Waller-Keith,Manufacturing,SMB,2024-06-19,2024-06-24,2024-07-20,,
+1465,11,Rojas-Newton,Healthcare,Enterprise,2024-01-11,,,,
+1466,9,Bernard-Gomez,Finance,Mid-Market,2024-02-09,,,,
+1467,25,"Carlson, Ruiz and Fitzgerald",Finance,Enterprise,2024-01-05,2024-01-21,2024-02-10,2024-03-21,20860.97
+1468,27,Adams PLC,Retail,SMB,2024-01-09,2024-01-19,2024-02-09,2024-04-07,26254.53
+1469,4,"Kaufman, Molina and Ortega",Manufacturing,Enterprise,2024-02-21,2024-03-16,,,
+1470,16,Mclaughlin-Ballard,Manufacturing,SMB,2024-06-28,2024-07-07,2024-07-20,,
+1471,1,Terry PLC,Finance,Enterprise,2024-06-29,2024-07-10,2024-08-08,2024-09-25,75231.45
+1472,9,Rodgers-Avila,Finance,Mid-Market,2024-12-17,2025-01-07,,,
+1473,14,Brown-Wheeler,Healthcare,Mid-Market,2024-04-22,2024-04-27,,,
+1474,1,Richards-Schneider,Finance,Enterprise,2024-05-05,2024-05-28,2024-06-13,,
+1475,3,Bowen-Walker,Retail,SMB,2024-04-09,2024-04-22,2024-05-05,2024-06-27,84012.88
+1476,30,Murphy Inc,Retail,Enterprise,2024-08-18,2024-09-16,2024-09-29,2024-10-31,133759.26
+1477,13,Wilson-Brown,Retail,SMB,2024-10-28,2024-11-06,,,
+1478,2,"Mitchell, Huff and Cline",Manufacturing,SMB,2024-10-23,2024-11-03,2024-11-11,,
+1479,15,Hicks and Sons,Retail,Enterprise,2024-10-17,2024-11-12,,,
+1480,4,"Stuart, Francis and Wells",Manufacturing,Enterprise,2024-01-05,2024-01-27,,,
+1481,22,"Wu, Pittman and Donaldson",Healthcare,SMB,2024-03-17,2024-03-27,2024-04-22,,
+1482,16,Williams-Dillon,Manufacturing,SMB,2024-05-27,,,,
+1483,10,Walker-Hutchinson,Manufacturing,Enterprise,2024-01-08,2024-01-15,,,
+1484,19,"Sutton, Davila and Smith",Technology,SMB,2024-03-04,,,,
+1485,10,Lowery and Sons,Manufacturing,Enterprise,2024-01-03,2024-01-25,2024-01-31,,
+1486,12,Bush LLC,Finance,SMB,2024-05-25,2024-06-11,2024-07-10,2024-07-25,108413.58
+1487,5,"Randall, West and Avila",Healthcare,Mid-Market,2024-04-10,2024-05-10,,,
+1488,8,Robles-Price,Retail,Mid-Market,2024-01-17,2024-01-29,,,
+1489,22,"Franklin, Bond and Myers",Healthcare,SMB,2024-11-22,2024-12-05,2024-12-13,2025-01-11,91570.62
+1490,6,Martinez-Bautista,Manufacturing,SMB,2024-10-15,2024-11-13,,,
+1491,19,"Graves, Potter and Pierce",Technology,SMB,2024-03-12,2024-03-19,,,
+1492,14,"Rogers, Banks and Hamilton",Healthcare,Mid-Market,2024-10-10,,,,
+1493,10,"Hensley, Ward and Snyder",Manufacturing,Enterprise,2024-02-13,,,,
+1494,30,"Vega, Stephens and Palmer",Retail,Enterprise,2024-11-17,2024-11-23,,,
+1495,29,Rangel-Reynolds,Finance,Mid-Market,2024-08-11,,,,
+1496,17,Smith LLC,Retail,Mid-Market,2024-08-14,2024-08-31,2024-09-27,,
+1497,12,"Freeman, Smith and Cunningham",Finance,SMB,2024-08-06,2024-08-20,2024-09-11,,
+1498,25,Smith-Black,Finance,Enterprise,2024-08-03,,,,
+1499,5,Carroll LLC,Healthcare,Mid-Market,2024-11-10,2024-12-06,,,
+1500,17,Walters-Williams,Retail,Mid-Market,2024-07-10,,,,
+1501,18,Price-Johnson,Finance,SMB,2024-10-16,2024-10-18,2024-11-04,,
+1502,22,Mason Ltd,Healthcare,SMB,2024-01-04,2024-01-29,2024-02-17,2024-03-03,12930.45
+1503,27,Rodriguez Inc,Retail,SMB,2024-11-28,,,,
+1504,20,"Evans, Meadows and Hawkins",Manufacturing,Mid-Market,2024-02-19,2024-03-09,2024-03-24,2024-04-10,112368.58
+1505,22,"Johnson, Diaz and Stone",Healthcare,SMB,2024-09-18,2024-09-20,2024-10-11,,
+1506,24,Weiss-Turner,Healthcare,Enterprise,2024-09-10,,,,
+1507,29,Medina-Salazar,Finance,Mid-Market,2024-12-11,2024-12-16,,,
+1508,10,"Miller, Gross and Larson",Manufacturing,Enterprise,2024-01-04,2024-01-24,2024-02-01,,
+1509,5,Reid-Hamilton,Healthcare,Mid-Market,2024-11-05,2024-11-22,,,
+1510,7,"Bean, Harrell and Harvey",Manufacturing,Enterprise,2024-02-23,2024-03-21,2024-04-07,,
+1511,4,Fitzgerald-Preston,Manufacturing,Enterprise,2024-06-02,2024-06-08,2024-06-30,,
+1512,20,"Thornton, Gregory and Williams",Manufacturing,Mid-Market,2024-12-14,2025-01-05,2025-01-23,,
+1513,1,"Moore, Smith and Flores",Finance,Enterprise,2024-04-04,,,,
+1514,24,Chandler-Bell,Healthcare,Enterprise,2024-12-02,,,,
+1515,17,"Brooks, Clay and Wood",Retail,Mid-Market,2024-12-24,2025-01-09,2025-01-23,2025-03-11,76479.8
+1516,22,Reynolds and Sons,Healthcare,SMB,2024-05-20,2024-06-12,2024-07-01,,
+1517,14,Scott-Parker,Healthcare,Mid-Market,2024-03-16,,,,
+1518,15,"Frye, Franco and Gray",Retail,Enterprise,2024-03-02,2024-03-03,2024-03-09,2024-04-30,94882.09
+1519,2,Smith-Jackson,Manufacturing,SMB,2024-06-30,2024-07-15,2024-08-03,,
+1520,6,Rodriguez-Johnson,Manufacturing,SMB,2024-07-02,2024-07-30,2024-08-15,2024-09-27,61640.53
+1521,3,Fitzgerald PLC,Retail,SMB,2024-03-30,2024-04-11,2024-05-04,,
+1522,23,"Levine, Perez and Benitez",Healthcare,Enterprise,2024-03-12,,,,
+1523,25,"Welch, Phillips and Hale",Finance,Enterprise,2024-12-03,2024-12-16,,,
+1524,27,Robinson-Jones,Retail,SMB,2024-11-26,2024-12-12,2024-12-22,2025-02-02,117432.71
+1525,17,Williamson-Green,Retail,Mid-Market,2024-05-12,,,,
+1526,11,"Solis, Phillips and Freeman",Healthcare,Enterprise,2024-10-28,2024-11-09,2024-11-26,,
+1527,1,"Parrish, Miller and Coleman",Finance,Enterprise,2024-03-22,,,,
+1528,22,"Phelps, Cabrera and Smith",Healthcare,SMB,2024-02-24,2024-03-17,2024-04-15,,
+1529,25,White and Sons,Finance,Enterprise,2024-05-01,,,,
+1530,29,Johnson LLC,Finance,Mid-Market,2024-03-30,2024-04-12,2024-04-30,2024-05-13,93726.03
+1531,4,"Mclaughlin, Vasquez and Kennedy",Manufacturing,Enterprise,2024-01-20,2024-01-23,2024-02-08,2024-02-19,138914.87
+1532,11,"Taylor, Robinson and Livingston",Healthcare,Enterprise,2024-02-25,2024-03-09,,,
+1533,21,Brown-Stein,Retail,SMB,2024-10-20,2024-10-27,,,
+1534,15,Morgan LLC,Retail,Enterprise,2024-12-13,,,,
+1535,7,Alvarado-Coleman,Manufacturing,Enterprise,2024-03-23,2024-04-09,2024-04-20,,
+1536,1,Garcia-Larson,Finance,Enterprise,2024-11-18,2024-11-22,,,
+1537,26,Fisher PLC,Technology,SMB,2024-03-12,2024-03-24,2024-04-16,2024-04-30,54403.14
+1538,22,Mitchell Group,Healthcare,SMB,2024-11-24,2024-12-01,2024-12-24,2025-02-04,56055.38
+1539,20,Thompson-Rivera,Manufacturing,Mid-Market,2024-10-13,2024-11-08,,,
+1540,14,Taylor-Garcia,Healthcare,Mid-Market,2024-11-16,2024-11-19,2024-11-28,2024-12-27,19632.39
+1541,16,Park and Sons,Manufacturing,SMB,2024-04-28,,,,
+1542,18,Hill and Sons,Finance,SMB,2024-06-18,,,,
+1543,27,Dorsey-Blake,Retail,SMB,2024-05-28,2024-06-06,,,
+1544,12,Carlson Ltd,Finance,SMB,2024-02-04,2024-02-10,2024-02-17,2024-03-13,128713.31
+1545,30,Salinas Group,Retail,Enterprise,2024-11-08,2024-11-21,2024-12-13,2024-12-30,89502.01
+1546,30,Wilkins-Martinez,Retail,Enterprise,2024-05-14,2024-05-16,,,
+1547,9,"Rose, Durham and Davis",Finance,Mid-Market,2024-04-12,2024-05-07,,,
+1548,7,Castillo-Simmons,Manufacturing,Enterprise,2024-10-07,2024-10-18,2024-11-13,2024-11-26,39164.49
+1549,3,Jackson and Sons,Retail,SMB,2024-10-15,2024-11-07,2024-12-07,,
+1550,3,Brown Group,Retail,SMB,2024-08-01,2024-08-21,2024-09-12,,
+1551,5,Mcneil and Sons,Healthcare,Mid-Market,2024-05-18,2024-05-22,,,
+1552,17,Savage LLC,Retail,Mid-Market,2024-04-25,2024-05-09,2024-06-08,2024-07-02,8109.27
+1553,2,Ruiz-Smith,Manufacturing,SMB,2024-01-14,2024-02-09,,,
+1554,20,Vega-Miller,Manufacturing,Mid-Market,2024-07-13,2024-08-06,,,
+1555,16,Swanson LLC,Manufacturing,SMB,2024-01-27,2024-02-09,2024-02-27,2024-04-12,24976.71
+1556,15,Long-Harris,Retail,Enterprise,2024-03-01,2024-03-30,,,
+1557,7,Waller-Hill,Manufacturing,Enterprise,2024-06-24,2024-06-26,,,
+1558,3,"Moss, Landry and Barry",Retail,SMB,2024-10-28,,,,
+1559,14,Lane LLC,Healthcare,Mid-Market,2024-10-01,2024-10-27,,,
+1560,24,Brown PLC,Healthcare,Enterprise,2024-05-07,2024-05-10,,,
+1561,15,Rojas PLC,Retail,Enterprise,2024-04-02,,,,
+1562,11,"Meyer, Nelson and Hayes",Healthcare,Enterprise,2024-06-28,2024-07-27,,,
+1563,10,Smith LLC,Manufacturing,Enterprise,2024-03-07,2024-03-23,2024-04-18,,
+1564,9,Byrd-Anderson,Finance,Mid-Market,2024-10-05,,,,
+1565,23,Peterson Ltd,Healthcare,Enterprise,2024-07-01,2024-07-29,,,
+1566,23,"Bowman, Elliott and Gates",Healthcare,Enterprise,2024-06-03,2024-06-28,2024-07-23,,
+1567,29,Shaw PLC,Finance,Mid-Market,2024-05-16,2024-06-03,2024-06-09,,
+1568,14,Henderson Inc,Healthcare,Mid-Market,2024-12-27,2025-01-12,,,
+1569,7,"Delgado, Torres and Pennington",Manufacturing,Enterprise,2024-03-11,2024-03-28,,,
+1570,24,Bailey and Sons,Healthcare,Enterprise,2024-10-10,,,,
+1571,12,"Lambert, Blanchard and Lucas",Finance,SMB,2024-03-13,,,,
+1572,8,Freeman Ltd,Retail,Mid-Market,2024-12-23,2025-01-17,2025-01-25,,
+1573,27,Perry-Vance,Retail,SMB,2024-01-18,,,,
+1574,19,James-Weber,Technology,SMB,2024-07-15,2024-07-18,,,
+1575,28,Wells and Sons,Retail,SMB,2024-11-08,2024-11-09,2024-11-26,,
+1576,8,Mcpherson and Sons,Retail,Mid-Market,2024-04-15,2024-05-07,2024-05-13,2024-05-25,83524.63
+1577,12,"Castro, Perry and Wright",Finance,SMB,2024-01-14,2024-02-08,2024-02-21,2024-04-08,36398.9
+1578,1,"Burton, Allen and Riley",Finance,Enterprise,2024-06-23,2024-07-13,2024-07-31,2024-09-26,114098.1
+1579,26,Russell Inc,Technology,SMB,2024-02-25,2024-03-20,2024-04-03,2024-05-17,72207.87
+1580,19,Casey and Sons,Technology,SMB,2024-10-17,2024-10-26,,,
+1581,13,West PLC,Retail,SMB,2024-08-27,2024-09-26,,,
+1582,30,"Thompson, Crane and Sullivan",Retail,Enterprise,2024-01-08,,,,
+1583,22,"Drake, Collier and Fields",Healthcare,SMB,2024-05-20,,,,
+1584,8,Hutchinson Ltd,Retail,Mid-Market,2024-10-04,,,,
+1585,19,Johnson and Sons,Technology,SMB,2024-07-21,,,,
+1586,9,Evans Group,Finance,Mid-Market,2024-07-04,,,,
+1587,9,White PLC,Finance,Mid-Market,2024-11-30,2024-12-20,,,
+1588,10,James and Sons,Manufacturing,Enterprise,2024-10-18,2024-11-14,,,
+1589,6,Taylor-Garrett,Manufacturing,SMB,2024-08-15,2024-08-30,,,
+1590,2,Rodriguez LLC,Manufacturing,SMB,2024-07-02,2024-07-30,2024-08-17,,
+1591,3,Williams Inc,Retail,SMB,2024-05-21,2024-06-08,,,
+1592,3,"Allen, Swanson and Byrd",Retail,SMB,2024-08-13,,,,
+1593,25,"Barry, Adams and Russell",Finance,Enterprise,2024-05-21,,,,
+1594,16,Ruiz-Smith,Manufacturing,SMB,2024-03-06,,,,
+1595,6,Pope and Sons,Manufacturing,SMB,2024-03-16,2024-04-06,,,
+1596,4,Morris-Stevens,Manufacturing,Enterprise,2024-12-01,,,,
+1597,22,Harris Group,Healthcare,SMB,2024-09-16,2024-10-05,,,
+1598,18,"Duran, Robinson and Rodriguez",Finance,SMB,2024-04-26,,,,
+1599,23,"Hamilton, Trujillo and Haynes",Healthcare,Enterprise,2024-05-12,2024-05-13,2024-05-29,2024-06-10,92083.93
+1600,12,"Wood, Adams and Smith",Finance,SMB,2024-02-25,,,,
+1601,15,Thomas PLC,Retail,Enterprise,2024-02-27,2024-03-06,,,
+1602,19,"Ewing, Jones and Kim",Technology,SMB,2024-07-09,2024-07-31,2024-08-25,,
+1603,10,Sawyer-West,Manufacturing,Enterprise,2024-03-14,,,,
+1604,20,Williams Inc,Manufacturing,Mid-Market,2024-07-03,2024-07-17,2024-08-02,,
+1605,10,"Wallace, Reynolds and Jennings",Manufacturing,Enterprise,2024-11-14,,,,
+1606,12,"Nguyen, Francis and Hodges",Finance,SMB,2024-01-23,,,,
+1607,5,Miller-Bishop,Healthcare,Mid-Market,2024-10-29,,,,
+1608,20,Phillips Group,Manufacturing,Mid-Market,2024-04-18,2024-05-05,2024-06-02,2024-07-19,108361.83
+1609,7,Greene-Harris,Manufacturing,Enterprise,2024-07-12,2024-07-14,2024-07-23,,
+1610,21,"Mejia, Finley and Lane",Retail,SMB,2024-02-10,2024-03-11,2024-04-03,2024-05-19,96397.03
+1611,24,Acosta-Miller,Healthcare,Enterprise,2024-08-02,2024-08-06,2024-08-27,2024-10-14,73487.73
+1612,17,"Adams, Brown and Oconnor",Retail,Mid-Market,2024-09-23,2024-10-02,,,
+1613,19,Rodriguez Ltd,Technology,SMB,2024-05-30,2024-06-10,,,
+1614,25,Patton Group,Finance,Enterprise,2024-07-04,,,,
+1615,11,Chambers-Higgins,Healthcare,Enterprise,2024-02-29,2024-03-15,2024-04-02,,
+1616,12,Walker Group,Finance,SMB,2024-10-13,2024-11-12,,,
+1617,16,Wong Group,Manufacturing,SMB,2024-11-05,,,,
+1618,26,"Deleon, Santos and Kerr",Technology,SMB,2024-08-02,,,,
+1619,27,Galvan-Page,Retail,SMB,2024-03-05,2024-03-13,2024-03-31,2024-05-22,25030.32
+1620,9,"Thompson, Moore and Dixon",Finance,Mid-Market,2024-05-26,2024-05-30,,,
+1621,14,"Hoffman, Mckinney and Joyce",Healthcare,Mid-Market,2024-09-15,2024-10-04,2024-11-02,,
+1622,6,"Trevino, Rodriguez and Hoffman",Manufacturing,SMB,2024-08-20,,,,
+1623,4,Howard-Thompson,Manufacturing,Enterprise,2024-08-02,,,,
+1624,18,"Cole, Mora and Reed",Finance,SMB,2024-12-30,2025-01-23,,,
+1625,28,Moore Ltd,Retail,SMB,2024-01-18,2024-01-19,2024-01-26,,
+1626,28,"Larson, Mcneil and Jones",Retail,SMB,2024-09-28,2024-10-27,2024-11-05,,
+1627,18,Molina-Price,Finance,SMB,2024-05-03,2024-05-07,,,
+1628,27,Johnson-Barker,Retail,SMB,2024-06-21,2024-07-11,,,
+1629,24,Parker-Mcintosh,Healthcare,Enterprise,2024-01-24,,,,
+1630,30,"Wood, Schwartz and Barker",Retail,Enterprise,2024-06-30,2024-07-30,2024-08-18,2024-09-24,46947.22
+1631,16,"Lewis, Anderson and Keller",Manufacturing,SMB,2024-12-24,,,,
+1632,6,Ramirez and Sons,Manufacturing,SMB,2024-10-28,2024-11-27,2024-12-06,2025-01-22,90992.0
+1633,22,Grimes Ltd,Healthcare,SMB,2024-11-28,2024-12-09,2024-12-30,2025-01-26,141991.37
+1634,4,Davis-Campbell,Manufacturing,Enterprise,2024-04-28,,,,
+1635,11,"Martin, Cohen and Vargas",Healthcare,Enterprise,2024-01-25,2024-02-23,2024-03-15,2024-04-21,46362.29
+1636,13,Lopez-Paul,Retail,SMB,2024-06-12,2024-06-17,,,
+1637,24,Dean and Sons,Healthcare,Enterprise,2024-04-17,2024-04-26,2024-05-20,,
+1638,12,Guerra Group,Finance,SMB,2024-05-25,,,,
+1639,10,"White, Williams and Jones",Manufacturing,Enterprise,2024-05-20,2024-05-28,2024-06-11,2024-07-07,148376.81
+1640,25,Allen-Lowe,Finance,Enterprise,2024-02-24,2024-03-17,,,
+1641,4,Kennedy-Gonzalez,Manufacturing,Enterprise,2024-04-15,2024-05-02,2024-05-07,2024-05-19,144179.22
+1642,18,"Nelson, Pitts and Mendoza",Finance,SMB,2024-10-02,2024-10-03,2024-10-08,,
+1643,10,Hart Ltd,Manufacturing,Enterprise,2024-10-19,2024-11-03,2024-11-22,,
+1644,4,Holland-White,Manufacturing,Enterprise,2024-12-27,2024-12-31,2025-01-18,,
+1645,3,Estrada-Brown,Retail,SMB,2024-03-11,2024-04-04,2024-04-20,2024-06-16,120031.44
+1646,24,Anderson and Sons,Healthcare,Enterprise,2024-02-08,2024-02-25,,,
+1647,15,Hooper Ltd,Retail,Enterprise,2024-11-18,2024-12-10,2025-01-06,2025-01-18,67839.76
+1648,30,Walls-Keith,Retail,Enterprise,2024-12-27,2025-01-07,,,
+1649,18,"Munoz, Holland and Turner",Finance,SMB,2024-12-04,2024-12-25,,,
+1650,21,Hughes Inc,Retail,SMB,2024-11-17,,,,
+1651,5,"Hoffman, Jackson and Ward",Healthcare,Mid-Market,2024-10-27,2024-11-04,2024-11-17,,
+1652,16,Wilson-Davenport,Manufacturing,SMB,2024-04-05,2024-04-15,,,
+1653,21,Matthews Inc,Retail,SMB,2024-02-15,2024-03-14,2024-03-25,,
+1654,3,"Howard, Green and Smith",Retail,SMB,2024-09-08,2024-09-15,2024-09-21,,
+1655,9,Evans-Reid,Finance,Mid-Market,2024-11-10,2024-11-29,,,
+1656,12,Fry-Cooley,Finance,SMB,2024-09-04,2024-09-10,2024-09-22,2024-11-13,75333.69
+1657,26,White-Brooks,Technology,SMB,2024-11-18,2024-11-30,2024-12-14,,
+1658,4,Myers LLC,Manufacturing,Enterprise,2024-05-27,2024-06-11,,,
+1659,22,"Reese, Barber and Stein",Healthcare,SMB,2024-08-05,,,,
+1660,15,Hudson-Ware,Retail,Enterprise,2024-06-12,2024-06-24,2024-07-21,,
+1661,29,Patrick Inc,Finance,Mid-Market,2024-09-04,2024-10-02,2024-10-20,2024-10-31,47184.88
+1662,17,Moore PLC,Retail,Mid-Market,2024-04-20,2024-05-16,2024-06-07,2024-07-03,102873.41
+1663,14,"Lee, Taylor and Hamilton",Healthcare,Mid-Market,2024-07-19,2024-08-02,,,
+1664,30,"Mckay, Brown and Shaw",Retail,Enterprise,2024-01-28,,,,
+1665,24,"Thomas, Dawson and Rogers",Healthcare,Enterprise,2024-04-22,2024-05-19,,,
+1666,15,Lawrence-Oconnor,Retail,Enterprise,2024-07-28,,,,
+1667,29,"Crawford, Maddox and Cox",Finance,Mid-Market,2024-03-26,2024-04-20,2024-05-14,2024-06-01,92719.37
+1668,1,Hayes PLC,Finance,Enterprise,2024-01-11,2024-01-14,2024-01-29,2024-03-28,116071.88
+1669,3,"Wilson, Perkins and Acevedo",Retail,SMB,2024-12-01,,,,
+1670,7,Garcia-Green,Manufacturing,Enterprise,2024-07-04,2024-07-10,2024-07-27,2024-08-20,47077.19
+1671,6,"Boone, Little and Atkinson",Manufacturing,SMB,2024-07-10,2024-07-17,2024-07-29,2024-08-10,127594.88
+1672,25,Torres-Wood,Finance,Enterprise,2024-09-26,,,,
+1673,13,Delgado-Bradford,Retail,SMB,2024-09-05,,,,
+1674,10,"Wood, Petersen and Brady",Manufacturing,Enterprise,2024-06-03,,,,
+1675,21,"Allison, Obrien and Boone",Retail,SMB,2024-12-18,,,,
+1676,9,"Phillips, Castro and Young",Finance,Mid-Market,2024-03-04,2024-03-17,2024-03-26,2024-04-22,129987.64
+1677,3,"Jones, Colon and Clark",Retail,SMB,2024-02-07,2024-03-01,2024-03-19,,
+1678,24,"Cherry, Flores and Harper",Healthcare,Enterprise,2024-10-04,2024-10-09,,,
+1679,19,Murray-Singleton,Technology,SMB,2024-07-19,,,,
+1680,20,"Stokes, Bennett and Salazar",Manufacturing,Mid-Market,2024-06-08,2024-06-22,2024-06-27,,
+1681,15,"Avery, Ray and Morris",Retail,Enterprise,2024-04-13,,,,
+1682,21,"Coleman, Cummings and Mcdonald",Retail,SMB,2024-10-22,2024-11-01,2024-11-13,2024-12-28,45390.9
+1683,10,Khan-Stout,Manufacturing,Enterprise,2024-12-25,2025-01-02,,,
+1684,16,"George, Robinson and Gross",Manufacturing,SMB,2024-07-20,2024-08-14,2024-08-22,,
+1685,19,"Castro, Luna and Archer",Technology,SMB,2024-01-13,2024-01-21,2024-02-10,2024-04-01,50038.42
+1686,5,Barry-Guerrero,Healthcare,Mid-Market,2024-11-18,2024-11-22,2024-12-03,2025-01-13,91044.38
+1687,3,Hopkins-Griffin,Retail,SMB,2024-03-13,2024-04-09,2024-05-07,2024-07-04,38702.31
+1688,25,Schultz PLC,Finance,Enterprise,2024-09-09,,,,
+1689,10,Hawkins-Joseph,Manufacturing,Enterprise,2024-06-21,2024-06-23,,,
+1690,19,Smith-Roth,Technology,SMB,2024-11-02,2024-11-03,,,
+1691,7,"Valentine, Davis and Arroyo",Manufacturing,Enterprise,2024-10-14,2024-11-01,2024-11-26,,
+1692,15,Spencer Group,Retail,Enterprise,2024-12-28,2025-01-15,2025-02-12,,
+1693,4,Henderson-Alvarez,Manufacturing,Enterprise,2024-08-05,2024-08-18,,,
+1694,1,Fisher-Daniels,Finance,Enterprise,2024-03-23,2024-03-27,,,
+1695,15,Rangel-Vega,Retail,Enterprise,2024-02-28,,,,
+1696,14,Sellers-Olson,Healthcare,Mid-Market,2024-09-10,,,,
+1697,26,Harvey-Nunez,Technology,SMB,2024-09-25,2024-10-19,2024-11-06,,
+1698,10,"Burns, Dominguez and May",Manufacturing,Enterprise,2024-03-01,2024-03-11,2024-04-06,,
+1699,11,Kemp and Sons,Healthcare,Enterprise,2024-11-10,2024-11-29,2024-12-08,,
+1700,22,Yang Ltd,Healthcare,SMB,2024-04-14,2024-05-07,,,
+1701,20,"Miller, Donovan and Johnson",Manufacturing,Mid-Market,2024-05-08,2024-05-15,2024-06-12,2024-06-30,28814.54
+1702,23,Peterson-Chan,Healthcare,Enterprise,2024-08-30,,,,
+1703,14,Taylor-Davidson,Healthcare,Mid-Market,2024-04-01,,,,
+1704,3,"Shaw, Abbott and Ford",Retail,SMB,2024-01-03,2024-01-10,,,
+1705,4,Hayes and Sons,Manufacturing,Enterprise,2024-10-02,2024-10-06,,,
+1706,15,Mason Inc,Retail,Enterprise,2024-10-31,,,,
+1707,12,Hicks and Sons,Finance,SMB,2024-11-21,2024-11-29,,,
+1708,1,Jordan-Koch,Finance,Enterprise,2024-04-08,,,,
+1709,27,Rice Group,Retail,SMB,2024-08-06,2024-08-16,,,
+1710,25,"Hoover, Davis and Dougherty",Finance,Enterprise,2024-07-25,2024-08-12,2024-09-07,,
+1711,19,"Collins, Cunningham and Oconnor",Technology,SMB,2024-03-19,,,,
+1712,7,"Cooley, Smith and Smith",Manufacturing,Enterprise,2024-05-23,,,,
+1713,19,Carey Inc,Technology,SMB,2024-02-22,,,,
+1714,17,"Owens, Kirby and Mann",Retail,Mid-Market,2024-10-27,2024-11-09,,,
+1715,25,Austin-Smith,Finance,Enterprise,2024-10-30,2024-11-25,2024-12-19,2025-01-28,35349.47
+1716,1,Ferguson Inc,Finance,Enterprise,2024-04-28,2024-05-01,2024-05-25,,
+1717,6,Perry-Hoffman,Manufacturing,SMB,2024-08-31,2024-09-11,,,
+1718,2,Martinez-Miller,Manufacturing,SMB,2024-03-11,2024-03-26,2024-04-15,,
+1719,17,"Davies, Tran and Acevedo",Retail,Mid-Market,2024-03-01,,,,
+1720,13,"Schneider, Pearson and Garcia",Retail,SMB,2024-07-12,2024-08-04,2024-08-18,2024-09-17,81949.4
+1721,29,"Morris, Leblanc and Cochran",Finance,Mid-Market,2024-11-05,2024-11-11,2024-11-24,2024-12-31,86270.45
+1722,16,Butler Group,Manufacturing,SMB,2024-12-21,2025-01-12,,,
+1723,29,Snyder LLC,Finance,Mid-Market,2024-08-10,2024-08-16,,,
+1724,12,"Gregory, Meza and Kim",Finance,SMB,2024-08-26,2024-09-07,2024-09-18,2024-10-10,60456.33
+1725,6,Monroe Inc,Manufacturing,SMB,2024-01-06,,,,
+1726,12,"Nguyen, Nguyen and Schwartz",Finance,SMB,2024-09-26,,,,
+1727,19,Foster and Sons,Technology,SMB,2024-06-07,2024-07-07,,,
+1728,9,"Perkins, Pearson and Gonzalez",Finance,Mid-Market,2024-09-14,2024-10-04,,,
+1729,21,Taylor Group,Retail,SMB,2024-05-20,2024-06-02,,,
+1730,23,"Pace, Morrison and Lee",Healthcare,Enterprise,2024-12-26,,,,
+1731,21,"Powers, Arnold and Torres",Retail,SMB,2024-01-30,2024-02-26,,,
+1732,23,"Arnold, Gilmore and Dean",Healthcare,Enterprise,2024-08-29,2024-09-19,2024-09-29,,
+1733,28,Williams-Russell,Retail,SMB,2024-11-27,2024-12-23,,,
+1734,12,Holder and Sons,Finance,SMB,2024-01-15,2024-02-07,,,
+1735,24,"Zimmerman, Moore and Pearson",Healthcare,Enterprise,2024-03-31,2024-04-05,,,
+1736,27,"Jackson, Hunt and Lopez",Retail,SMB,2024-03-02,,,,
+1737,21,Bennett-James,Retail,SMB,2024-12-29,,,,
+1738,4,Riddle and Sons,Manufacturing,Enterprise,2024-10-05,,,,
+1739,28,Ellis and Sons,Retail,SMB,2024-04-09,2024-05-03,,,
+1740,27,Thomas LLC,Retail,SMB,2024-12-10,2024-12-21,2024-12-31,2025-02-16,109709.65
+1741,12,Fischer-Williams,Finance,SMB,2024-09-21,,,,
+1742,22,"Perez, Miller and Terrell",Healthcare,SMB,2024-07-25,2024-08-16,2024-08-23,,
+1743,25,Myers Inc,Finance,Enterprise,2024-09-13,,,,
+1744,9,Ortiz-Boyd,Finance,Mid-Market,2024-02-12,,,,
+1745,2,"Taylor, Freeman and Kerr",Manufacturing,SMB,2024-05-21,2024-06-13,2024-06-23,2024-07-03,50118.86
+1746,18,Williams-Thomas,Finance,SMB,2024-06-28,,,,
+1747,15,"Russell, Page and Li",Retail,Enterprise,2024-10-17,2024-10-20,2024-11-08,,
+1748,30,Rios Inc,Retail,Enterprise,2024-02-16,,,,
+1749,3,"Rodriguez, Young and Quinn",Retail,SMB,2024-04-05,2024-04-26,2024-05-25,,
+1750,1,Hall-Shaffer,Finance,Enterprise,2024-04-21,2024-05-06,,,
+1751,24,Wang-Navarro,Healthcare,Enterprise,2024-05-06,2024-05-28,2024-06-08,2024-08-04,24246.55
+1752,2,"Benton, Robinson and Vance",Manufacturing,SMB,2024-07-13,2024-07-19,,,
+1753,19,Crawford-Brown,Technology,SMB,2024-06-10,2024-07-07,,,
+1754,29,"Johnson, Moran and Johns",Finance,Mid-Market,2024-04-12,,,,
+1755,10,"Lawrence, Nelson and Estrada",Manufacturing,Enterprise,2024-05-12,2024-05-21,,,
+1756,12,"Herrera, Larsen and Wright",Finance,SMB,2024-10-23,2024-11-17,2024-12-06,2025-01-28,125600.91
+1757,2,Bond-Rodriguez,Manufacturing,SMB,2024-10-26,2024-11-13,2024-12-10,,
+1758,21,Lutz Group,Retail,SMB,2024-12-15,2024-12-22,,,
+1759,17,"Gardner, Davis and Rush",Retail,Mid-Market,2024-10-09,2024-11-04,,,
+1760,17,Pena PLC,Retail,Mid-Market,2024-04-17,,,,
+1761,15,"Mcdowell, White and Chan",Retail,Enterprise,2024-05-13,,,,
+1762,4,"Smith, Chapman and Paul",Manufacturing,Enterprise,2024-09-21,2024-09-27,2024-10-16,2024-11-18,86746.57
+1763,22,"Silva, Foster and Henry",Healthcare,SMB,2024-10-28,2024-11-08,2024-12-03,,
+1764,29,Stout-Stewart,Finance,Mid-Market,2024-01-05,,,,
+1765,16,Arias-King,Manufacturing,SMB,2024-06-20,2024-07-19,,,
+1766,30,"Dean, Harvey and Simpson",Retail,Enterprise,2024-07-02,2024-07-17,2024-08-15,,
+1767,26,"Hernandez, Kane and Hunter",Technology,SMB,2024-11-11,2024-11-30,2024-12-28,,
+1768,27,"Harrison, Meyer and Holmes",Retail,SMB,2024-05-04,,,,
+1769,12,Moon-Brennan,Finance,SMB,2024-11-03,2024-11-25,2024-12-01,2024-12-25,115660.08
+1770,29,Livingston-Hancock,Finance,Mid-Market,2024-09-16,,,,
+1771,14,"Lane, Hawkins and Ellis",Healthcare,Mid-Market,2024-05-17,2024-05-30,2024-06-09,2024-07-08,133556.31
+1772,23,Bauer Ltd,Healthcare,Enterprise,2024-09-25,,,,
+1773,19,Peterson-Love,Technology,SMB,2024-03-12,,,,
+1774,11,Li-Smith,Healthcare,Enterprise,2024-01-28,2024-02-07,2024-02-16,2024-03-26,62419.11
+1775,15,Bennett Group,Retail,Enterprise,2024-01-01,2024-01-08,2024-01-22,,
+1776,6,Daniels Inc,Manufacturing,SMB,2024-04-30,2024-05-14,,,
+1777,8,Smith-Riley,Retail,Mid-Market,2024-03-19,2024-04-16,2024-04-21,,
+1778,12,Flynn Group,Finance,SMB,2024-02-21,2024-03-14,,,
+1779,7,Richardson and Sons,Manufacturing,Enterprise,2024-08-29,2024-09-25,2024-10-07,2024-10-23,61198.22
+1780,11,Porter-Hayden,Healthcare,Enterprise,2024-03-09,2024-03-20,2024-04-15,2024-05-22,91556.14
+1781,18,"Quinn, Davis and Mclaughlin",Finance,SMB,2024-02-06,2024-02-28,2024-03-22,,
+1782,29,Mccarthy-Mcguire,Finance,Mid-Market,2024-11-07,,,,
+1783,8,"Boyle, Owen and Alexander",Retail,Mid-Market,2024-07-07,2024-07-24,2024-08-17,2024-09-21,137614.97
+1784,21,"Hill, Thompson and Rogers",Retail,SMB,2024-04-27,,,,
+1785,7,Blake Ltd,Manufacturing,Enterprise,2024-01-23,,,,
+1786,14,Sweeney and Sons,Healthcare,Mid-Market,2024-02-17,2024-03-09,,,
+1787,5,Mitchell Inc,Healthcare,Mid-Market,2024-05-25,2024-06-16,2024-06-22,,
+1788,14,"Brown, Montgomery and Payne",Healthcare,Mid-Market,2024-04-01,,,,
+1789,22,Nichols-Burnett,Healthcare,SMB,2024-09-21,2024-10-06,2024-10-22,2024-11-07,100100.95
+1790,13,White-Hill,Retail,SMB,2024-01-07,,,,
+1791,5,"Wells, Oconnor and Willis",Healthcare,Mid-Market,2024-10-21,2024-11-12,2024-12-02,2025-01-23,63246.99
+1792,25,Anderson Group,Finance,Enterprise,2024-01-28,2024-02-06,2024-02-14,2024-03-23,77798.93
+1793,25,Cox-Harper,Finance,Enterprise,2024-08-30,2024-09-27,2024-10-13,,
+1794,6,Brown-Kemp,Manufacturing,SMB,2024-08-05,2024-08-18,2024-08-25,,
+1795,11,Scott-Rodriguez,Healthcare,Enterprise,2024-12-28,2025-01-04,2025-01-28,2025-03-08,68058.77
+1796,15,Flores-Wallace,Retail,Enterprise,2024-05-24,,,,
+1797,28,"Guerrero, Wright and Vazquez",Retail,SMB,2024-09-07,2024-09-09,2024-10-05,,
+1798,14,"Burns, Strong and Walsh",Healthcare,Mid-Market,2024-06-21,2024-07-16,2024-08-07,,
+1799,10,"Cross, Olsen and Davis",Manufacturing,Enterprise,2024-07-01,2024-07-16,,,
+1800,21,"Ayers, Miller and Vang",Retail,SMB,2024-01-19,2024-01-31,2024-02-22,2024-03-18,30408.88
+1801,18,Castaneda-Schwartz,Finance,SMB,2024-02-18,,,,
+1802,5,Strong-Stevens,Healthcare,Mid-Market,2024-11-20,2024-12-19,,,
+1803,15,"Hayes, Key and May",Retail,Enterprise,2024-12-18,2025-01-17,2025-02-14,2025-04-01,71470.84
+1804,3,Zavala-Harris,Retail,SMB,2024-06-16,2024-06-21,2024-07-19,2024-08-04,60377.38
+1805,24,Powell-Cherry,Healthcare,Enterprise,2024-02-10,2024-03-02,2024-03-20,,
+1806,6,Williams Inc,Manufacturing,SMB,2024-05-11,2024-06-04,2024-06-22,2024-08-21,32788.33
+1807,9,"Pugh, Johnson and Gregory",Finance,Mid-Market,2024-06-04,2024-06-22,2024-07-04,2024-07-17,59264.28
+1808,16,"Yang, Hobbs and Adams",Manufacturing,SMB,2024-04-20,2024-05-04,,,
+1809,23,"Jordan, Thomas and Roman",Healthcare,Enterprise,2024-04-05,,,,
+1810,22,Anderson-Williams,Healthcare,SMB,2024-01-24,2024-02-23,,,
+1811,10,Hensley-Vasquez,Manufacturing,Enterprise,2024-05-19,,,,
+1812,7,Johnson and Sons,Manufacturing,Enterprise,2024-01-10,2024-02-01,,,
+1813,9,Vasquez Ltd,Finance,Mid-Market,2024-08-24,2024-09-14,,,
+1814,8,Conner PLC,Retail,Mid-Market,2024-04-25,,,,
+1815,11,Burke Group,Healthcare,Enterprise,2024-04-23,,,,
+1816,10,Smith PLC,Manufacturing,Enterprise,2024-12-30,2025-01-14,2025-02-08,2025-03-24,61410.73
+1817,30,Brooks-Edwards,Retail,Enterprise,2024-10-12,,,,
+1818,11,"Johnson, Walker and Banks",Healthcare,Enterprise,2024-06-12,2024-06-27,,,
+1819,28,Snyder-Aguirre,Retail,SMB,2024-09-12,,,,
+1820,23,"Rodriguez, Cunningham and Phillips",Healthcare,Enterprise,2024-03-28,2024-04-06,2024-05-02,2024-05-17,96550.69
+1821,18,"Vargas, Brown and Smith",Finance,SMB,2024-06-25,,,,
+1822,24,Allen-Navarro,Healthcare,Enterprise,2024-09-28,2024-10-08,2024-10-27,2024-11-07,27605.57
+1823,19,"Sims, Smith and Avila",Technology,SMB,2024-03-26,2024-04-14,2024-05-13,,
+1824,10,Stokes and Sons,Manufacturing,Enterprise,2024-10-11,2024-10-19,,,
+1825,18,"Villa, Reynolds and Singh",Finance,SMB,2024-03-08,2024-04-05,,,
+1826,13,Preston Ltd,Retail,SMB,2024-04-21,,,,
+1827,4,"Erickson, Li and Tucker",Manufacturing,Enterprise,2024-10-19,,,,
+1828,28,Oliver Group,Retail,SMB,2024-03-22,2024-04-15,2024-05-07,,
+1829,25,Benitez-Robinson,Finance,Enterprise,2024-04-21,2024-05-11,,,
+1830,25,Davis Inc,Finance,Enterprise,2024-07-04,2024-07-26,2024-08-20,2024-09-19,77834.18
+1831,18,Krause PLC,Finance,SMB,2024-07-19,,,,
+1832,13,"Suarez, Johnson and Shannon",Retail,SMB,2024-09-10,2024-09-20,2024-10-09,,
+1833,28,Moss LLC,Retail,SMB,2024-03-31,2024-04-01,2024-04-16,2024-06-06,29979.25
+1834,30,Lambert and Sons,Retail,Enterprise,2024-02-20,2024-03-12,2024-03-30,,
+1835,21,"Ford, Trevino and Allen",Retail,SMB,2024-01-15,2024-01-20,2024-02-10,2024-03-29,87734.78
+1836,14,Carter Inc,Healthcare,Mid-Market,2024-01-12,2024-01-20,,,
+1837,21,"Burke, Perry and Bullock",Retail,SMB,2024-08-29,2024-09-10,,,
+1838,20,Anderson PLC,Manufacturing,Mid-Market,2024-11-30,2024-12-17,2024-12-27,,
+1839,24,Taylor LLC,Healthcare,Enterprise,2024-05-02,,,,
+1840,30,Gonzales and Sons,Retail,Enterprise,2024-12-30,2025-01-10,,,
+1841,3,Marshall-Chapman,Retail,SMB,2024-01-16,,,,
+1842,15,"Frazier, Stokes and Mcdonald",Retail,Enterprise,2024-08-23,,,,
+1843,20,Wilson LLC,Manufacturing,Mid-Market,2024-08-15,2024-09-10,,,
+1844,15,Lopez LLC,Retail,Enterprise,2024-09-13,2024-10-09,2024-10-24,2024-11-13,40505.2
+1845,24,"Garcia, Walker and Morgan",Healthcare,Enterprise,2024-02-05,,,,
+1846,2,Payne-Young,Manufacturing,SMB,2024-12-15,2025-01-12,2025-02-01,2025-02-15,118541.2
+1847,9,"Oconnell, Logan and Hahn",Finance,Mid-Market,2024-10-02,,,,
+1848,25,Stuart Group,Finance,Enterprise,2024-11-06,2024-11-24,2024-12-13,,
+1849,24,Thornton Group,Healthcare,Enterprise,2024-01-31,,,,
+1850,13,Cruz and Sons,Retail,SMB,2024-01-21,2024-02-13,2024-03-09,2024-04-15,119176.41
+1851,4,"Wilson, Orr and Johnson",Manufacturing,Enterprise,2024-03-15,2024-04-09,2024-05-08,2024-07-03,29498.25
+1852,14,Davis-Thomas,Healthcare,Mid-Market,2024-12-02,2025-01-01,,,
+1853,16,Mann Group,Manufacturing,SMB,2024-04-17,,,,
+1854,11,Hernandez-Lane,Healthcare,Enterprise,2024-11-24,2024-12-09,2024-12-29,2025-02-25,42699.94
+1855,10,Chandler and Sons,Manufacturing,Enterprise,2024-12-18,2025-01-13,2025-01-26,2025-03-15,10182.97
+1856,5,Evans Group,Healthcare,Mid-Market,2024-03-16,2024-03-17,,,
+1857,12,Franklin Inc,Finance,SMB,2024-10-15,2024-10-25,,,
+1858,23,"Johnson, Porter and Moyer",Healthcare,Enterprise,2024-03-22,2024-04-01,2024-04-20,2024-05-09,112841.31
+1859,23,Hernandez-Rodriguez,Healthcare,Enterprise,2024-03-06,,,,
+1860,10,"Berger, Jones and Marshall",Manufacturing,Enterprise,2024-07-15,,,,
+1861,8,Jackson and Sons,Retail,Mid-Market,2024-01-15,2024-02-03,,,
+1862,19,"Clark, Graham and Thomas",Technology,SMB,2024-01-07,,,,
+1863,24,Gonzalez Ltd,Healthcare,Enterprise,2024-09-17,2024-10-04,2024-10-28,2024-11-29,98358.47
+1864,19,Gordon-Wiggins,Technology,SMB,2024-09-13,2024-09-25,,,
+1865,30,"Daniels, Roy and Mclaughlin",Retail,Enterprise,2024-09-05,2024-10-03,2024-10-13,,
+1866,13,Clark Inc,Retail,SMB,2024-01-08,2024-01-11,,,
+1867,10,Stephens and Sons,Manufacturing,Enterprise,2024-04-15,,,,
+1868,9,"Frey, Sweeney and Dorsey",Finance,Mid-Market,2024-11-07,2024-12-03,,,
+1869,7,Harris PLC,Manufacturing,Enterprise,2024-07-01,2024-07-20,2024-07-25,2024-09-23,119214.38
+1870,29,Werner PLC,Finance,Mid-Market,2024-04-26,2024-05-08,2024-05-25,2024-06-25,78575.39
+1871,9,Stephens-Martin,Finance,Mid-Market,2024-10-10,2024-11-07,2024-11-14,2024-11-27,69761.76
+1872,17,Barton-Perez,Retail,Mid-Market,2024-05-06,,,,
+1873,26,Davis Group,Technology,SMB,2024-04-03,2024-04-24,2024-05-06,2024-06-14,30727.45
+1874,20,Morgan-Williams,Manufacturing,Mid-Market,2024-05-16,2024-05-19,2024-06-16,2024-06-30,136390.44
+1875,5,Baldwin-Gordon,Healthcare,Mid-Market,2024-09-24,2024-10-01,,,
+1876,19,Carter-Simmons,Technology,SMB,2024-10-24,2024-10-28,2024-11-27,,
+1877,26,Bolton and Sons,Technology,SMB,2024-11-20,,,,
+1878,16,"Bennett, Pearson and Thomas",Manufacturing,SMB,2024-02-29,2024-03-16,,,
+1879,18,Smith Inc,Finance,SMB,2024-10-28,,,,
+1880,16,Weber Group,Manufacturing,SMB,2024-06-02,2024-06-21,2024-06-29,2024-08-06,117722.4
+1881,7,"Crawford, Harris and Howe",Manufacturing,Enterprise,2024-10-28,2024-11-17,2024-11-22,,
+1882,14,Fields-Ellis,Healthcare,Mid-Market,2024-11-03,,,,
+1883,21,Ruiz LLC,Retail,SMB,2024-03-31,2024-04-16,2024-05-11,,
+1884,28,Evans-Gonzalez,Retail,SMB,2024-09-29,,,,
+1885,9,Greene-Brady,Finance,Mid-Market,2024-12-13,2024-12-23,2024-12-31,2025-01-21,75699.16
+1886,11,"Phillips, Kirk and Garcia",Healthcare,Enterprise,2024-09-17,2024-09-23,,,
+1887,25,"Smith, Schmidt and Bernard",Finance,Enterprise,2024-08-09,2024-08-13,2024-09-01,,
+1888,22,"Adams, Khan and Charles",Healthcare,SMB,2024-10-02,2024-10-09,2024-11-07,,
+1889,10,"Fuller, Bruce and Chan",Manufacturing,Enterprise,2024-09-13,2024-10-08,2024-10-16,2024-12-04,35492.33
+1890,22,"Patton, Ferguson and Roach",Healthcare,SMB,2024-03-20,2024-03-27,2024-04-26,,
+1891,6,"Castillo, Knox and Wheeler",Manufacturing,SMB,2024-11-08,2024-11-19,2024-12-09,2025-02-07,65451.83
+1892,24,"Garner, Jordan and Beltran",Healthcare,Enterprise,2024-05-17,,,,
+1893,9,Lane-Harrison,Finance,Mid-Market,2024-08-29,2024-09-25,,,
+1894,5,Chavez-Meyers,Healthcare,Mid-Market,2024-06-05,2024-06-17,2024-07-02,,
+1895,14,Garrett-Gonzalez,Healthcare,Mid-Market,2024-10-15,2024-10-29,,,
+1896,13,Figueroa-Hamilton,Retail,SMB,2024-01-29,2024-02-10,2024-02-19,2024-04-18,44760.06
+1897,27,"Gray, Humphrey and Lambert",Retail,SMB,2024-12-26,,,,
+1898,22,Young-Mclaughlin,Healthcare,SMB,2024-05-11,,,,
+1899,12,"Ayala, Graham and Christensen",Finance,SMB,2024-01-13,2024-02-08,,,
+1900,18,Vargas Inc,Finance,SMB,2024-10-13,2024-11-08,,,
+1901,17,"Reynolds, Suarez and Johnson",Retail,Mid-Market,2024-08-13,2024-08-17,,,
+1902,6,Atkins-Alvarez,Manufacturing,SMB,2024-06-15,2024-07-09,2024-07-15,2024-08-18,104731.14
+1903,30,Smith-Martinez,Retail,Enterprise,2024-12-27,2025-01-05,2025-01-28,,
+1904,4,"Hendricks, Hendrix and Sutton",Manufacturing,Enterprise,2024-01-29,2024-02-07,2024-02-26,2024-03-14,73416.93
+1905,29,Gill LLC,Finance,Mid-Market,2024-02-07,2024-03-03,2024-03-12,2024-04-28,48334.07
+1906,7,"Parker, Holder and Daniels",Manufacturing,Enterprise,2024-10-14,,,,
+1907,8,Curry-Roberts,Retail,Mid-Market,2024-06-16,2024-07-11,2024-08-02,2024-08-30,104987.67
+1908,5,"Rodgers, Simmons and Schwartz",Healthcare,Mid-Market,2024-02-04,2024-02-27,2024-03-13,2024-04-15,136240.01
+1909,15,Wells-Gardner,Retail,Enterprise,2024-04-19,,,,
+1910,15,"Graham, Shelton and White",Retail,Enterprise,2024-04-26,2024-05-07,,,
+1911,23,Thomas LLC,Healthcare,Enterprise,2024-05-12,,,,
+1912,24,Macias and Sons,Healthcare,Enterprise,2024-01-12,,,,
+1913,21,Bradley-Kim,Retail,SMB,2024-07-29,2024-08-24,2024-08-30,2024-09-12,137382.42
+1914,17,Payne Inc,Retail,Mid-Market,2024-07-10,,,,
+1915,14,Valdez Inc,Healthcare,Mid-Market,2024-01-17,2024-02-14,2024-03-15,2024-04-12,88348.24
+1916,21,"Mayo, Smith and Rivera",Retail,SMB,2024-02-04,2024-02-23,,,
+1917,18,Galvan-Lee,Finance,SMB,2024-02-27,2024-03-24,2024-03-31,2024-05-09,93454.57
+1918,7,Smith Ltd,Manufacturing,Enterprise,2024-02-07,2024-02-21,2024-03-11,,
+1919,29,"George, Powell and Cole",Finance,Mid-Market,2024-03-18,2024-03-21,,,
+1920,19,"Christensen, Shields and Vaughan",Technology,SMB,2024-06-22,2024-07-17,2024-08-04,2024-09-08,88336.99
+1921,1,"Pittman, Stewart and Wolf",Finance,Enterprise,2024-11-15,2024-11-16,,,
+1922,11,Alexander-Golden,Healthcare,Enterprise,2024-08-06,,,,
+1923,28,Wilson-Bradley,Retail,SMB,2024-04-24,2024-05-19,,,
+1924,15,Lewis-Bowen,Retail,Enterprise,2024-11-30,2024-12-25,2025-01-10,2025-03-06,130750.25
+1925,5,Nelson LLC,Healthcare,Mid-Market,2024-04-06,2024-04-13,,,
+1926,4,Steele-Flores,Manufacturing,Enterprise,2024-01-14,2024-02-11,,,
+1927,5,Bean-Morgan,Healthcare,Mid-Market,2024-10-03,2024-10-06,,,
+1928,11,Davis-Woods,Healthcare,Enterprise,2024-04-27,2024-05-04,,,
+1929,14,Wagner-Buchanan,Healthcare,Mid-Market,2024-05-18,,,,
+1930,30,Castillo Inc,Retail,Enterprise,2024-04-21,2024-04-22,,,
+1931,29,"Mcdaniel, Martin and Phillips",Finance,Mid-Market,2024-08-13,,,,
+1932,13,Powers-Allen,Retail,SMB,2024-01-14,2024-02-07,2024-02-18,,
+1933,15,Guerrero LLC,Retail,Enterprise,2024-08-12,2024-08-19,2024-09-11,2024-09-26,145540.35
+1934,17,"Cole, Henderson and Reed",Retail,Mid-Market,2024-10-23,2024-10-27,,,
+1935,7,Williams Group,Manufacturing,Enterprise,2024-03-02,2024-03-26,2024-04-23,2024-05-29,32692.27
+1936,3,Sampson-Gordon,Retail,SMB,2024-09-16,2024-09-25,2024-10-14,,
+1937,13,"Mcdonald, White and Kelley",Retail,SMB,2024-08-03,2024-08-31,,,
+1938,12,Ponce Inc,Finance,SMB,2024-06-07,2024-06-21,2024-07-16,,
+1939,23,Burgess-Hart,Healthcare,Enterprise,2024-02-13,2024-03-10,,,
+1940,16,Williams-Wolf,Manufacturing,SMB,2024-01-09,2024-01-18,2024-02-02,,
+1941,28,Miller-Diaz,Retail,SMB,2024-05-07,,,,
+1942,1,"Salazar, Owens and Washington",Finance,Enterprise,2024-03-06,2024-03-11,2024-04-09,,
+1943,20,"Pearson, Thomas and Miller",Manufacturing,Mid-Market,2024-04-17,2024-05-09,,,
+1944,20,Kirk-Taylor,Manufacturing,Mid-Market,2024-07-31,2024-08-14,,,
+1945,30,Casey-Braun,Retail,Enterprise,2024-09-22,2024-10-16,2024-11-11,,
+1946,29,"Holmes, Lee and Cooper",Finance,Mid-Market,2024-02-26,2024-02-27,2024-03-12,,
+1947,12,Hardy Ltd,Finance,SMB,2024-05-15,2024-05-16,2024-05-31,,
+1948,16,"Cochran, Taylor and Smith",Manufacturing,SMB,2024-01-18,2024-01-23,2024-01-29,2024-03-27,91783.58
+1949,17,Lutz-Short,Retail,Mid-Market,2024-03-27,,,,
+1950,1,"Thompson, Atkins and Buck",Finance,Enterprise,2024-06-27,2024-06-30,2024-07-07,,
+1951,16,Wallace PLC,Manufacturing,SMB,2024-08-25,2024-09-22,2024-10-11,,
+1952,20,Hill-Shaw,Manufacturing,Mid-Market,2024-11-22,,,,
+1953,16,Taylor-Hill,Manufacturing,SMB,2024-08-28,2024-09-06,,,
+1954,22,"Peck, Miller and Murray",Healthcare,SMB,2024-10-03,2024-10-23,2024-10-31,,
+1955,24,Terry Group,Healthcare,Enterprise,2024-10-19,,,,
+1956,8,"Curtis, Gutierrez and Freeman",Retail,Mid-Market,2024-09-20,,,,
+1957,5,"Hill, Miranda and Mckinney",Healthcare,Mid-Market,2024-04-25,2024-05-19,,,
+1958,13,Clark-Singh,Retail,SMB,2024-05-24,2024-05-28,,,
+1959,9,Nelson-Thomas,Finance,Mid-Market,2024-04-04,2024-04-14,,,
+1960,15,"Clark, Stein and Pineda",Retail,Enterprise,2024-12-08,2024-12-25,2025-01-07,2025-01-25,52551.88
+1961,12,Dyer LLC,Finance,SMB,2024-12-04,,,,
+1962,24,Bell Group,Healthcare,Enterprise,2024-01-18,2024-02-13,,,
+1963,2,Lawrence LLC,Manufacturing,SMB,2024-04-11,2024-04-12,,,
+1964,2,Estrada LLC,Manufacturing,SMB,2024-05-01,,,,
+1965,11,Small and Sons,Healthcare,Enterprise,2024-01-06,2024-01-22,2024-02-02,2024-03-19,63820.24
+1966,7,Murphy-Robinson,Manufacturing,Enterprise,2024-08-20,2024-09-07,2024-10-05,,
+1967,25,Ritter Ltd,Finance,Enterprise,2024-09-20,2024-10-01,2024-10-11,,
+1968,26,Brown-Johnson,Technology,SMB,2024-09-06,2024-09-21,2024-10-17,2024-12-14,80265.57
+1969,3,"Medina, Vazquez and Pratt",Retail,SMB,2024-07-06,2024-07-07,2024-07-16,,
+1970,15,Jordan-Ashley,Retail,Enterprise,2024-02-26,,,,
+1971,23,Clark-Silva,Healthcare,Enterprise,2024-05-31,,,,
+1972,12,Jensen-Duncan,Finance,SMB,2024-06-06,2024-06-24,2024-07-01,2024-08-12,31478.79
+1973,27,"Brown, Clark and Park",Retail,SMB,2024-09-18,,,,
+1974,27,Armstrong and Sons,Retail,SMB,2024-12-14,,,,
+1975,1,Larson and Sons,Finance,Enterprise,2024-04-11,2024-04-23,2024-05-22,,
+1976,28,Gutierrez-Green,Retail,SMB,2024-09-28,2024-10-24,2024-11-15,,
+1977,17,Johnson-Hill,Retail,Mid-Market,2024-03-26,2024-03-30,2024-04-24,2024-06-12,37807.34
+1978,30,Ward PLC,Retail,Enterprise,2024-03-18,2024-04-07,2024-04-18,,
+1979,13,Ramirez-Garner,Retail,SMB,2024-05-31,2024-06-17,2024-07-07,,
+1980,5,"Valdez, Roth and Salazar",Healthcare,Mid-Market,2024-06-02,,,,
+1981,9,Neal PLC,Finance,Mid-Market,2024-12-28,2025-01-07,,,
+1982,24,"Gordon, Thomas and Mccoy",Healthcare,Enterprise,2024-11-09,2024-11-12,,,
+1983,14,Chavez Ltd,Healthcare,Mid-Market,2024-03-12,,,,
+1984,27,"Porter, Church and Dominguez",Retail,SMB,2024-03-23,2024-04-18,2024-04-30,,
+1985,6,"Collins, Santiago and Cannon",Manufacturing,SMB,2024-11-26,2024-12-15,,,
+1986,27,Norris Group,Retail,SMB,2024-06-28,,,,
+1987,9,Lewis-Richards,Finance,Mid-Market,2024-03-12,2024-03-16,2024-04-08,2024-04-27,34845.51
+1988,5,"Shaffer, Cole and Garcia",Healthcare,Mid-Market,2024-12-10,,,,
+1989,11,Baker LLC,Healthcare,Enterprise,2024-01-06,2024-01-23,,,
+1990,4,Glenn Group,Manufacturing,Enterprise,2024-11-17,2024-11-25,2024-12-09,2025-01-22,112722.2
+1991,15,"Smith, Walker and Porter",Retail,Enterprise,2024-03-19,,,,
+1992,25,"Mata, Clark and Taylor",Finance,Enterprise,2024-06-23,2024-06-25,,,
+1993,29,"Schultz, Allen and Petersen",Finance,Mid-Market,2024-05-10,,,,
+1994,15,"Baird, Gutierrez and Cervantes",Retail,Enterprise,2024-08-06,2024-09-04,2024-10-04,,
+1995,10,Grimes-Lowe,Manufacturing,Enterprise,2024-04-25,2024-04-28,2024-05-22,2024-06-24,39987.43
+1996,28,Bautista-Scott,Retail,SMB,2024-12-06,2024-12-29,2025-01-16,,
+1997,4,"Kennedy, Ryan and Torres",Manufacturing,Enterprise,2024-05-23,2024-06-16,,,
+1998,9,Bell-White,Finance,Mid-Market,2024-11-23,2024-12-07,2024-12-20,2025-01-04,6874.29
+1999,23,Hunt-Mcgee,Healthcare,Enterprise,2024-09-05,,,,
+2000,16,"Giles, Martin and Sanders",Manufacturing,SMB,2024-04-23,2024-05-15,,,

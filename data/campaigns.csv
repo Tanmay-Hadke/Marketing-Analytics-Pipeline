@@ -1,0 +1,31 @@
+campaign_id,campaign_name,channel,target_industry,target_size,daily_budget_usd,start_date,end_date,is_active
+1,Paid Search — Reinvent Customized Applications,paid_search,Finance,Enterprise,527.54,2024-01-07,2024-02-25,False
+2,Paid Search — Monetize Open-Source Vortals,paid_search,Manufacturing,SMB,219.53,2024-06-22,2024-09-13,True
+3,Paid Search — Productize Killer Web Services,paid_search,Retail,SMB,503.69,2024-01-24,2024-03-05,False
+4,Organic — E-Enable Distributed Deliverables,organic,Manufacturing,Enterprise,868.06,2024-02-20,2024-05-13,False
+5,Display — Re-Contextualize Intuitive Vortals,display,Healthcare,Mid-Market,1411.37,2024-01-02,2024-02-05,False
+6,Paid Social — Extend Distributed Architectures,paid_social,Manufacturing,SMB,249.31,2024-02-25,2024-04-22,False
+7,Display — Unleash Enterprise Functionalities,display,Manufacturing,Enterprise,1623.9,2024-03-29,2024-05-15,False
+8,Paid Search — Integrate Enterprise E-Tailers,paid_search,Retail,Mid-Market,1126.48,2024-04-06,2024-04-30,False
+9,Organic — Syndicate Out-Of-The-Box Synergies,organic,Finance,Mid-Market,139.36,2024-02-19,2024-03-12,False
+10,Paid Search — Enhance Bricks-And-Clicks Metrics,paid_search,Manufacturing,Enterprise,791.25,2024-02-29,2024-03-26,False
+11,Display — Brand Sticky Bandwidth,display,Healthcare,Enterprise,742.78,2024-02-11,2024-04-12,False
+12,Paid Search — Maximize Out-Of-The-Box Relationships,paid_search,Finance,SMB,1091.57,2024-06-04,2024-07-09,True
+13,Email — Incubate Intuitive Paradigms,email,Retail,SMB,1979.57,2024-04-07,2024-05-25,False
+14,Display — Optimize Efficient Networks,display,Healthcare,Mid-Market,1652.52,2024-01-15,2024-02-27,False
+15,Display — Transform Virtual Mindshare,display,Retail,Enterprise,1830.62,2024-01-17,2024-02-27,False
+16,Display — Deploy Sticky Info-Mediaries,display,Manufacturing,SMB,821.48,2024-02-24,2024-05-11,False
+17,Display — Exploit Innovative Communities,display,Retail,Mid-Market,1502.73,2024-02-05,2024-03-21,False
+18,Organic — Expedite Interactive Portals,organic,Finance,SMB,828.83,2024-04-19,2024-07-16,True
+19,Organic — Exploit Distributed Systems,organic,Technology,SMB,1523.78,2024-05-06,2024-05-31,False
+20,Paid Social — Synthesize Global Portals,paid_social,Manufacturing,Mid-Market,1213.0,2024-06-23,2024-08-30,True
+21,Organic — Engage End-To-End Content,organic,Retail,SMB,540.26,2024-04-29,2024-07-19,True
+22,Paid Search — Enhance Best-Of-Breed E-Commerce,paid_search,Healthcare,SMB,1514.21,2024-06-23,2024-09-13,True
+23,Display — Reinvent Cross-Media Paradigms,display,Healthcare,Enterprise,934.76,2024-04-21,2024-05-25,False
+24,Paid Social — Brand Dot-Com Networks,paid_social,Healthcare,Enterprise,1747.51,2024-05-09,2024-06-05,True
+25,Organic — Target World-Class Info-Mediaries,organic,Finance,Enterprise,348.04,2024-06-04,2024-07-13,True
+26,Organic — Grow Bleeding-Edge Mindshare,organic,Technology,SMB,682.1,2024-01-01,2024-03-31,False
+27,Display — Seize Proactive Web Services,display,Retail,SMB,162.95,2024-03-19,2024-05-02,False
+28,Paid Search — Incentivize Virtual Users,paid_search,Retail,SMB,1957.07,2024-05-04,2024-05-26,False
+29,Paid Social — Incubate Dot-Com Info-Mediaries,paid_social,Finance,Mid-Market,1896.35,2024-06-17,2024-08-30,True
+30,Organic — Visualize Revolutionary Communities,organic,Retail,Enterprise,1930.51,2024-06-04,2024-08-11,True
